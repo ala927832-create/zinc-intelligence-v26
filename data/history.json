@@ -5381,5 +5381,34 @@
     "market_confidence": 81.0,
     "procurement_confidence": 35,
     "core_data_gate": "DEGRADED"
+  },
+  {
+    "run_time": "2026-12-04T18:15:20.918268+00:00",
+    "run_date": "2026-12-04",
+    "model_version": "2.7.0",
+    "market_score": 67.74699066200057,
+    "market_regime": "BULL",
+    "horizons": {
+      "5D": 39.82282104931899,
+      "20D": 49.795738768133845,
+      "60D": 57.77407294318572
+    },
+    "lme_cash": 3525.5,
+    "lme_3m": 3519.0,
+    "inventory_t": 142275.0,
+    "cancelled_warrants_t": null,
+    "tc_usd_t": -178.41,
+    "china_import_tc_usd_dmt": -178.41,
+    "china_domestic_tc": -312.71,
+    "china_domestic_tc_unit": "USD/tonne",
+    "annual_benchmark_tc_usd_dmt": 85.0,
+    "premium_usd_t": 80.0,
+    "current_inventory_t": 200.0,
+    "demand_60d_t": 170.0,
+    "coverage_days": 70.58823529411764,
+    "procurement_action": "WAIT",
+    "market_confidence": 81.0,
+    "procurement_confidence": 35,
+    "core_data_gate": "DEGRADED"
   }
 ]
