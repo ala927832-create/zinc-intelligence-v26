@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-07T11:53:49.054359+00:00",
+  "run_time": "2026-12-07T23:09:35.864093+00:00",
   "run_date": "2026-12-07",
   "model_version": "2.7.0",
   "market": {
@@ -25,7 +25,7 @@
     "tc_smelter_usd_t": -178.41,
     "tc_trader_usd_t": null,
     "tc_annual_benchmark_usd_t": null,
-    "as_of": "2026-12-07T11:53:49.057127+00:00",
+    "as_of": "2026-12-07T23:09:35.866887+00:00",
     "source": "adapter_chain",
     "field_sources": {
       "lme_cash": {
@@ -102,7 +102,7 @@
       },
       "manual_market": {
         "status": "MANUAL_FALLBACK",
-        "as_of": "2026-12-07T11:53:49.057127+00:00",
+        "as_of": "2026-12-07T23:09:35.866887+00:00",
         "error": null
       },
       "lme_public_summary": {
@@ -155,7 +155,7 @@
         "source_grade": "B_PUBLIC_REFERENCE",
         "source_status": "PUBLIC_REFERENCE_DAY_DELAYED",
         "as_of": "2026-12-04",
-        "age_days": 3.5,
+        "age_days": 3.97,
         "expected_update": "T+1 business day",
         "max_age_days": 4,
         "importance": "CORE",
@@ -167,7 +167,7 @@
         "source_grade": "B_PUBLIC_REFERENCE",
         "source_status": "PUBLIC_REFERENCE_DAY_DELAYED",
         "as_of": "2026-12-04",
-        "age_days": 3.5,
+        "age_days": 3.97,
         "expected_update": "T+1 business day",
         "max_age_days": 4,
         "importance": "CORE",
@@ -179,7 +179,7 @@
         "source_grade": "B_PUBLIC_REFERENCE",
         "source_status": "PUBLIC_REFERENCE_DAY_DELAYED",
         "as_of": "2026-12-04",
-        "age_days": 3.5,
+        "age_days": 3.97,
         "expected_update": "T+1/T+2 business day",
         "max_age_days": 5,
         "importance": "CORE",
@@ -215,7 +215,7 @@
         "source_grade": "B_MARKET_SOURCE_RESTRICTED",
         "source_status": "PUBLIC_WEB_DELAYED",
         "as_of": "2026-12-04",
-        "age_days": 3.5,
+        "age_days": 3.97,
         "expected_update": "Weekly or better",
         "max_age_days": 14,
         "importance": "SECONDARY",
@@ -227,7 +227,7 @@
         "source_grade": "B_MARKET_SOURCE_RESTRICTED",
         "source_status": "PUBLIC_WEB_DELAYED",
         "as_of": "2026-12-07",
-        "age_days": 0.5,
+        "age_days": 0.97,
         "expected_update": "Weekly or better",
         "max_age_days": 14,
         "importance": "SECONDARY",
@@ -259,7 +259,7 @@
       "source": "SMM_PUBLIC",
       "source_grade": "B_MARKET_SOURCE",
       "expected_update": "Weekly",
-      "age_days": 3.5,
+      "age_days": 3.97,
       "url": "https://www-old.metal.com/Zinc/202506030011",
       "error": null
     },
@@ -273,7 +273,7 @@
       "source": "SMM_ZINC_TABLE",
       "source_grade": "B_MARKET_SOURCE",
       "expected_update": "Weekly",
-      "age_days": 3.5,
+      "age_days": 3.97,
       "url": "https://www-old.metal.com/Zinc",
       "error": null
     },
@@ -287,7 +287,7 @@
       "source": "SMM_ZINC_TABLE",
       "source_grade": "B_MARKET_SOURCE",
       "expected_update": "Monthly",
-      "age_days": 6.5,
+      "age_days": 6.97,
       "url": "https://www-old.metal.com/Zinc",
       "error": null
     },
@@ -300,7 +300,7 @@
       "source": "Fastmarkets reported Teck / Korea Zinc annual benchmark",
       "source_grade": "B_VERIFIED_BENCHMARK",
       "expected_update": "Annual",
-      "age_days": 276.5,
+      "age_days": 276.97,
       "url": "https://www.fastmarkets.com/insights/teck-korea-zinc-benchmark-zinc-concentrate-tcs-85-per-tonne/",
       "notes": "Annual benchmark reference only. Do not substitute for China import spot TC or China domestic TC."
     },
@@ -317,44 +317,44 @@
   },
   "macro": {
     "Brent Oil": {
-      "value": 92.05000305175781,
-      "change_pct": 0.4583715059799154,
+      "value": 89.44000244140625,
+      "change_pct": -2.3900413376145013,
       "ticker": "BZ=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Natural Gas": {
-      "value": 3.496999979019165,
-      "change_pct": -2.4274589542870983,
+      "value": 3.503000020980835,
+      "change_pct": -2.260047074363314,
       "ticker": "NG=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "DXY": {
-      "value": 104.58200073242188,
-      "change_pct": -0.3031466051776732,
+      "value": 104.68900299072266,
+      "change_pct": -0.20114254727079395,
       "ticker": "DX-Y.NYB",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Copper": {
-      "value": 5.604499816894531,
-      "change_pct": 0.47507615460329333,
+      "value": 5.576499938964844,
+      "change_pct": -0.026893683779860567,
       "ticker": "HG=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Aluminium Proxy": {
-      "value": 2831.75,
-      "change_pct": -3.3284970555602977,
+      "value": 2779.0,
+      "change_pct": -5.129299308696766,
       "ticker": "ALI=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "USD/TWD": {
-      "value": 32.95000076293945,
-      "change_pct": 0.09721579705133099,
+      "value": 32.9640007019043,
+      "change_pct": 0.13974553542044355,
       "ticker": "TWD=X",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Silver": {
-      "value": 45.79999923706055,
-      "change_pct": 0.256114053965395,
+      "value": 45.45000076293945,
+      "change_pct": -0.5100319618582039,
       "ticker": "SI=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     }
@@ -28266,8 +28266,8 @@
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
         "expected_update": "US business-day daily",
         "retrieval_status": "CURRENT_FETCH",
-        "as_of": "2026-12-03",
-        "observations": 480,
+        "as_of": "2026-12-04",
+        "observations": 481,
         "history": [
           {
             "date": "2025-01-02",
@@ -30188,12 +30188,16 @@
           {
             "date": "2026-12-03",
             "value": 4.86
+          },
+          {
+            "date": "2026-12-04",
+            "value": 4.79
           }
         ],
-        "value": 4.86,
-        "age_days": 4,
-        "change_1d_bp": 0.0,
-        "change_5d_bp": 25.0,
+        "value": 4.79,
+        "age_days": 3,
+        "change_1d_bp": -7.0,
+        "change_5d_bp": 10.0,
         "largest_gap_days": 4,
         "current_provider_error": null
       },
@@ -30206,8 +30210,8 @@
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
         "expected_update": "US business-day daily",
         "retrieval_status": "CURRENT_FETCH",
-        "as_of": "2026-12-03",
-        "observations": 480,
+        "as_of": "2026-12-04",
+        "observations": 481,
         "history": [
           {
             "date": "2025-01-02",
@@ -32128,12 +32132,16 @@
           {
             "date": "2026-12-03",
             "value": 5.08
+          },
+          {
+            "date": "2026-12-04",
+            "value": 5.01
           }
         ],
-        "value": 5.08,
-        "age_days": 4,
-        "change_1d_bp": 1.0,
-        "change_5d_bp": 23.0,
+        "value": 5.01,
+        "age_days": 3,
+        "change_1d_bp": -7.0,
+        "change_5d_bp": 7.0,
         "largest_gap_days": 4,
         "current_provider_error": null
       },
@@ -32146,8 +32154,8 @@
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
         "expected_update": "US business-day daily",
         "retrieval_status": "CURRENT_FETCH",
-        "as_of": "2026-12-03",
-        "observations": 480,
+        "as_of": "2026-12-04",
+        "observations": 481,
         "history": [
           {
             "date": "2025-01-02",
@@ -34068,12 +34076,16 @@
           {
             "date": "2026-12-03",
             "value": 5.42
+          },
+          {
+            "date": "2026-12-04",
+            "value": 5.37
           }
         ],
-        "value": 5.42,
-        "age_days": 4,
-        "change_1d_bp": 0.0,
-        "change_5d_bp": 18.0,
+        "value": 5.37,
+        "age_days": 3,
+        "change_1d_bp": -5.0,
+        "change_5d_bp": 4.0,
         "largest_gap_days": 4,
         "current_provider_error": null
       },
@@ -34086,8 +34098,8 @@
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
         "expected_update": "US business-day daily",
         "retrieval_status": "CURRENT_FETCH",
-        "as_of": "2026-12-03",
-        "observations": 480,
+        "as_of": "2026-12-04",
+        "observations": 481,
         "history": [
           {
             "date": "2025-01-02",
@@ -36008,22 +36020,26 @@
           {
             "date": "2026-12-03",
             "value": 2.95
+          },
+          {
+            "date": "2026-12-04",
+            "value": 2.9
           }
         ],
-        "value": 2.95,
-        "age_days": 4,
-        "change_1d_bp": 4.0,
-        "change_5d_bp": 22.0,
+        "value": 2.9,
+        "age_days": 3,
+        "change_1d_bp": -5.0,
+        "change_5d_bp": 11.0,
         "largest_gap_days": 4,
         "current_provider_error": null
       }
     },
     "events": {
-      "checked_at": "2026-12-07T11:54:06.370226+00:00",
+      "checked_at": "2026-12-07T23:09:53.880227+00:00",
       "sources": {
         "BLS": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-07T11:54:06.370226+00:00",
+          "checked_at": "2026-12-07T23:09:53.880227+00:00",
           "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
           "method": "OFFICIAL_MONTHLY_HTML_FALLBACK",
           "attempts": [
@@ -36042,17 +36058,17 @@
         },
         "Fed": {
           "status": "VERIFIED_FETCH",
-          "checked_at": "2026-12-07T11:54:06.370226+00:00",
+          "checked_at": "2026-12-07T23:09:53.880227+00:00",
           "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
         },
         "BoJ": {
           "status": "VERIFIED_FETCH",
-          "checked_at": "2026-12-07T11:54:06.370226+00:00",
+          "checked_at": "2026-12-07T23:09:53.880227+00:00",
           "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
         },
         "NBS": {
           "status": "VERIFIED_FETCH",
-          "checked_at": "2026-12-07T11:54:06.370226+00:00",
+          "checked_at": "2026-12-07T23:09:53.880227+00:00",
           "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
         }
       },
@@ -36104,6 +36120,18 @@
           "status": "SCHEDULED_NOT_RELEASED",
           "watch": "核對工業生產、投資或PMI與鋅需求／價格反應；缺市場共識時不判定超出預期。",
           "markets": "LME Zinc／SHFE Zinc／USD"
+        },
+        {
+          "title": "BoJ金融政策會議最後一日",
+          "date": "2027-01-22",
+          "sort_time": "2027-01-22T00:00:00+09:00",
+          "taipei_display": "2027-01-22 Asia/Tokyo會議日／台灣公告時間未定",
+          "time_precision": "DATE_ONLY",
+          "source": "BoJ",
+          "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+          "status": "SCHEDULED_NOT_RELEASED",
+          "watch": "觀察公布後美元、利率與商品價格是否確認；避免把第一波反應直接當作突破。",
+          "markets": "USD/JPY／DXY／Gold"
         }
       ],
       "coverage": "BLS CPI/Employment, Fed, BoJ, NBS economic performance/PMI; unscheduled news not integrated",
@@ -36760,16 +36788,16 @@
     "supply_demand": null,
     "smelter_economics": 99.99996135587945,
     "physical_market": 98.20137900379085,
-    "macro": 52.73572993551428,
+    "macro": 48.208717329875185,
     "technical": 31.94037890630385
   },
   "component_coverage": 0.8,
-  "market_score": 63.923637585300035,
+  "market_score": 63.35776100959515,
   "market_regime": "BULL",
   "horizons": {
-    "5D": 41.5353565100027,
-    "20D": 49.53117117975175,
-    "60D": 55.92782291555099
+    "5D": 41.36559353729123,
+    "20D": 49.21993906311407,
+    "60D": 55.50341548377233
   },
   "market_quality": {
     "confidence": 81.0,
@@ -36800,7 +36828,7 @@
   "procurement_quality": {
     "confidence": 35,
     "status": "REVIEW_REQUIRED",
-    "max_age_days": 46.43587409684027
+    "max_age_days": 46.90507999137731
   },
   "procurement": {
     "status": "OK",
