@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-04T18:15:20.918268+00:00",
-  "run_date": "2026-12-04",
+  "run_time": "2026-12-07T11:53:49.054359+00:00",
+  "run_date": "2026-12-07",
   "model_version": "2.7.0",
   "market": {
-    "lme_cash": 3525.5,
-    "lme_3m": 3519.0,
-    "lme_inventory_t": 142275.0,
+    "lme_cash": 3538.5,
+    "lme_3m": 3541.5,
+    "lme_inventory_t": 142100.0,
     "cancelled_warrants_t": null,
     "tc_usd_t": -178.41,
     "physical_premium_usd_t": 80.0,
@@ -14,10 +14,10 @@
     "global_balance_kt": null,
     "smelter_utilization_pct": null,
     "lme_cash_bid": null,
-    "lme_cash_offer": 3525.5,
+    "lme_cash_offer": 3538.5,
     "lme_3m_bid": null,
-    "lme_3m_offer": 3519.0,
-    "lme_settlement": 3525.5,
+    "lme_3m_offer": 3541.5,
+    "lme_settlement": 3538.5,
     "lme_closing_stock_t": null,
     "live_warrants_t": null,
     "delivered_in_t": null,
@@ -25,38 +25,38 @@
     "tc_smelter_usd_t": -178.41,
     "tc_trader_usd_t": null,
     "tc_annual_benchmark_usd_t": null,
-    "as_of": "2026-12-04T18:15:20.921289+00:00",
+    "as_of": "2026-12-07T11:53:49.057127+00:00",
     "source": "adapter_chain",
     "field_sources": {
       "lme_cash": {
         "provider": "westmetall_lme_zinc",
         "status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-03"
+        "as_of": "2026-12-04"
       },
       "lme_cash_offer": {
         "provider": "westmetall_lme_zinc",
         "status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-03"
+        "as_of": "2026-12-04"
       },
       "lme_settlement": {
         "provider": "westmetall_lme_zinc",
         "status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-03"
+        "as_of": "2026-12-04"
       },
       "lme_3m": {
         "provider": "westmetall_lme_zinc",
         "status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-03"
+        "as_of": "2026-12-04"
       },
       "lme_3m_offer": {
         "provider": "westmetall_lme_zinc",
         "status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-03"
+        "as_of": "2026-12-04"
       },
       "lme_inventory_t": {
         "provider": "westmetall_lme_zinc",
         "status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-03"
+        "as_of": "2026-12-04"
       },
       "tc_usd_t": {
         "provider": "smm_tc_direct",
@@ -71,7 +71,7 @@
       "physical_premium_usd_t": {
         "provider": "smm_premium_direct",
         "status": "PUBLIC_WEB_DELAYED",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-07"
       }
     },
     "provider_status": {
@@ -102,7 +102,7 @@
       },
       "manual_market": {
         "status": "MANUAL_FALLBACK",
-        "as_of": "2026-12-04T18:15:20.921289+00:00",
+        "as_of": "2026-12-07T11:53:49.057127+00:00",
         "error": null
       },
       "lme_public_summary": {
@@ -123,7 +123,7 @@
       },
       "westmetall_lme_zinc": {
         "status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "error": null
       },
       "smm_tc_direct": {
@@ -134,12 +134,12 @@
       },
       "smm_premium_direct": {
         "status": "PUBLIC_WEB_DELAYED",
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "error": null,
         "redistribution_caution": true
       }
     },
-    "cash_3m": 6.5,
+    "cash_3m": -3.0,
     "cancelled_ratio_pct": null,
     "free_data_limitations": [
       "True LME Zinc 3M Daily OHLC is not exposed as a stable unauthenticated free API; free current-year viewing/download may require an LME account.",
@@ -154,8 +154,8 @@
         "source": "westmetall_lme_zinc",
         "source_grade": "B_PUBLIC_REFERENCE",
         "source_status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-03",
-        "age_days": 1.76,
+        "as_of": "2026-12-04",
+        "age_days": 3.5,
         "expected_update": "T+1 business day",
         "max_age_days": 4,
         "importance": "CORE",
@@ -166,8 +166,8 @@
         "source": "westmetall_lme_zinc",
         "source_grade": "B_PUBLIC_REFERENCE",
         "source_status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-03",
-        "age_days": 1.76,
+        "as_of": "2026-12-04",
+        "age_days": 3.5,
         "expected_update": "T+1 business day",
         "max_age_days": 4,
         "importance": "CORE",
@@ -178,8 +178,8 @@
         "source": "westmetall_lme_zinc",
         "source_grade": "B_PUBLIC_REFERENCE",
         "source_status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-03",
-        "age_days": 1.76,
+        "as_of": "2026-12-04",
+        "age_days": 3.5,
         "expected_update": "T+1/T+2 business day",
         "max_age_days": 5,
         "importance": "CORE",
@@ -215,7 +215,7 @@
         "source_grade": "B_MARKET_SOURCE_RESTRICTED",
         "source_status": "PUBLIC_WEB_DELAYED",
         "as_of": "2026-12-04",
-        "age_days": 0.76,
+        "age_days": 3.5,
         "expected_update": "Weekly or better",
         "max_age_days": 14,
         "importance": "SECONDARY",
@@ -226,8 +226,8 @@
         "source": "smm_premium_direct",
         "source_grade": "B_MARKET_SOURCE_RESTRICTED",
         "source_status": "PUBLIC_WEB_DELAYED",
-        "as_of": "2026-12-04",
-        "age_days": 0.76,
+        "as_of": "2026-12-07",
+        "age_days": 0.5,
         "expected_update": "Weekly or better",
         "max_age_days": 14,
         "importance": "SECONDARY",
@@ -259,7 +259,7 @@
       "source": "SMM_PUBLIC",
       "source_grade": "B_MARKET_SOURCE",
       "expected_update": "Weekly",
-      "age_days": 0.76,
+      "age_days": 3.5,
       "url": "https://www-old.metal.com/Zinc/202506030011",
       "error": null
     },
@@ -273,7 +273,7 @@
       "source": "SMM_ZINC_TABLE",
       "source_grade": "B_MARKET_SOURCE",
       "expected_update": "Weekly",
-      "age_days": 0.76,
+      "age_days": 3.5,
       "url": "https://www-old.metal.com/Zinc",
       "error": null
     },
@@ -287,7 +287,7 @@
       "source": "SMM_ZINC_TABLE",
       "source_grade": "B_MARKET_SOURCE",
       "expected_update": "Monthly",
-      "age_days": 3.76,
+      "age_days": 6.5,
       "url": "https://www-old.metal.com/Zinc",
       "error": null
     },
@@ -300,7 +300,7 @@
       "source": "Fastmarkets reported Teck / Korea Zinc annual benchmark",
       "source_grade": "B_VERIFIED_BENCHMARK",
       "expected_update": "Annual",
-      "age_days": 273.76,
+      "age_days": 276.5,
       "url": "https://www.fastmarkets.com/insights/teck-korea-zinc-benchmark-zinc-concentrate-tcs-85-per-tonne/",
       "notes": "Annual benchmark reference only. Do not substitute for China import spot TC or China domestic TC."
     },
@@ -317,44 +317,44 @@
   },
   "macro": {
     "Brent Oil": {
-      "value": 91.37000274658203,
-      "change_pct": -1.68926151665858,
+      "value": 92.05000305175781,
+      "change_pct": 0.4583715059799154,
       "ticker": "BZ=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Natural Gas": {
-      "value": 3.568000078201294,
-      "change_pct": -2.4870140388733697,
+      "value": 3.496999979019165,
+      "change_pct": -2.4274589542870983,
       "ticker": "NG=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "DXY": {
-      "value": 104.92900085449219,
-      "change_pct": -0.10567408612688345,
+      "value": 104.58200073242188,
+      "change_pct": -0.3031466051776732,
       "ticker": "DX-Y.NYB",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Copper": {
-      "value": 5.6529998779296875,
-      "change_pct": 0.6229947885721954,
+      "value": 5.604499816894531,
+      "change_pct": 0.47507615460329333,
       "ticker": "HG=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Aluminium Proxy": {
-      "value": 2884.5,
-      "change_pct": -1.670359638656893,
+      "value": 2831.75,
+      "change_pct": -3.3284970555602977,
       "ticker": "ALI=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "USD/TWD": {
-      "value": 33.0369987487793,
-      "change_pct": 0.22540283074570233,
+      "value": 32.95000076293945,
+      "change_pct": 0.09721579705133099,
       "ticker": "TWD=X",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Silver": {
-      "value": 46.16999816894531,
-      "change_pct": 0.5312883512020194,
+      "value": 45.79999923706055,
+      "change_pct": 0.256114053965395,
       "ticker": "SI=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     }
@@ -384,15 +384,15 @@
       "source": "westmetall_lme_3m_reference",
       "source_grade": "B_PUBLIC_REFERENCE",
       "series": "LME zinc 3M reference (Westmetall table)",
-      "as_of": "2026-12-03",
-      "observations": 488,
+      "as_of": "2026-12-04",
+      "observations": 489,
       "returns_20": 20,
-      "latest_close": 3519.0,
-      "sma_14": 3557.71,
-      "sma_30": 3684.0,
-      "ema_20": 3606.55,
-      "rsi_14": 39.38,
-      "close_indicator_sessions": 488,
+      "latest_close": 3541.5,
+      "sma_14": 3545.32,
+      "sma_30": 3677.85,
+      "ema_20": 3600.35,
+      "rsi_14": 41.83,
+      "close_indicator_sessions": 489,
       "material_gap_count": 0,
       "largest_gap_days": 5,
       "open_status": "MISSING_UNVERIFIED_SOURCE",
@@ -4300,6 +4300,14 @@
           "sma30": 3684.0,
           "ema20": 3606.55,
           "rsi14": 39.38
+        },
+        {
+          "date": "2026-12-04",
+          "close": 3541.5,
+          "sma14": 3545.32,
+          "sma30": 3677.85,
+          "ema20": 3600.35,
+          "rsi14": 41.83
         }
       ],
       "weekly_close_ranges": [
@@ -5108,15 +5116,15 @@
           "first_close": 3592.5,
           "highest_close": 3602.0,
           "lowest_close": 3519.0,
-          "last_close": 3519.0,
-          "sessions": 4
+          "last_close": 3541.5,
+          "sessions": 5
         }
       ],
       "coverage_start": "2025-01-02",
-      "coverage_end": "2026-12-03",
+      "coverage_end": "2026-12-04",
       "coverage_by_year": {
         "2025": 253,
-        "2026": 235
+        "2026": 236
       },
       "requested_history_start": "2025-01-01",
       "requested_start_covered": true,
@@ -5127,10 +5135,10 @@
         "reasons": [
           "Close 低於 EMA20",
           "EMA20 低於 SMA30",
-          "EMA20 近 5 個交易日斜率 -0.58%",
-          "SMA30 近 10 個交易日斜率 -1.76%",
-          "RSI14 39.38",
-          "Close 位於近 20 日收盤區間的 36% 位置"
+          "EMA20 近 5 個交易日斜率 -0.59%",
+          "SMA30 近 10 個交易日斜率 -1.68%",
+          "RSI14 41.83",
+          "Close 位於近 20 日收盤區間的 42% 位置"
         ],
         "components": {
           "close_vs_ema20": -20,
@@ -5140,16 +5148,16 @@
           "rsi14": -20,
           "close_position_20d": 0
         },
-        "ema20_slope_5d_pct": -0.58,
-        "sma30_slope_10d_pct": -1.76,
-        "close_position_20d_pct": 35.5,
-        "persistence_days": 16,
+        "ema20_slope_5d_pct": -0.59,
+        "sma30_slope_10d_pct": -1.68,
+        "close_position_20d_pct": 41.9,
+        "persistence_days": 17,
         "data_confidence": "MEDIUM",
-        "risk_level": "ELEVATED"
+        "risk_level": "NORMAL"
       },
       "returns_60": 60,
-      "volatility_20_pct": 24.97,
-      "volatility_60_pct": 20.22,
+      "volatility_20_pct": 23.56,
+      "volatility_60_pct": 19.81,
       "method": "Sample standard deviation of daily log returns × √252; historical, not a forecast",
       "retrieval_status": "CURRENT_FETCH",
       "retrieval_age_days": null,
@@ -5164,8 +5172,8 @@
       "source_grade": "A_OFFICIAL_EXCHANGE",
       "source_page": "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/",
       "selection_rule": "highest_open_interest_then_volume",
-      "as_of": "2026-12-03",
-      "observations": 465,
+      "as_of": "2026-12-04",
+      "observations": 466,
       "chart_points": [
         {
           "date": "2025-01-02",
@@ -13071,29 +13079,46 @@
           "volume": 128250,
           "open_interest": 86906,
           "roll": false
+        },
+        {
+          "date": "2026-12-04",
+          "contract": "zn2701",
+          "open": 23850.0,
+          "high": 24175.0,
+          "low": 23740.0,
+          "close": 23755.0,
+          "sma20": 24351.75,
+          "sma50": 25283.1,
+          "sma60": 25543.58,
+          "ema20": 24331.91,
+          "atr14": 454.87,
+          "rsi14": 38.08,
+          "volume": 146903,
+          "open_interest": 89416,
+          "roll": false
         }
       ],
       "roll_count": 23,
       "coverage_start": "2025-01-02",
-      "coverage_end": "2026-12-03",
+      "coverage_end": "2026-12-04",
       "trend": {
         "regime": "BEAR",
         "method": "Close vs SMA20 and SMA20 vs SMA50"
       },
       "latest_contract": "zn2701",
-      "latest_close": 24060.0,
-      "latest_open_interest": 86906,
+      "latest_close": 23755.0,
+      "latest_open_interest": 89416,
       "latest_session": {
-        "open": 24230.0,
-        "high": 24235.0,
-        "low": 23895.0,
-        "close": 24060.0,
-        "sma20": 24427.5,
-        "sma50": 25333.6,
-        "sma60": 25591.17,
-        "ema20": 24392.64,
-        "atr14": 456.4,
-        "rsi14": 41.7
+        "open": 23850.0,
+        "high": 24175.0,
+        "low": 23740.0,
+        "close": 23755.0,
+        "sma20": 24351.75,
+        "sma50": 25283.1,
+        "sma60": 25543.58,
+        "ema20": 24331.91,
+        "atr14": 454.87,
+        "rsi14": 38.08
       }
     },
     "cross_assets": {
@@ -13106,50 +13131,11 @@
         "unit": "USD/oz",
         "source": "Yahoo Finance public reference via yfinance",
         "source_grade": "B_PUBLIC_REFERENCE",
-        "as_of": "2026-12-03",
-        "observations": 379,
-        "coverage_start": "2025-06-04",
-        "coverage_end": "2026-12-03",
+        "as_of": "2026-12-04",
+        "observations": 377,
+        "coverage_start": "2025-06-09",
+        "coverage_end": "2026-12-04",
         "chart_points": [
-          {
-            "date": "2025-06-04",
-            "open": 3377.8,
-            "high": 3409.7,
-            "low": 3366.8999,
-            "close": 3399.2,
-            "sma20": null,
-            "sma60": null,
-            "ema20": null,
-            "atr14": null,
-            "rsi14": null,
-            "volume": 167220.0
-          },
-          {
-            "date": "2025-06-05",
-            "open": 3398.0,
-            "high": 3427.7,
-            "low": 3362.3,
-            "close": 3375.1001,
-            "sma20": null,
-            "sma60": null,
-            "ema20": null,
-            "atr14": null,
-            "rsi14": null,
-            "volume": 224859.0
-          },
-          {
-            "date": "2025-06-06",
-            "open": 3377.3999,
-            "high": 3398.3,
-            "low": 3328.8,
-            "close": 3346.6001,
-            "sma20": null,
-            "sma60": null,
-            "ema20": null,
-            "atr14": null,
-            "rsi14": null,
-            "volume": 185366.0
-          },
           {
             "date": "2025-06-09",
             "open": 3333.3999,
@@ -13289,7 +13275,7 @@
             "sma20": null,
             "sma60": null,
             "ema20": null,
-            "atr14": 52.8723,
+            "atr14": null,
             "rsi14": null,
             "volume": 227429.0
           },
@@ -13302,8 +13288,8 @@
             "sma20": null,
             "sma60": null,
             "ema20": null,
-            "atr14": 50.9386,
-            "rsi14": 25.1947,
+            "atr14": null,
+            "rsi14": null,
             "volume": 130010.0
           },
           {
@@ -13315,8 +13301,8 @@
             "sma20": null,
             "sma60": null,
             "ema20": null,
-            "atr14": 50.2573,
-            "rsi14": 26.3549,
+            "atr14": null,
+            "rsi14": null,
             "volume": 155584.0
           },
           {
@@ -13328,8 +13314,8 @@
             "sma20": null,
             "sma60": null,
             "ema20": null,
-            "atr14": 52.4889,
-            "rsi14": 21.855,
+            "atr14": 52.3804,
+            "rsi14": null,
             "volume": 218869.0
           },
           {
@@ -13341,8 +13327,8 @@
             "sma20": null,
             "sma60": null,
             "ema20": null,
-            "atr14": 53.8183,
-            "rsi14": 26.361,
+            "atr14": 53.7175,
+            "rsi14": 30.6479,
             "volume": 144201.0
           },
           {
@@ -13354,8 +13340,8 @@
             "sma20": null,
             "sma60": null,
             "ema20": null,
-            "atr14": 54.4598,
-            "rsi14": 34.8367,
+            "atr14": 54.3662,
+            "rsi14": 40.0182,
             "volume": 168854.0
           },
           {
@@ -13364,11 +13350,11 @@
             "high": 3371.0,
             "low": 3337.2,
             "close": 3359.7,
-            "sma20": 3368.045,
+            "sma20": null,
             "sma60": null,
-            "ema20": 3363.6586,
-            "atr14": 52.9841,
-            "rsi14": 36.6822,
+            "ema20": null,
+            "atr14": 52.8972,
+            "rsi14": 42.0026,
             "volume": 132187.0
           },
           {
@@ -13377,11 +13363,11 @@
             "high": 3376.8999,
             "low": 3321.3999,
             "close": 3342.8999,
-            "sma20": 3365.23,
+            "sma20": null,
             "sma60": null,
-            "ema20": 3361.6816,
-            "atr14": 53.1638,
-            "rsi14": 34.877,
+            "ema20": null,
+            "atr14": 53.0831,
+            "rsi14": 39.6079,
             "volume": 0.0
           },
           {
@@ -13390,11 +13376,11 @@
             "high": 3355.0,
             "low": 3332.8,
             "close": 3346.5,
-            "sma20": 3363.8,
+            "sma20": null,
             "sma60": null,
-            "ema20": 3360.2358,
-            "atr14": 50.9521,
-            "rsi14": 35.6083,
+            "ema20": null,
+            "atr14": 50.8772,
+            "rsi14": 40.3922,
             "volume": 0.0
           },
           {
@@ -13405,9 +13391,9 @@
             "close": 3342.8,
             "sma20": 3363.61,
             "sma60": null,
-            "ema20": 3358.5752,
-            "atr14": 50.777,
-            "rsi14": 35.1712,
+            "ema20": 3353.5473,
+            "atr14": 50.7074,
+            "rsi14": 39.8198,
             "volume": 235762.0
           },
           {
@@ -13418,9 +13404,9 @@
             "close": 3316.8999,
             "sma20": 3361.71,
             "sma60": null,
-            "ema20": 3354.6061,
-            "atr14": 51.4501,
-            "rsi14": 32.192,
+            "ema20": 3350.057,
+            "atr14": 51.3855,
+            "rsi14": 35.9768,
             "volume": 218029.0
           },
           {
@@ -13431,9 +13417,9 @@
             "close": 3321.0,
             "sma20": 3360.59,
             "sma60": null,
-            "ema20": 3351.4055,
-            "atr14": 50.3036,
-            "rsi14": 33.1573,
+            "ema20": 3347.2897,
+            "atr14": 50.2437,
+            "rsi14": 37.0131,
             "volume": 167968.0
           },
           {
@@ -13444,9 +13430,9 @@
             "close": 3325.7,
             "sma20": 3359.69,
             "sma60": null,
-            "ema20": 3348.9574,
-            "atr14": 48.1534,
-            "rsi14": 34.3116,
+            "ema20": 3345.2335,
+            "atr14": 48.0977,
+            "rsi14": 38.2471,
             "volume": 168190.0
           },
           {
@@ -13457,9 +13443,9 @@
             "close": 3364.0,
             "sma20": 3357.77,
             "sma60": null,
-            "ema20": 3350.39,
-            "atr14": 48.7067,
-            "rsi14": 42.9567,
+            "ema20": 3347.0208,
+            "atr14": 48.655,
+            "rsi14": 47.3066,
             "volume": 216883.0
           },
           {
@@ -13470,9 +13456,9 @@
             "close": 3359.1001,
             "sma20": 3353.085,
             "sma60": null,
-            "ema20": 3351.2196,
-            "atr14": 48.142,
-            "rsi14": 42.1916,
+            "ema20": 3348.1712,
+            "atr14": 48.0939,
+            "rsi14": 46.3694,
             "volume": 195336.0
           },
           {
@@ -13483,9 +13469,9 @@
             "close": 3336.7,
             "sma20": 3349.055,
             "sma60": null,
-            "ema20": 3349.8367,
-            "atr14": 48.1389,
-            "rsi14": 38.7905,
+            "ema20": 3347.0787,
+            "atr14": 48.0943,
+            "rsi14": 42.2485,
             "volume": 179884.0
           },
           {
@@ -13496,9 +13482,9 @@
             "close": 3359.1001,
             "sma20": 3346.665,
             "sma60": null,
-            "ema20": 3350.719,
-            "atr14": 48.9647,
-            "rsi14": 43.6798,
+            "ema20": 3348.2236,
+            "atr14": 48.9233,
+            "rsi14": 47.2929,
             "volume": 235160.0
           },
           {
@@ -13509,9 +13495,9 @@
             "close": 3345.3,
             "sma20": 3343.525,
             "sma60": null,
-            "ema20": 3350.2029,
-            "atr14": 48.6673,
-            "rsi14": 41.4815,
+            "ema20": 3347.9452,
+            "atr14": 48.6288,
+            "rsi14": 44.7024,
             "volume": 161740.0
           },
           {
@@ -13522,9 +13508,9 @@
             "close": 3358.3,
             "sma20": 3342.155,
             "sma60": null,
-            "ema20": 3350.974,
-            "atr14": 47.391,
-            "rsi14": 44.3241,
+            "ema20": 3348.9314,
+            "atr14": 47.3553,
+            "rsi14": 47.6135,
             "volume": 115413.0
           },
           {
@@ -13535,9 +13521,9 @@
             "close": 3406.3999,
             "sma20": 3342.725,
             "sma60": null,
-            "ema20": 3356.2527,
-            "atr14": 48.7131,
-            "rsi14": 53.3532,
+            "ema20": 3354.4045,
+            "atr14": 48.6799,
+            "rsi14": 56.6971,
             "volume": 191195.0
           },
           {
@@ -13548,9 +13534,9 @@
             "close": 3443.7,
             "sma20": 3348.215,
             "sma60": null,
-            "ema20": 3364.581,
-            "atr14": 48.9907,
-            "rsi14": 58.9172,
+            "ema20": 3362.9089,
+            "atr14": 48.9599,
+            "rsi14": 62.1745,
             "volume": 227372.0
           },
           {
@@ -13561,9 +13547,9 @@
             "close": 3397.6001,
             "sma20": 3350.94,
             "sma60": null,
-            "ema20": 3367.7257,
-            "atr14": 49.8557,
-            "rsi14": 50.8451,
+            "ema20": 3366.2128,
+            "atr14": 49.8271,
+            "rsi14": 53.2153,
             "volume": 263025.0
           },
           {
@@ -13574,9 +13560,9 @@
             "close": 3373.5,
             "sma20": 3352.215,
             "sma60": null,
-            "ema20": 3368.2756,
-            "atr14": 49.5731,
-            "rsi14": 47.204,
+            "ema20": 3366.9068,
+            "atr14": 49.5466,
+            "rsi14": 49.2221,
             "volume": 215271.0
           },
           {
@@ -13587,9 +13573,9 @@
             "close": 3335.6001,
             "sma20": 3354.615,
             "sma60": null,
-            "ema20": 3365.1637,
-            "atr14": 49.6822,
-            "rsi14": 42.0984,
+            "ema20": 3363.9252,
+            "atr14": 49.6576,
+            "rsi14": 43.6721,
             "volume": 196380.0
           },
           {
@@ -13600,9 +13586,9 @@
             "close": 3310.0,
             "sma20": 3354.73,
             "sma60": null,
-            "ema20": 3359.91,
-            "atr14": 49.3763,
-            "rsi14": 39.0277,
+            "ema20": 3358.7895,
+            "atr14": 49.3534,
+            "rsi14": 40.3617,
             "volume": 180215.0
           },
           {
@@ -13613,9 +13599,9 @@
             "close": 3324.0,
             "sma20": 3353.44,
             "sma60": null,
-            "ema20": 3356.49,
-            "atr14": 47.7423,
-            "rsi14": 41.539,
+            "ema20": 3355.4762,
+            "atr14": 47.721,
+            "rsi14": 42.9103,
             "volume": 113144.0
           },
           {
@@ -13626,9 +13612,9 @@
             "close": 3295.8,
             "sma20": 3350.245,
             "sma60": null,
-            "ema20": 3350.71,
-            "atr14": 49.1821,
-            "rsi14": 38.1321,
+            "ema20": 3349.7928,
+            "atr14": 49.1624,
+            "rsi14": 39.2699,
             "volume": 19252.0
           },
           {
@@ -13639,9 +13625,9 @@
             "close": 3293.2,
             "sma20": 3347.76,
             "sma60": null,
-            "ema20": 3345.2328,
-            "atr14": 48.462,
-            "rsi14": 37.824,
+            "ema20": 3344.403,
+            "atr14": 48.4437,
+            "rsi14": 38.9419,
             "volume": 158029.0
           },
           {
@@ -13652,9 +13638,9 @@
             "close": 3399.8,
             "sma20": 3350.425,
             "sma60": null,
-            "ema20": 3350.4297,
-            "atr14": 53.8361,
-            "rsi14": 54.1702,
+            "ema20": 3349.6789,
+            "atr14": 53.8191,
+            "rsi14": 55.3939,
             "volume": 229954.0
           },
           {
@@ -13665,9 +13651,9 @@
             "close": 3426.3999,
             "sma20": 3354.605,
             "sma60": null,
-            "ema20": 3357.665,
-            "atr14": 52.9621,
-            "rsi14": 57.1943,
+            "ema20": 3356.9856,
+            "atr14": 52.9463,
+            "rsi14": 58.4057,
             "volume": 138229.0
           },
           {
@@ -13678,9 +13664,9 @@
             "close": 3434.7,
             "sma20": 3360.495,
             "sma60": null,
-            "ema20": 3365.0016,
-            "atr14": 52.1505,
-            "rsi14": 58.1228,
+            "ema20": 3364.387,
+            "atr14": 52.1359,
+            "rsi14": 59.3285,
             "volume": 154163.0
           },
           {
@@ -13691,9 +13677,9 @@
             "close": 3433.3999,
             "sma20": 3366.115,
             "sma60": null,
-            "ema20": 3371.5158,
-            "atr14": 50.4827,
-            "rsi14": 57.9109,
+            "ema20": 3370.9597,
+            "atr14": 50.469,
+            "rsi14": 59.1073,
             "volume": 151580.0
           },
           {
@@ -13704,9 +13690,9 @@
             "close": 3453.7,
             "sma20": 3372.515,
             "sma60": null,
-            "ema20": 3379.3428,
-            "atr14": 50.7196,
-            "rsi14": 60.3423,
+            "ema20": 3378.8397,
+            "atr14": 50.707,
+            "rsi14": 61.5198,
             "volume": 249091.0
           },
           {
@@ -13717,9 +13703,9 @@
             "close": 3491.3,
             "sma20": 3378.88,
             "sma60": null,
-            "ema20": 3390.0054,
-            "atr14": 53.4611,
-            "rsi14": 64.4397,
+            "ema20": 3389.5502,
+            "atr14": 53.4493,
+            "rsi14": 65.5713,
             "volume": 321346.0
           },
           {
@@ -13730,9 +13716,9 @@
             "close": 3404.7,
             "sma20": 3381.16,
             "sma60": null,
-            "ema20": 3391.4049,
-            "atr14": 56.6639,
-            "rsi14": 51.2944,
+            "ema20": 3390.993,
+            "atr14": 56.6529,
+            "rsi14": 51.9931,
             "volume": 224513.0
           },
           {
@@ -13743,9 +13729,9 @@
             "close": 3399.0,
             "sma20": 3384.275,
             "sma60": null,
-            "ema20": 3392.1282,
-            "atr14": 54.8807,
-            "rsi14": 50.5633,
+            "ema20": 3391.7556,
+            "atr14": 54.8706,
+            "rsi14": 51.241,
             "volume": 193820.0
           },
           {
@@ -13756,9 +13742,9 @@
             "close": 3408.3,
             "sma20": 3386.735,
             "sma60": null,
-            "ema20": 3393.6684,
-            "atr14": 53.0964,
-            "rsi14": 51.7712,
+            "ema20": 3393.3313,
+            "atr14": 53.087,
+            "rsi14": 52.4496,
             "volume": 135846.0
           },
           {
@@ -13769,9 +13755,9 @@
             "close": 3383.2,
             "sma20": 3388.63,
             "sma60": null,
-            "ema20": 3392.6714,
-            "atr14": 52.7538,
-            "rsi14": 48.3384,
+            "ema20": 3392.3664,
+            "atr14": 52.7451,
+            "rsi14": 48.9248,
             "volume": 165697.0
           },
           {
@@ -13782,9 +13768,9 @@
             "close": 3382.6001,
             "sma20": 3389.845,
             "sma60": null,
-            "ema20": 3391.7122,
-            "atr14": 50.2071,
-            "rsi14": 48.2561,
+            "ema20": 3391.4363,
+            "atr14": 50.199,
+            "rsi14": 48.8403,
             "volume": 118486.0
           },
           {
@@ -13795,9 +13781,9 @@
             "close": 3378.0,
             "sma20": 3388.425,
             "sma60": null,
-            "ema20": 3390.4063,
-            "atr14": 49.1637,
-            "rsi14": 47.5866,
+            "ema20": 3390.1566,
+            "atr14": 49.1562,
+            "rsi14": 48.1537,
             "volume": 119141.0
           },
           {
@@ -13808,9 +13794,9 @@
             "close": 3358.7,
             "sma20": 3384.175,
             "sma60": null,
-            "ema20": 3387.3867,
-            "atr14": 47.9092,
-            "rsi14": 44.7795,
+            "ema20": 3387.1607,
+            "atr14": 47.9022,
+            "rsi14": 45.2775,
             "volume": 133497.0
           },
           {
@@ -13821,9 +13807,9 @@
             "close": 3388.5,
             "sma20": 3383.72,
             "sma60": null,
-            "ema20": 3387.4927,
-            "atr14": 47.4085,
-            "rsi14": 49.7121,
+            "ema20": 3387.2883,
+            "atr14": 47.402,
+            "rsi14": 50.2214,
             "volume": 135521.0
           },
           {
@@ -13834,9 +13820,9 @@
             "close": 3381.6001,
             "sma20": 3384.125,
             "sma60": null,
-            "ema20": 3386.9315,
-            "atr14": 45.9508,
-            "rsi14": 48.629,
+            "ema20": 3386.7466,
+            "atr14": 45.9448,
+            "rsi14": 49.115,
             "volume": 123500.0
           },
           {
@@ -13847,9 +13833,9 @@
             "close": 3418.5,
             "sma20": 3388.27,
             "sma60": null,
-            "ema20": 3389.938,
-            "atr14": 46.9971,
-            "rsi14": 54.3566,
+            "ema20": 3389.7707,
+            "atr14": 46.9915,
+            "rsi14": 54.8445,
             "volume": 186037.0
           },
           {
@@ -13860,9 +13846,9 @@
             "close": 3417.5,
             "sma20": 3393.645,
             "sma60": null,
-            "ema20": 3392.563,
-            "atr14": 44.7831,
-            "rsi14": 54.1803,
+            "ema20": 3392.4116,
+            "atr14": 44.7779,
+            "rsi14": 54.6649,
             "volume": 97780.0
           },
           {
@@ -13873,9 +13859,9 @@
             "close": 3433.0,
             "sma20": 3399.095,
             "sma60": null,
-            "ema20": 3396.4141,
-            "atr14": 44.9557,
-            "rsi14": 56.5335,
+            "ema20": 3396.2771,
+            "atr14": 44.9509,
+            "rsi14": 57.015,
             "volume": 176297.0
           },
           {
@@ -13885,10 +13871,10 @@
             "low": 3422.2,
             "close": 3448.6001,
             "sma20": 3406.735,
-            "sma60": 3375.0083,
-            "ema20": 3401.3842,
-            "atr14": 43.9089,
-            "rsi14": 58.8256,
+            "sma60": null,
+            "ema20": 3401.2603,
+            "atr14": 43.9044,
+            "rsi14": 59.3018,
             "volume": 153806.0
           },
           {
@@ -13898,10 +13884,10 @@
             "low": 3442.5,
             "close": 3474.3,
             "sma20": 3415.79,
-            "sma60": 3376.26,
-            "ema20": 3408.3286,
-            "atr14": 43.3582,
-            "rsi14": 62.3481,
+            "sma60": null,
+            "ema20": 3408.2165,
+            "atr14": 43.3541,
+            "rsi14": 62.8117,
             "volume": 156602.0
           },
           {
@@ -13911,10 +13897,10 @@
             "low": 3463.0,
             "close": 3516.1001,
             "sma20": 3421.605,
-            "sma60": 3378.61,
-            "ema20": 3418.5925,
-            "atr14": 44.2255,
-            "rsi14": 67.2549,
+            "sma60": null,
+            "ema20": 3418.4911,
+            "atr14": 44.2216,
+            "rsi14": 67.6921,
             "volume": 0.0
           },
           {
@@ -13925,9 +13911,9 @@
             "close": 3592.2,
             "sma20": 3429.895,
             "sma60": 3382.7033,
-            "ema20": 3435.1266,
-            "atr14": 47.9522,
-            "rsi14": 73.9188,
+            "ema20": 3435.0348,
+            "atr14": 47.9487,
+            "rsi14": 74.3038,
             "volume": 374141.0
           },
           {
@@ -13938,9 +13924,9 @@
             "close": 3635.5,
             "sma20": 3439.935,
             "sma60": 3387.38,
-            "ema20": 3454.2098,
-            "atr14": 47.9485,
-            "rsi14": 76.8106,
+            "ema20": 3454.1267,
+            "atr14": 47.9452,
+            "rsi14": 77.1671,
             "volume": 220786.0
           },
           {
@@ -13951,9 +13937,9 @@
             "close": 3606.7,
             "sma20": 3448.6,
             "sma60": 3391.7683,
-            "ema20": 3468.7326,
-            "atr14": 48.9379,
-            "rsi14": 71.1592,
+            "ema20": 3468.6575,
+            "atr14": 48.9348,
+            "rsi14": 71.4633,
             "volume": 232579.0
           },
           {
@@ -13964,9 +13950,9 @@
             "close": 3653.3,
             "sma20": 3458.58,
             "sma60": 3396.9283,
-            "ema20": 3486.3105,
-            "atr14": 49.7352,
-            "rsi14": 74.4366,
+            "ema20": 3486.2425,
+            "atr14": 49.7323,
+            "rsi14": 74.7194,
             "volume": 237651.0
           },
           {
@@ -13977,9 +13963,9 @@
             "close": 3677.3999,
             "sma20": 3467.885,
             "sma60": 3401.5117,
-            "ema20": 3504.5095,
-            "atr14": 50.7541,
-            "rsi14": 75.9582,
+            "ema20": 3504.448,
+            "atr14": 50.7515,
+            "rsi14": 76.2299,
             "volume": 227640.0
           },
           {
@@ -13990,9 +13976,9 @@
             "close": 3682.2,
             "sma20": 3481.76,
             "sma60": 3405.335,
-            "ema20": 3521.4324,
-            "atr14": 50.8074,
-            "rsi14": 76.2613,
+            "ema20": 3521.3767,
+            "atr14": 50.8049,
+            "rsi14": 76.5307,
             "volume": 262656.0
           },
           {
@@ -14003,9 +13989,9 @@
             "close": 3682.0,
             "sma20": 3495.91,
             "sma60": 3409.7467,
-            "ema20": 3536.7245,
-            "atr14": 50.4712,
-            "rsi14": 76.2182,
+            "ema20": 3536.6742,
+            "atr14": 50.4689,
+            "rsi14": 76.4873,
             "volume": 182028.0
           },
           {
@@ -14016,9 +14002,9 @@
             "close": 3673.6001,
             "sma20": 3509.175,
             "sma60": 3414.1917,
-            "ema20": 3549.7603,
-            "atr14": 49.4732,
-            "rsi14": 74.3178,
+            "ema20": 3549.7147,
+            "atr14": 49.4711,
+            "rsi14": 74.5732,
             "volume": 214612.0
           },
           {
@@ -14029,9 +14015,9 @@
             "close": 3686.3999,
             "sma20": 3524.335,
             "sma60": 3418.83,
-            "ema20": 3562.7736,
-            "atr14": 47.9537,
-            "rsi14": 75.3273,
+            "ema20": 3562.7324,
+            "atr14": 47.9517,
+            "rsi14": 75.5762,
             "volume": 154559.0
           },
           {
@@ -14042,9 +14028,9 @@
             "close": 3719.0,
             "sma20": 3541.155,
             "sma60": 3424.385,
-            "ema20": 3577.6523,
-            "atr14": 48.9641,
-            "rsi14": 77.7285,
+            "ema20": 3577.615,
+            "atr14": 48.9623,
+            "rsi14": 77.9608,
             "volume": 189452.0
           },
           {
@@ -14055,9 +14041,9 @@
             "close": 3725.1001,
             "sma20": 3558.51,
             "sma60": 3429.8867,
-            "ema20": 3591.6949,
-            "atr14": 47.4738,
-            "rsi14": 78.1569,
+            "ema20": 3591.6612,
+            "atr14": 47.4721,
+            "rsi14": 78.386,
             "volume": 192295.0
           },
           {
@@ -14068,9 +14054,9 @@
             "close": 3717.8,
             "sma20": 3576.465,
             "sma60": 3436.285,
-            "ema20": 3603.705,
-            "atr14": 48.69,
-            "rsi14": 76.2664,
+            "ema20": 3603.6744,
+            "atr14": 48.6884,
+            "rsi14": 76.4841,
             "volume": 256047.0
           },
           {
@@ -14081,9 +14067,9 @@
             "close": 3678.3,
             "sma20": 3590.955,
             "sma60": 3441.8717,
-            "ema20": 3610.8093,
-            "atr14": 49.305,
-            "rsi14": 66.8445,
+            "ema20": 3610.7816,
+            "atr14": 49.3035,
+            "rsi14": 67.01,
             "volume": 224128.0
           },
           {
@@ -14094,9 +14080,9 @@
             "close": 3705.8,
             "sma20": 3607.165,
             "sma60": 3447.835,
-            "ema20": 3619.856,
-            "atr14": 49.7261,
-            "rsi14": 69.6551,
+            "ema20": 3619.831,
+            "atr14": 49.7247,
+            "rsi14": 69.8135,
             "volume": 186954.0
           },
           {
@@ -14107,9 +14093,9 @@
             "close": 3775.1001,
             "sma20": 3624.995,
             "sma60": 3455.96,
-            "ema20": 3634.6411,
-            "atr14": 51.7099,
-            "rsi14": 75.3306,
+            "ema20": 3634.6185,
+            "atr14": 51.7087,
+            "rsi14": 75.4706,
             "volume": 219170.0
           },
           {
@@ -14120,9 +14106,9 @@
             "close": 3815.7,
             "sma20": 3644.905,
             "sma60": 3464.4267,
-            "ema20": 3651.8848,
-            "atr14": 51.745,
-            "rsi14": 77.9344,
+            "ema20": 3651.8644,
+            "atr14": 51.7438,
+            "rsi14": 78.0642,
             "volume": 291564.0
           },
           {
@@ -14133,9 +14119,9 @@
             "close": 3768.1001,
             "sma20": 3661.66,
             "sma60": 3471.3983,
-            "ema20": 3662.953,
-            "atr14": 52.7632,
-            "rsi14": 68.7698,
+            "ema20": 3662.9345,
+            "atr14": 52.7621,
+            "rsi14": 68.87,
             "volume": 236560.0
           },
           {
@@ -14146,9 +14132,9 @@
             "close": 3771.1001,
             "sma20": 3677.785,
             "sma60": 3478.255,
-            "ema20": 3673.2527,
-            "atr14": 51.8801,
-            "rsi14": 69.0171,
+            "ema20": 3673.2359,
+            "atr14": 51.8791,
+            "rsi14": 69.1168,
             "volume": 262183.0
           },
           {
@@ -14159,9 +14145,9 @@
             "close": 3809.0,
             "sma20": 3694.52,
             "sma60": 3486.0233,
-            "ema20": 3686.181,
-            "atr14": 51.7744,
-            "rsi14": 72.0303,
+            "ema20": 3686.1659,
+            "atr14": 51.7734,
+            "rsi14": 72.1245,
             "volume": 214083.0
           },
           {
@@ -14172,9 +14158,9 @@
             "close": 3855.2,
             "sma20": 3711.475,
             "sma60": 3494.5017,
-            "ema20": 3702.278,
-            "atr14": 53.6619,
-            "rsi14": 75.1969,
+            "ema20": 3702.2643,
+            "atr14": 53.661,
+            "rsi14": 75.2844,
             "volume": 258145.0
           },
           {
@@ -14185,9 +14171,9 @@
             "close": 3873.2,
             "sma20": 3725.525,
             "sma60": 3503.3417,
-            "ema20": 3718.5563,
-            "atr14": 55.4432,
-            "rsi14": 76.3216,
+            "ema20": 3718.5439,
+            "atr14": 55.4424,
+            "rsi14": 76.4065,
             "volume": 312257.0
           },
           {
@@ -14198,9 +14184,9 @@
             "close": 3897.5,
             "sma20": 3738.625,
             "sma60": 3513.0183,
-            "ema20": 3735.5986,
-            "atr14": 55.0187,
-            "rsi14": 77.7862,
+            "ema20": 3735.5874,
+            "atr14": 55.0179,
+            "rsi14": 77.8675,
             "volume": 290470.0
           },
           {
@@ -14211,9 +14197,9 @@
             "close": 3868.1001,
             "sma20": 3751.695,
             "sma60": 3522.1367,
-            "ema20": 3748.2178,
-            "atr14": 56.8388,
-            "rsi14": 71.985,
+            "ema20": 3748.2076,
+            "atr14": 56.8381,
+            "rsi14": 72.0542,
             "volume": 284217.0
           },
           {
@@ -14224,9 +14210,9 @@
             "close": 3908.8999,
             "sma20": 3764.475,
             "sma60": 3531.8567,
-            "ema20": 3763.5208,
-            "atr14": 56.7574,
-            "rsi14": 74.7944,
+            "ema20": 3763.5116,
+            "atr14": 56.7568,
+            "rsi14": 74.8592,
             "volume": 218284.0
           },
           {
@@ -14237,9 +14223,9 @@
             "close": 3976.3,
             "sma20": 3779.42,
             "sma60": 3542.0617,
-            "ema20": 3783.7855,
-            "atr14": 58.8176,
-            "rsi14": 78.6104,
+            "ema20": 3783.7772,
+            "atr14": 58.817,
+            "rsi14": 78.6684,
             "volume": 278143.0
           },
           {
@@ -14250,9 +14236,9 @@
             "close": 4004.3999,
             "sma20": 3795.53,
             "sma60": 3552.8167,
-            "ema20": 3804.7964,
-            "atr14": 58.2735,
-            "rsi14": 79.9718,
+            "ema20": 3804.7889,
+            "atr14": 58.273,
+            "rsi14": 80.0271,
             "volume": 297512.0
           },
           {
@@ -14263,9 +14249,9 @@
             "close": 4070.5,
             "sma20": 3814.955,
             "sma60": 3565.0467,
-            "ema20": 3830.1015,
-            "atr14": 59.5826,
-            "rsi14": 82.7527,
+            "ema20": 3830.0947,
+            "atr14": 59.582,
+            "rsi14": 82.8021,
             "volume": 348778.0
           },
           {
@@ -14276,9 +14262,9 @@
             "close": 3972.6001,
             "sma20": 3829.905,
             "sma60": 3575.2717,
-            "ema20": 3843.6728,
-            "atr14": 63.8981,
-            "rsi14": 67.7486,
+            "ema20": 3843.6667,
+            "atr14": 63.8976,
+            "rsi14": 67.7813,
             "volume": 461023.0
           },
           {
@@ -14289,9 +14275,9 @@
             "close": 4000.3999,
             "sma20": 3845.605,
             "sma60": 3586.19,
-            "ema20": 3858.5992,
-            "atr14": 64.8625,
-            "rsi14": 69.4429,
+            "ema20": 3858.5936,
+            "atr14": 64.8621,
+            "rsi14": 69.4747,
             "volume": 357542.0
           },
           {
@@ -14302,9 +14288,9 @@
             "close": 4133.0,
             "sma20": 3866.305,
             "sma60": 3599.1017,
-            "ema20": 3884.7326,
-            "atr14": 70.0009,
-            "rsi14": 75.9364,
+            "ema20": 3884.7276,
+            "atr14": 70.0005,
+            "rsi14": 75.964,
             "volume": 357542.0
           },
           {
@@ -14315,9 +14301,9 @@
             "close": 4163.3999,
             "sma20": 3888.22,
             "sma60": 3611.7183,
-            "ema20": 3911.2724,
-            "atr14": 71.1366,
-            "rsi14": 77.136,
+            "ema20": 3911.2678,
+            "atr14": 71.1362,
+            "rsi14": 77.1626,
             "volume": 405991.0
           },
           {
@@ -14328,9 +14314,9 @@
             "close": 4201.6001,
             "sma20": 3912.41,
             "sma60": 3624.35,
-            "ema20": 3938.9226,
-            "atr14": 71.6625,
-            "rsi14": 78.581,
+            "ema20": 3938.9185,
+            "atr14": 71.6622,
+            "rsi14": 78.6064,
             "volume": 309914.0
           },
           {
@@ -14341,9 +14327,9 @@
             "close": 4304.6001,
             "sma20": 3943.725,
             "sma60": 3639.4667,
-            "ema20": 3973.749,
-            "atr14": 76.9081,
-            "rsi14": 81.9021,
+            "ema20": 3973.7453,
+            "atr14": 76.9077,
+            "rsi14": 81.9246,
             "volume": 375196.0
           },
           {
@@ -14354,9 +14340,9 @@
             "close": 4213.2998,
             "sma20": 3969.1,
             "sma60": 3653.4633,
-            "ema20": 3996.5634,
-            "atr14": 85.4146,
-            "rsi14": 71.3424,
+            "ema20": 3996.56,
+            "atr14": 85.4143,
+            "rsi14": 71.3593,
             "volume": 569847.0
           },
           {
@@ -14367,9 +14353,9 @@
             "close": 4359.3999,
             "sma20": 3998.315,
             "sma60": 3670.5267,
-            "ema20": 4031.1193,
-            "atr14": 92.5065,
-            "rsi14": 76.5522,
+            "ema20": 4031.1162,
+            "atr14": 92.5062,
+            "rsi14": 76.5671,
             "volume": 338235.0
           },
           {
@@ -14380,9 +14366,9 @@
             "close": 4109.1001,
             "sma20": 4012.985,
             "sma60": 3683.845,
-            "ema20": 4038.546,
-            "atr14": 107.3703,
-            "rsi14": 57.3248,
+            "ema20": 4038.5432,
+            "atr14": 107.37,
+            "rsi14": 57.333,
             "volume": 535325.0
           },
           {
@@ -14393,9 +14379,9 @@
             "close": 4065.3999,
             "sma20": 4027.85,
             "sma60": 3696.2017,
-            "ema20": 4041.1035,
-            "atr14": 110.6867,
-            "rsi14": 54.7398,
+            "ema20": 4041.101,
+            "atr14": 110.6865,
+            "rsi14": 54.7472,
             "volume": 468711.0
           },
           {
@@ -14406,9 +14392,9 @@
             "close": 4145.6001,
             "sma20": 4046.575,
             "sma60": 3710.365,
-            "ema20": 4051.0556,
-            "atr14": 110.3591,
-            "rsi14": 58.4435,
+            "ema20": 4051.0533,
+            "atr14": 110.3589,
+            "rsi14": 58.4508,
             "volume": 271973.0
           },
           {
@@ -14419,9 +14405,9 @@
             "close": 4137.7998,
             "sma20": 4063.015,
             "sma60": 3724.4417,
-            "ema20": 4059.3169,
-            "atr14": 109.8549,
-            "rsi14": 57.9469,
+            "ema20": 4059.3149,
+            "atr14": 109.8547,
+            "rsi14": 57.954,
             "volume": 297599.0
           },
           {
@@ -14432,9 +14418,9 @@
             "close": 4019.7,
             "sma20": 4071.24,
             "sma60": 3734.7733,
-            "ema20": 4055.5439,
-            "atr14": 112.8581,
-            "rsi14": 50.8945,
+            "ema20": 4055.542,
+            "atr14": 112.8579,
+            "rsi14": 50.8999,
             "volume": 330749.0
           },
           {
@@ -14445,9 +14431,9 @@
             "close": 3983.1001,
             "sma20": 4076.735,
             "sma60": 3744.0517,
-            "ema20": 4048.6445,
-            "atr14": 114.2896,
-            "rsi14": 48.9079,
+            "ema20": 4048.6428,
+            "atr14": 114.2895,
+            "rsi14": 48.913,
             "volume": 338428.0
           },
           {
@@ -14458,9 +14444,9 @@
             "close": 4000.7,
             "sma20": 4081.895,
             "sma60": 3753.485,
-            "ema20": 4044.0783,
-            "atr14": 114.4261,
-            "rsi14": 49.9202,
+            "ema20": 4044.0768,
+            "atr14": 114.4259,
+            "rsi14": 49.9253,
             "volume": 288266.0
           },
           {
@@ -14471,9 +14457,9 @@
             "close": 4015.8999,
             "sma20": 4089.285,
             "sma60": 3763.1933,
-            "ema20": 4041.3947,
-            "atr14": 114.5671,
-            "rsi14": 50.8264,
+            "ema20": 4041.3933,
+            "atr14": 114.5669,
+            "rsi14": 50.8314,
             "volume": 246321.0
           },
           {
@@ -14484,9 +14470,9 @@
             "close": 3996.5,
             "sma20": 4093.665,
             "sma60": 3772.24,
-            "ema20": 4037.119,
-            "atr14": 111.9266,
-            "rsi14": 49.593,
+            "ema20": 4037.1177,
+            "atr14": 111.9264,
+            "rsi14": 49.5978,
             "volume": 237172.0
           },
           {
@@ -14497,9 +14483,9 @@
             "close": 4014.0,
             "sma20": 4095.55,
             "sma60": 3780.9517,
-            "ema20": 4034.9172,
-            "atr14": 109.0604,
-            "rsi14": 50.7539,
+            "ema20": 4034.9161,
+            "atr14": 109.0603,
+            "rsi14": 50.7587,
             "volume": 0.0
           },
           {
@@ -14510,9 +14496,9 @@
             "close": 3960.5,
             "sma20": 4093.355,
             "sma60": 3790.215,
-            "ema20": 4027.8298,
-            "atr14": 107.0489,
-            "rsi14": 47.1767,
+            "ema20": 4027.8288,
+            "atr14": 107.0488,
+            "rsi14": 47.1808,
             "volume": 250259.0
           },
           {
@@ -14523,9 +14509,9 @@
             "close": 3992.8999,
             "sma20": 4089.475,
             "sma60": 3800.1133,
-            "ema20": 4024.5032,
-            "atr14": 104.0454,
-            "rsi14": 49.4981,
+            "ema20": 4024.5022,
+            "atr14": 104.0453,
+            "rsi14": 49.5023,
             "volume": 175161.0
           },
           {
@@ -14536,9 +14522,9 @@
             "close": 3991.0,
             "sma20": 4090.395,
             "sma60": 3809.825,
-            "ema20": 4021.3124,
-            "atr14": 100.5779,
-            "rsi14": 49.3612,
+            "ema20": 4021.3116,
+            "atr14": 100.5778,
+            "rsi14": 49.3653,
             "volume": 188688.0
           },
           {
@@ -14549,9 +14535,9 @@
             "close": 4009.8,
             "sma20": 4090.865,
             "sma60": 3820.2683,
-            "ema20": 4020.216,
-            "atr14": 97.2652,
-            "rsi14": 50.8118,
+            "ema20": 4020.2152,
+            "atr14": 97.2651,
+            "rsi14": 50.816,
             "volume": 208649.0
           },
           {
@@ -14562,9 +14548,9 @@
             "close": 4122.0,
             "sma20": 4090.315,
             "sma60": 3832.5917,
-            "ema20": 4029.9097,
-            "atr14": 98.8748,
-            "rsi14": 58.4603,
+            "ema20": 4029.909,
+            "atr14": 98.8747,
+            "rsi14": 58.4643,
             "volume": 253812.0
           },
           {
@@ -14575,9 +14561,9 @@
             "close": 4116.2998,
             "sma20": 4087.96,
             "sma60": 3844.8967,
-            "ema20": 4038.1373,
-            "atr14": 95.5409,
-            "rsi14": 57.9671,
+            "ema20": 4038.1367,
+            "atr14": 95.5408,
+            "rsi14": 57.9711,
             "volume": 252249.0
           },
           {
@@ -14588,9 +14574,9 @@
             "close": 4213.6001,
             "sma20": 4088.56,
             "sma60": 3859.145,
-            "ema20": 4054.8481,
-            "atr14": 96.8666,
-            "rsi14": 63.61,
+            "ema20": 4054.8475,
+            "atr14": 96.8665,
+            "rsi14": 63.6139,
             "volume": 296796.0
           },
           {
@@ -14601,9 +14587,9 @@
             "close": 4194.5,
             "sma20": 4083.055,
             "sma60": 3872.5783,
-            "ema20": 4068.1482,
+            "ema20": 4068.1477,
             "atr14": 97.1975,
-            "rsi14": 61.8546,
+            "rsi14": 61.8582,
             "volume": 319216.0
           },
           {
@@ -14614,9 +14600,9 @@
             "close": 4094.2,
             "sma20": 4077.1,
             "sma60": 3884.455,
-            "ema20": 4070.6294,
-            "atr14": 103.2906,
-            "rsi14": 53.5042,
+            "ema20": 4070.6289,
+            "atr14": 103.2905,
+            "rsi14": 53.5069,
             "volume": 342176.0
           },
           {
@@ -14627,9 +14613,9 @@
             "close": 4074.5,
             "sma20": 4062.855,
             "sma60": 3895.3883,
-            "ema20": 4070.998,
-            "atr14": 103.1127,
-            "rsi14": 52.0188,
+            "ema20": 4070.9976,
+            "atr14": 103.1126,
+            "rsi14": 52.0213,
             "volume": 235352.0
           },
           {
@@ -14640,9 +14626,9 @@
             "close": 4066.5,
             "sma20": 4060.725,
             "sma60": 3906.205,
-            "ema20": 4070.5696,
-            "atr14": 101.9118,
-            "rsi14": 51.3948,
+            "ema20": 4070.5692,
+            "atr14": 101.9117,
+            "rsi14": 51.3973,
             "volume": 233302.0
           },
           {
@@ -14653,9 +14639,9 @@
             "close": 4082.8,
             "sma20": 4061.595,
             "sma60": 3917.035,
-            "ema20": 4071.7344,
-            "atr14": 100.2538,
-            "rsi14": 52.6413,
+            "ema20": 4071.7341,
+            "atr14": 100.2537,
+            "rsi14": 52.6438,
             "volume": 233696.0
           },
           {
@@ -14666,9 +14652,9 @@
             "close": 4060.0,
             "sma20": 4057.315,
             "sma60": 3927.225,
-            "ema20": 4070.6169,
-            "atr14": 98.4928,
-            "rsi14": 50.6833,
+            "ema20": 4070.6165,
+            "atr14": 98.4927,
+            "rsi14": 50.6856,
             "volume": 272355.0
           },
           {
@@ -14679,9 +14665,9 @@
             "close": 4079.5,
             "sma20": 4054.4,
             "sma60": 3937.3117,
-            "ema20": 4071.4629,
+            "ema20": 4071.4626,
             "atr14": 97.379,
-            "rsi14": 52.3169,
+            "rsi14": 52.3192,
             "volume": 257813.0
           },
           {
@@ -14692,9 +14678,9 @@
             "close": 4094.2,
             "sma20": 4058.125,
             "sma60": 3946.9467,
-            "ema20": 4073.6283,
+            "ema20": 4073.6281,
             "atr14": 97.6948,
-            "rsi14": 53.5656,
+            "rsi14": 53.5679,
             "volume": 223055.0
           },
           {
@@ -14705,9 +14691,9 @@
             "close": 4140.0,
             "sma20": 4065.97,
             "sma60": 3956.0767,
-            "ema20": 4079.9494,
+            "ema20": 4079.9492,
             "atr14": 95.1523,
-            "rsi14": 57.3161,
+            "rsi14": 57.3183,
             "volume": 132704.0
           },
           {
@@ -14718,9 +14704,9 @@
             "close": 4165.2002,
             "sma20": 4074.195,
             "sma60": 3964.905,
-            "ema20": 4088.0685,
-            "atr14": 91.4629,
-            "rsi14": 59.2656,
+            "ema20": 4088.0683,
+            "atr14": 91.4628,
+            "rsi14": 59.2678,
             "volume": 25088.0
           },
           {
@@ -14731,9 +14717,9 @@
             "close": 4254.8999,
             "sma20": 4086.145,
             "sma60": 3975.7083,
-            "ema20": 4103.9572,
-            "atr14": 91.9227,
-            "rsi14": 65.3348,
+            "ema20": 4103.9571,
+            "atr14": 91.9226,
+            "rsi14": 65.3369,
             "volume": 154806.0
           },
           {
@@ -14744,9 +14730,9 @@
             "close": 4274.7998,
             "sma20": 4100.06,
             "sma60": 3986.0667,
-            "ema20": 4120.228,
+            "ema20": 4120.2278,
             "atr14": 89.5353,
-            "rsi14": 66.5264,
+            "rsi14": 66.5285,
             "volume": 227572.0
           },
           {
@@ -14757,9 +14743,9 @@
             "close": 4220.7998,
             "sma20": 4110.4,
             "sma60": 3995.1233,
-            "ema20": 4129.8062,
-            "atr14": 88.9114,
-            "rsi14": 60.4538,
+            "ema20": 4129.8061,
+            "atr14": 88.9113,
+            "rsi14": 60.4555,
             "volume": 215921.0
           },
           {
@@ -14770,9 +14756,9 @@
             "close": 4232.5,
             "sma20": 4124.0,
             "sma60": 4004.295,
-            "ema20": 4139.5866,
+            "ema20": 4139.5865,
             "atr14": 86.3105,
-            "rsi14": 61.2785,
+            "rsi14": 61.2802,
             "volume": 176443.0
           },
           {
@@ -14783,9 +14769,9 @@
             "close": 4243.0,
             "sma20": 4136.505,
             "sma60": 4013.645,
-            "ema20": 4149.4355,
+            "ema20": 4149.4354,
             "atr14": 83.5598,
-            "rsi14": 62.0435,
+            "rsi14": 62.0452,
             "volume": 161251.0
           },
           {
@@ -14796,9 +14782,9 @@
             "close": 4243.0,
             "sma20": 4149.105,
             "sma60": 4023.135,
-            "ema20": 4158.3464,
+            "ema20": 4158.3463,
             "atr14": 82.527,
-            "rsi14": 62.0435,
+            "rsi14": 62.0452,
             "volume": 193599.0
           },
           {
@@ -14809,9 +14795,9 @@
             "close": 4217.7002,
             "sma20": 4159.5,
             "sma60": 4031.99,
-            "ema20": 4163.9991,
+            "ema20": 4163.999,
             "atr14": 79.7679,
-            "rsi14": 58.7973,
+            "rsi14": 58.7988,
             "volume": 149813.0
           },
           {
@@ -14822,9 +14808,9 @@
             "close": 4236.2002,
             "sma20": 4165.21,
             "sma60": 4040.61,
-            "ema20": 4170.8754,
+            "ema20": 4170.8753,
             "atr14": 77.9202,
-            "rsi14": 60.4278,
+            "rsi14": 60.4293,
             "volume": 177366.0
           },
           {
@@ -14835,9 +14821,9 @@
             "close": 4224.7002,
             "sma20": 4170.63,
             "sma60": 4048.9367,
-            "ema20": 4176.0016,
+            "ema20": 4176.0015,
             "atr14": 76.7116,
-            "rsi14": 58.8683,
+            "rsi14": 58.8697,
             "volume": 186178.0
           },
           {
@@ -14848,9 +14834,9 @@
             "close": 4313.0,
             "sma20": 4175.6,
             "sma60": 4058.8567,
-            "ema20": 4189.0491,
+            "ema20": 4189.049,
             "atr14": 77.8465,
-            "rsi14": 66.1021,
+            "rsi14": 66.1034,
             "volume": 228282.0
           },
           {
@@ -14863,7 +14849,7 @@
             "sma60": 4069.69,
             "ema20": 4202.311,
             "atr14": 79.5574,
-            "rsi14": 67.1791,
+            "rsi14": 67.1804,
             "volume": 292175.0
           },
           {
@@ -14876,7 +14862,7 @@
             "sma60": 4080.18,
             "ema20": 4214.9671,
             "atr14": 78.7605,
-            "rsi14": 67.678,
+            "rsi14": 67.6793,
             "volume": 207700.0
           },
           {
@@ -14887,9 +14873,9 @@
             "close": 4332.2998,
             "sma20": 4207.23,
             "sma60": 4089.4667,
-            "ema20": 4226.1417,
+            "ema20": 4226.1416,
             "atr14": 78.1704,
-            "rsi14": 67.2156,
+            "rsi14": 67.2168,
             "volume": 212277.0
           },
           {
@@ -14900,9 +14886,9 @@
             "close": 4373.8999,
             "sma20": 4222.6,
             "sma60": 4098.77,
-            "ema20": 4240.2139,
+            "ema20": 4240.2138,
             "atr14": 76.3654,
-            "rsi14": 70.3453,
+            "rsi14": 70.3465,
             "volume": 212413.0
           },
           {
@@ -14913,9 +14899,9 @@
             "close": 4364.5,
             "sma20": 4236.685,
             "sma60": 4108.71,
-            "ema20": 4252.0507,
+            "ema20": 4252.0506,
             "atr14": 76.0179,
-            "rsi14": 68.7482,
+            "rsi14": 68.7494,
             "volume": 234460.0
           },
           {
@@ -14928,7 +14914,7 @@
             "sma60": 4118.98,
             "ema20": 4264.9315,
             "atr14": 74.3523,
-            "rsi14": 70.4978,
+            "rsi14": 70.4989,
             "volume": 165214.0
           },
           {
@@ -14941,7 +14927,7 @@
             "sma60": 4129.9866,
             "ema20": 4284.4047,
             "atr14": 77.37,
-            "rsi14": 75.7601,
+            "rsi14": 75.7611,
             "volume": 203043.0
           },
           {
@@ -14952,9 +14938,9 @@
             "close": 4505.7002,
             "sma20": 4293.12,
             "sma60": 4140.8283,
-            "ema20": 4305.4805,
+            "ema20": 4305.4804,
             "atr14": 77.065,
-            "rsi14": 77.6577,
+            "rsi14": 77.6586,
             "volume": 248418.0
           },
           {
@@ -14967,7 +14953,7 @@
             "sma60": 4151.3217,
             "ema20": 4324.2728,
             "atr14": 77.3318,
-            "rsi14": 77.1381,
+            "rsi14": 77.139,
             "volume": 151576.0
           },
           {
@@ -14980,7 +14966,7 @@
             "sma60": 4162.2417,
             "ema20": 4346.0278,
             "atr14": 77.6081,
-            "rsi14": 79.6597,
+            "rsi14": 79.6605,
             "volume": 181246.0
           },
           {
@@ -14993,7 +14979,7 @@
             "sma60": 4170.1667,
             "ema20": 4345.7966,
             "atr14": 91.0147,
-            "rsi14": 53.1868,
+            "rsi14": 53.1871,
             "volume": 316961.0
           },
           {
@@ -15006,7 +14992,7 @@
             "sma60": 4178.1233,
             "ema20": 4349.654,
             "atr14": 90.3493,
-            "rsi14": 56.375,
+            "rsi14": 56.3754,
             "volume": 189751.0
           },
           {
@@ -15017,9 +15003,9 @@
             "close": 4341.1001,
             "sma20": 4346.66,
             "sma60": 4184.2033,
-            "ema20": 4348.8394,
+            "ema20": 4348.8393,
             "atr14": 91.1815,
-            "rsi14": 52.3134,
+            "rsi14": 52.3138,
             "volume": 161782.0
           },
           {
@@ -15030,9 +15016,9 @@
             "close": 4329.6001,
             "sma20": 4351.515,
             "sma60": 4189.6233,
-            "ema20": 4347.0071,
+            "ema20": 4347.007,
             "atr14": 91.4614,
-            "rsi14": 51.3008,
+            "rsi14": 51.3011,
             "volume": 154807.0
           },
           {
@@ -15043,9 +15029,9 @@
             "close": 4451.5,
             "sma20": 4361.94,
             "sma60": 4195.9733,
-            "ema20": 4356.9588,
+            "ema20": 4356.9587,
             "atr14": 94.7856,
-            "rsi14": 60.1147,
+            "rsi14": 60.1149,
             "volume": 211711.0
           },
           {
@@ -15058,7 +15044,7 @@
             "sma60": 4204.6983,
             "ema20": 4370.2103,
             "atr14": 93.0437,
-            "rsi14": 62.7696,
+            "rsi14": 62.7699,
             "volume": 176584.0
           },
           {
@@ -15071,7 +15057,7 @@
             "sma60": 4212.4,
             "ema20": 4378.9998,
             "atr14": 92.0763,
-            "rsi14": 59.5534,
+            "rsi14": 59.5537,
             "volume": 202783.0
           },
           {
@@ -15084,7 +15070,7 @@
             "sma60": 4217.8617,
             "ema20": 4386.7808,
             "atr14": 90.8066,
-            "rsi14": 59.3779,
+            "rsi14": 59.3782,
             "volume": 208958.0
           },
           {
@@ -15097,7 +15083,7 @@
             "sma60": 4223.4867,
             "ema20": 4397.6493,
             "atr14": 89.0561,
-            "rsi14": 62.0669,
+            "rsi14": 62.0671,
             "volume": 217946.0
           },
           {
@@ -15110,7 +15096,7 @@
             "sma60": 4230.3717,
             "ema20": 4418.3208,
             "atr14": 92.6664,
-            "rsi14": 68.4365,
+            "rsi14": 68.4367,
             "volume": 307991.0
           },
           {
@@ -15123,7 +15109,7 @@
             "sma60": 4235.28,
             "ema20": 4435.5379,
             "atr14": 90.8545,
-            "rsi14": 66.781,
+            "rsi14": 66.7812,
             "volume": 267451.0
           },
           {
@@ -15134,9 +15120,9 @@
             "close": 4635.7002,
             "sma20": 4455.52,
             "sma60": 4242.32,
-            "ema20": 4454.601,
+            "ema20": 4454.6009,
             "atr14": 88.3792,
-            "rsi14": 68.6943,
+            "rsi14": 68.6946,
             "volume": 306299.0
           },
           {
@@ -15149,7 +15135,7 @@
             "sma60": 4246.725,
             "ema20": 4470.7056,
             "atr14": 85.8664,
-            "rsi14": 67.3251,
+            "rsi14": 67.3254,
             "volume": 226481.0
           },
           {
@@ -15162,7 +15148,7 @@
             "sma60": 4254.83,
             "ema20": 4482.5813,
             "atr14": 85.9045,
-            "rsi14": 64.0812,
+            "rsi14": 64.0814,
             "volume": 246155.0
           },
           {
@@ -15175,7 +15161,7 @@
             "sma60": 4266.5033,
             "ema20": 4509.5545,
             "atr14": 92.347,
-            "rsi14": 72.6319,
+            "rsi14": 72.632,
             "volume": 414495.0
           },
           {
@@ -15188,7 +15174,7 @@
             "sma60": 4278.035,
             "ema20": 4540.7874,
             "atr14": 95.3223,
-            "rsi14": 75.2967,
+            "rsi14": 75.2969,
             "volume": 400518.0
           },
           {
@@ -15201,7 +15187,7 @@
             "sma60": 4290.9617,
             "ema20": 4576.2743,
             "atr14": 100.7706,
-            "rsi14": 77.7648,
+            "rsi14": 77.765,
             "volume": 265088.0
           },
           {
@@ -15214,7 +15200,7 @@
             "sma60": 4306.9617,
             "ema20": 4614.6958,
             "atr14": 100.0156,
-            "rsi14": 79.6751,
+            "rsi14": 79.6753,
             "volume": 276594.0
           },
           {
@@ -15227,7 +15213,7 @@
             "sma60": 4325.285,
             "ema20": 4659.2486,
             "atr14": 102.0287,
-            "rsi14": 82.2251,
+            "rsi14": 82.2252,
             "volume": 433111.0
           },
           {
@@ -15240,7 +15226,7 @@
             "sma60": 4343.3167,
             "ema20": 4699.5678,
             "atr14": 108.0481,
-            "rsi14": 82.2274,
+            "rsi14": 82.2275,
             "volume": 325759.0
           },
           {
@@ -15253,7 +15239,7 @@
             "sma60": 4364.7783,
             "ema20": 4757.0947,
             "atr14": 124.0875,
-            "rsi14": 86.4617,
+            "rsi14": 86.4618,
             "volume": 112054.0
           },
           {
@@ -15266,7 +15252,7 @@
             "sma60": 4386.81,
             "ema20": 4810.5523,
             "atr14": 150.1313,
-            "rsi14": 86.6904,
+            "rsi14": 86.6905,
             "volume": 570055.0
           },
           {
@@ -15292,7 +15278,7 @@
             "sma60": 4410.53,
             "ema20": 4789.8694,
             "atr14": 215.6285,
-            "rsi14": 47.4465,
+            "rsi14": 47.4466,
             "volume": 385977.0
           },
           {
@@ -15578,7 +15564,7 @@
             "sma60": 4755.6184,
             "ema20": 5085.7362,
             "atr14": 180.7499,
-            "rsi14": 52.0162,
+            "rsi14": 52.0163,
             "volume": 151852.0
           },
           {
@@ -18036,7 +18022,20 @@
             "ema20": 3768.887,
             "atr14": 113.8731,
             "rsi14": 46.9515,
-            "volume": 131884.0
+            "volume": 217253.0
+          },
+          {
+            "date": "2026-12-04",
+            "open": 3759.1001,
+            "high": 3821.8,
+            "low": 3653.6001,
+            "close": 3783.3,
+            "sma20": 3778.38,
+            "sma60": 4047.7983,
+            "ema20": 3770.2596,
+            "atr14": 117.7536,
+            "rsi14": 47.7335,
+            "volume": 217253.0
           }
         ],
         "series_type": "FULL_OHLC",
@@ -18046,15 +18045,15 @@
           "No bid/ask, spread, actual fill or slippage."
         ],
         "latest_session": {
-          "open": 3687.1001,
-          "high": 3803.6001,
-          "low": 3662.8999,
-          "close": 3770.8999,
-          "sma20": 3794.89,
-          "sma60": 4058.1983,
-          "ema20": 3768.887,
-          "atr14": 113.8731,
-          "rsi14": 46.9515
+          "open": 3759.1001,
+          "high": 3821.8,
+          "low": 3653.6001,
+          "close": 3783.3,
+          "sma20": 3778.38,
+          "sma60": 4047.7983,
+          "ema20": 3770.2596,
+          "atr14": 117.7536,
+          "rsi14": 47.7335
         },
         "retrieval_status": "CURRENT_FETCH"
       },
@@ -18067,24 +18066,11 @@
         "unit": "JPY per USD",
         "source": "Alpha Vantage FX_DAILY",
         "source_grade": "B_PUBLIC_API",
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "observations": 5000,
-        "coverage_start": "2007-10-04",
-        "coverage_end": "2026-12-03",
+        "coverage_start": "2007-10-05",
+        "coverage_end": "2026-12-04",
         "chart_points": [
-          {
-            "date": "2025-05-23",
-            "open": 144.068,
-            "high": 144.07,
-            "low": 142.418,
-            "close": 142.55,
-            "sma20": 144.5876,
-            "sma60": 146.1335,
-            "ema20": 144.6257,
-            "atr14": 1.6671,
-            "rsi14": 41.1287,
-            "volume": 0.0
-          },
           {
             "date": "2025-05-26",
             "open": 142.476,
@@ -18209,7 +18195,7 @@
             "low": 143.3,
             "close": 144.85,
             "sma20": 144.5396,
-            "sma60": 145.3683,
+            "sma60": 145.3684,
             "ema20": 144.0875,
             "atr14": 1.6404,
             "rsi14": 52.3581,
@@ -18222,7 +18208,7 @@
             "low": 143.96,
             "close": 144.58,
             "sma20": 144.3511,
-            "sma60": 145.2924,
+            "sma60": 145.2925,
             "ema20": 144.1344,
             "atr14": 1.5932,
             "rsi14": 51.2458,
@@ -18247,8 +18233,8 @@
             "high": 145.46,
             "low": 144.31,
             "close": 144.54,
-            "sma20": 144.1154,
-            "sma60": 145.1482,
+            "sma20": 144.1155,
+            "sma60": 145.1481,
             "ema20": 144.233,
             "atr14": 1.5162,
             "rsi14": 50.9372,
@@ -18260,7 +18246,7 @@
             "high": 144.56,
             "low": 143.16,
             "close": 143.47,
-            "sma20": 144.0093,
+            "sma20": 144.0094,
             "sma60": 145.06,
             "ema20": 144.1603,
             "atr14": 1.5079,
@@ -18325,8 +18311,8 @@
             "high": 145.76,
             "low": 144.73,
             "close": 145.45,
-            "sma20": 144.1106,
-            "sma60": 144.6147,
+            "sma20": 144.1105,
+            "sma60": 144.6146,
             "ema20": 144.4841,
             "atr14": 1.411,
             "rsi14": 55.1565,
@@ -18338,7 +18324,7 @@
             "high": 146.21,
             "low": 145.1,
             "close": 146.07,
-            "sma20": 144.2865,
+            "sma20": 144.2866,
             "sma60": 144.552,
             "ema20": 144.6351,
             "atr14": 1.3895,
@@ -18377,7 +18363,7 @@
             "high": 145.94,
             "low": 144.58,
             "close": 145.25,
-            "sma20": 144.5119,
+            "sma20": 144.5118,
             "sma60": 144.3531,
             "ema20": 144.8347,
             "atr14": 1.4536,
@@ -18560,7 +18546,7 @@
             "low": 147.53,
             "close": 148.86,
             "sma20": 145.5805,
-            "sma60": 144.6983,
+            "sma60": 144.6982,
             "ema20": 145.8724,
             "atr14": 1.3135,
             "rsi14": 68.7337,
@@ -18612,7 +18598,7 @@
             "low": 147.06,
             "close": 147.38,
             "sma20": 146.075,
-            "sma60": 145.0509,
+            "sma60": 145.051,
             "ema20": 146.6219,
             "atr14": 1.3647,
             "rsi14": 56.0435,
@@ -18859,7 +18845,7 @@
             "low": 146.73,
             "close": 147.18,
             "sma20": 147.7435,
-            "sma60": 146.0143,
+            "sma60": 146.0144,
             "ema20": 147.5545,
             "atr14": 1.3406,
             "rsi14": 48.8464,
@@ -18898,7 +18884,7 @@
             "low": 146.85,
             "close": 147.32,
             "sma20": 147.8605,
-            "sma60": 146.1984,
+            "sma60": 146.1985,
             "ema20": 147.565,
             "atr14": 1.2462,
             "rsi14": 49.3624,
@@ -23271,6 +23257,19 @@
             "atr14": 0.8624,
             "rsi14": 67.2729,
             "volume": 0.0
+          },
+          {
+            "date": "2026-12-04",
+            "open": 160.82,
+            "high": 161.16,
+            "low": 160.37,
+            "close": 160.7,
+            "sma20": 159.5605,
+            "sma60": 158.2695,
+            "ema20": 159.604,
+            "atr14": 0.8572,
+            "rsi14": 64.9212,
+            "volume": 0.0
           }
         ],
         "series_type": "FULL_OHLC",
@@ -23280,18 +23279,18 @@
           "No bid/ask, spread, actual fill or slippage."
         ],
         "latest_session": {
-          "open": 160.84,
-          "high": 161.04,
-          "low": 160.16,
-          "close": 160.87,
-          "sma20": 159.448,
-          "sma60": 158.1502,
-          "ema20": 159.4887,
-          "atr14": 0.8624,
-          "rsi14": 67.2729
+          "open": 160.82,
+          "high": 161.16,
+          "low": 160.37,
+          "close": 160.7,
+          "sma20": 159.5605,
+          "sma60": 158.2695,
+          "ema20": 159.604,
+          "atr14": 0.8572,
+          "rsi14": 64.9212
         },
         "fallback_provider": "Yahoo Finance public reference via yfinance",
-        "cross_source_deviation_pct": 0.1818,
+        "cross_source_deviation_pct": -0.146,
         "retrieval_status": "CURRENT_FETCH"
       },
       "dxy": {
@@ -23303,50 +23302,11 @@
         "unit": "index",
         "source": "Yahoo Finance public reference via yfinance",
         "source_grade": "B_PUBLIC_REFERENCE",
-        "as_of": "2026-12-03",
-        "observations": 378,
-        "coverage_start": "2025-06-04",
-        "coverage_end": "2026-12-03",
+        "as_of": "2026-12-04",
+        "observations": 376,
+        "coverage_start": "2025-06-09",
+        "coverage_end": "2026-12-04",
         "chart_points": [
-          {
-            "date": "2025-06-04",
-            "open": 99.18,
-            "high": 99.39,
-            "low": 98.67,
-            "close": 98.79,
-            "sma20": null,
-            "sma60": null,
-            "ema20": null,
-            "atr14": null,
-            "rsi14": null,
-            "volume": 0.0
-          },
-          {
-            "date": "2025-06-05",
-            "open": 98.8,
-            "high": 98.94,
-            "low": 98.35,
-            "close": 98.74,
-            "sma20": null,
-            "sma60": null,
-            "ema20": null,
-            "atr14": null,
-            "rsi14": null,
-            "volume": 0.0
-          },
-          {
-            "date": "2025-06-06",
-            "open": 98.7,
-            "high": 99.36,
-            "low": 98.66,
-            "close": 99.19,
-            "sma20": null,
-            "sma60": null,
-            "ema20": null,
-            "atr14": null,
-            "rsi14": null,
-            "volume": 0.0
-          },
           {
             "date": "2025-06-09",
             "open": 99.2,
@@ -23486,7 +23446,7 @@
             "sma20": null,
             "sma60": null,
             "ema20": null,
-            "atr14": 0.7175,
+            "atr14": null,
             "rsi14": null,
             "volume": 0.0
           },
@@ -23499,8 +23459,8 @@
             "sma20": null,
             "sma60": null,
             "ema20": null,
-            "atr14": 0.7056,
-            "rsi14": 31.6742,
+            "atr14": null,
+            "rsi14": null,
             "volume": 0.0
           },
           {
@@ -23512,8 +23472,8 @@
             "sma20": null,
             "sma60": null,
             "ema20": null,
-            "atr14": 0.7038,
-            "rsi14": 26.9257,
+            "atr14": null,
+            "rsi14": null,
             "volume": 0.0
           },
           {
@@ -23525,8 +23485,8 @@
             "sma20": null,
             "sma60": null,
             "ema20": null,
-            "atr14": 0.6892,
-            "rsi14": 32.0969,
+            "atr14": 0.5829,
+            "rsi14": null,
             "volume": 0.0
           },
           {
@@ -23538,8 +23498,8 @@
             "sma20": null,
             "sma60": null,
             "ema20": null,
-            "atr14": 0.685,
-            "rsi14": 27.7052,
+            "atr14": 0.5863,
+            "rsi14": 37.2352,
             "volume": 0.0
           },
           {
@@ -23551,8 +23511,8 @@
             "sma20": null,
             "sma60": null,
             "ema20": null,
-            "atr14": 0.6768,
-            "rsi14": 27.242,
+            "atr14": 0.5851,
+            "rsi14": 36.6277,
             "volume": 0.0
           },
           {
@@ -23561,11 +23521,11 @@
             "high": 97.15,
             "low": 96.62,
             "close": 96.78,
-            "sma20": 98.1435,
+            "sma20": null,
             "sma60": null,
-            "ema20": 97.8951,
-            "atr14": 0.6663,
-            "rsi14": 26.9189,
+            "ema20": null,
+            "atr14": 0.5812,
+            "rsi14": 36.2036,
             "volume": 0.0
           },
           {
@@ -23574,11 +23534,11 @@
             "high": 97.42,
             "low": 96.69,
             "close": 97.18,
-            "sma20": 98.063,
+            "sma20": null,
             "sma60": null,
-            "ema20": 97.827,
-            "atr14": 0.6708,
-            "rsi14": 35.196,
+            "ema20": null,
+            "atr14": 0.5918,
+            "rsi14": 43.2766,
             "volume": 0.0
           },
           {
@@ -23587,11 +23547,11 @@
             "high": 97.67,
             "low": 96.89,
             "close": 97.48,
-            "sma20": 98.0,
+            "sma20": null,
             "sma60": null,
-            "ema20": 97.7939,
-            "atr14": 0.6786,
-            "rsi14": 40.6274,
+            "ema20": null,
+            "atr14": 0.6053,
+            "rsi14": 47.9385,
             "volume": 0.0
           },
           {
@@ -23602,9 +23562,9 @@
             "close": 97.51,
             "sma20": 97.916,
             "sma60": null,
-            "ema20": 97.7669,
-            "atr14": 0.6773,
-            "rsi14": 41.1584,
+            "ema20": 97.7826,
+            "atr14": 0.6092,
+            "rsi14": 48.3953,
             "volume": 0.0
           },
           {
@@ -23615,9 +23575,9 @@
             "close": 97.47,
             "sma20": 97.8425,
             "sma60": null,
-            "ema20": 97.7386,
-            "atr14": 0.6496,
-            "rsi14": 40.6365,
+            "ema20": 97.7528,
+            "atr14": 0.5864,
+            "rsi14": 47.7932,
             "volume": 0.0
           },
           {
@@ -23628,9 +23588,9 @@
             "close": 97.65,
             "sma20": 97.7725,
             "sma60": null,
-            "ema20": 97.7302,
-            "atr14": 0.6497,
-            "rsi14": 44.0735,
+            "ema20": 97.743,
+            "atr14": 0.5909,
+            "rsi14": 50.7618,
             "volume": 0.0
           },
           {
@@ -23641,9 +23601,9 @@
             "close": 97.85,
             "sma20": 97.7335,
             "sma60": null,
-            "ema20": 97.7416,
-            "atr14": 0.6318,
-            "rsi14": 47.697,
+            "ema20": 97.7532,
+            "atr14": 0.5773,
+            "rsi14": 53.8984,
             "volume": 0.0
           },
           {
@@ -23654,9 +23614,9 @@
             "close": 98.08,
             "sma20": 97.7415,
             "sma60": null,
-            "ema20": 97.7738,
-            "atr14": 0.6131,
-            "rsi14": 51.5821,
+            "ema20": 97.7843,
+            "atr14": 0.5625,
+            "rsi14": 57.2698,
             "volume": 0.0
           },
           {
@@ -23667,9 +23627,9 @@
             "close": 98.62,
             "sma20": 97.7635,
             "sma60": null,
-            "ema20": 97.8544,
-            "atr14": 0.6243,
-            "rsi14": 59.2378,
+            "ema20": 97.8639,
+            "atr14": 0.5773,
+            "rsi14": 63.9376,
             "volume": 0.0
           },
           {
@@ -23680,9 +23640,9 @@
             "close": 98.39,
             "sma20": 97.783,
             "sma60": null,
-            "ema20": 97.9054,
-            "atr14": 0.6654,
-            "rsi14": 55.2319,
+            "ema20": 97.914,
+            "atr14": 0.6218,
+            "rsi14": 59.6668,
             "volume": 0.0
           },
           {
@@ -23693,9 +23653,9 @@
             "close": 98.73,
             "sma20": 97.7785,
             "sma60": null,
-            "ema20": 97.9839,
-            "atr14": 0.6615,
-            "rsi14": 59.583,
+            "ema20": 97.9917,
+            "atr14": 0.6209,
+            "rsi14": 63.5435,
             "volume": 0.0
           },
           {
@@ -23706,9 +23666,9 @@
             "close": 98.48,
             "sma20": 97.757,
             "sma60": null,
-            "ema20": 98.0312,
-            "atr14": 0.6592,
-            "rsi14": 55.3252,
+            "ema20": 98.0382,
+            "atr14": 0.6216,
+            "rsi14": 59.0493,
             "volume": 0.0
           },
           {
@@ -23719,9 +23679,9 @@
             "close": 97.85,
             "sma20": 97.714,
             "sma60": null,
-            "ema20": 98.0139,
-            "atr14": 0.67,
-            "rsi14": 46.3385,
+            "ema20": 98.0203,
+            "atr14": 0.635,
+            "rsi14": 49.5404,
             "volume": 0.0
           },
           {
@@ -23732,9 +23692,9 @@
             "close": 97.39,
             "sma20": 97.6625,
             "sma60": null,
-            "ema20": 97.9545,
-            "atr14": 0.6707,
-            "rsi14": 41.0903,
+            "ema20": 97.9603,
+            "atr14": 0.6383,
+            "rsi14": 43.9725,
             "volume": 0.0
           },
           {
@@ -23745,9 +23705,9 @@
             "close": 97.21,
             "sma20": 97.63,
             "sma60": null,
-            "ema20": 97.8836,
-            "atr14": 0.6528,
-            "rsi14": 39.2185,
+            "ema20": 97.8888,
+            "atr14": 0.6227,
+            "rsi14": 41.984,
             "volume": 0.0
           },
           {
@@ -23758,9 +23718,9 @@
             "close": 97.38,
             "sma20": 97.615,
             "sma60": null,
-            "ema20": 97.8356,
-            "atr14": 0.6376,
-            "rsi14": 41.9099,
+            "ema20": 97.8404,
+            "atr14": 0.6096,
+            "rsi14": 44.535,
             "volume": 0.0
           },
           {
@@ -23771,9 +23731,9 @@
             "close": 97.65,
             "sma20": 97.64,
             "sma60": null,
-            "ema20": 97.818,
-            "atr14": 0.6299,
-            "rsi14": 45.9998,
+            "ema20": 97.8222,
+            "atr14": 0.6039,
+            "rsi14": 48.4148,
             "volume": 0.0
           },
           {
@@ -23784,9 +23744,9 @@
             "close": 98.66,
             "sma20": 97.703,
             "sma60": null,
-            "ema20": 97.8982,
-            "atr14": 0.6706,
-            "rsi14": 57.9316,
+            "ema20": 97.902,
+            "atr14": 0.6465,
+            "rsi14": 59.7552,
             "volume": 0.0
           },
           {
@@ -23797,9 +23757,9 @@
             "close": 98.91,
             "sma20": 97.8045,
             "sma60": null,
-            "ema20": 97.9945,
-            "atr14": 0.6627,
-            "rsi14": 60.2716,
+            "ema20": 97.998,
+            "atr14": 0.6403,
+            "rsi14": 61.983,
             "volume": 0.0
           },
           {
@@ -23810,9 +23770,9 @@
             "close": 99.94,
             "sma20": 97.9605,
             "sma60": null,
-            "ema20": 98.1798,
-            "atr14": 0.7068,
-            "rsi14": 68.1356,
+            "ema20": 98.183,
+            "atr14": 0.686,
+            "rsi14": 69.4793,
             "volume": 0.0
           },
           {
@@ -23823,9 +23783,9 @@
             "close": 100.03,
             "sma20": 98.123,
             "sma60": null,
-            "ema20": 98.356,
-            "atr14": 0.6978,
-            "rsi14": 68.7182,
+            "ema20": 98.3589,
+            "atr14": 0.6784,
+            "rsi14": 70.0353,
             "volume": 0.0
           },
           {
@@ -23836,9 +23796,9 @@
             "close": 98.69,
             "sma20": 98.1985,
             "sma60": null,
-            "ema20": 98.3878,
-            "atr14": 0.7658,
-            "rsi14": 53.1381,
+            "ema20": 98.3904,
+            "atr14": 0.7478,
+            "rsi14": 54.2029,
             "volume": 0.0
           },
           {
@@ -23849,9 +23809,9 @@
             "close": 98.78,
             "sma20": 98.2635,
             "sma60": null,
-            "ema20": 98.4252,
-            "atr14": 0.7389,
-            "rsi14": 53.8942,
+            "ema20": 98.4275,
+            "atr14": 0.7223,
+            "rsi14": 54.9397,
             "volume": 0.0
           },
           {
@@ -23862,9 +23822,9 @@
             "close": 98.78,
             "sma20": 98.327,
             "sma60": null,
-            "ema20": 98.459,
-            "atr14": 0.7205,
-            "rsi14": 53.8942,
+            "ema20": 98.4611,
+            "atr14": 0.705,
+            "rsi14": 54.9397,
             "volume": 0.0
           },
           {
@@ -23875,9 +23835,9 @@
             "close": 98.18,
             "sma20": 98.3625,
             "sma60": null,
-            "ema20": 98.4324,
-            "atr14": 0.7197,
-            "rsi14": 47.9167,
+            "ema20": 98.4343,
+            "atr14": 0.7053,
+            "rsi14": 48.8618,
             "volume": 0.0
           },
           {
@@ -23888,9 +23848,9 @@
             "close": 98.4,
             "sma20": 98.4,
             "sma60": null,
-            "ema20": 98.4293,
-            "atr14": 0.7054,
-            "rsi14": 50.102,
+            "ema20": 98.431,
+            "atr14": 0.6921,
+            "rsi14": 51.0022,
             "volume": 0.0
           },
           {
@@ -23901,9 +23861,9 @@
             "close": 98.18,
             "sma20": 98.4165,
             "sma60": null,
-            "ema20": 98.4056,
-            "atr14": 0.6865,
-            "rsi14": 47.936,
+            "ema20": 98.4071,
+            "atr14": 0.6741,
+            "rsi14": 48.8024,
             "volume": 0.0
           },
           {
@@ -23914,9 +23874,9 @@
             "close": 98.52,
             "sma20": 98.4385,
             "sma60": null,
-            "ema20": 98.4165,
-            "atr14": 0.7296,
-            "rsi14": 51.4307,
+            "ema20": 98.4179,
+            "atr14": 0.7181,
+            "rsi14": 52.2315,
             "volume": 0.0
           },
           {
@@ -23927,9 +23887,9 @@
             "close": 98.1,
             "sma20": 98.4125,
             "sma60": null,
-            "ema20": 98.3863,
-            "atr14": 0.7289,
-            "rsi14": 47.2146,
+            "ema20": 98.3876,
+            "atr14": 0.7182,
+            "rsi14": 47.9583,
             "volume": 0.0
           },
           {
@@ -23940,9 +23900,9 @@
             "close": 97.84,
             "sma20": 98.385,
             "sma60": null,
-            "ema20": 98.3343,
-            "atr14": 0.7126,
-            "rsi14": 44.768,
+            "ema20": 98.3355,
+            "atr14": 0.7026,
+            "rsi14": 45.4779,
             "volume": 0.0
           },
           {
@@ -23953,9 +23913,9 @@
             "close": 98.25,
             "sma20": 98.361,
             "sma60": null,
-            "ema20": 98.3263,
-            "atr14": 0.7109,
-            "rsi14": 49.2353,
+            "ema20": 98.3273,
+            "atr14": 0.7017,
+            "rsi14": 49.8801,
             "volume": 0.0
           },
           {
@@ -23966,9 +23926,9 @@
             "close": 97.85,
             "sma20": 98.3295,
             "sma60": null,
-            "ema20": 98.2809,
-            "atr14": 0.6973,
-            "rsi14": 45.379,
+            "ema20": 98.2819,
+            "atr14": 0.6888,
+            "rsi14": 45.9796,
             "volume": 0.0
           },
           {
@@ -23979,9 +23939,9 @@
             "close": 98.17,
             "sma20": 98.3455,
             "sma60": null,
-            "ema20": 98.2703,
-            "atr14": 0.6768,
-            "rsi14": 48.8318,
+            "ema20": 98.2712,
+            "atr14": 0.6688,
+            "rsi14": 49.3892,
             "volume": 0.0
           },
           {
@@ -23992,9 +23952,9 @@
             "close": 98.27,
             "sma20": 98.3895,
             "sma60": null,
-            "ema20": 98.2703,
-            "atr14": 0.6556,
-            "rsi14": 49.8976,
+            "ema20": 98.2711,
+            "atr14": 0.6482,
+            "rsi14": 50.4419,
             "volume": 0.0
           },
           {
@@ -24005,9 +23965,9 @@
             "close": 98.22,
             "sma20": 98.44,
             "sma60": null,
-            "ema20": 98.2655,
-            "atr14": 0.6345,
-            "rsi14": 49.3442,
+            "ema20": 98.2662,
+            "atr14": 0.6276,
+            "rsi14": 49.8833,
             "volume": 0.0
           },
           {
@@ -24018,9 +23978,9 @@
             "close": 98.62,
             "sma20": 98.502,
             "sma60": null,
-            "ema20": 98.2993,
-            "atr14": 0.6249,
-            "rsi14": 53.7627,
+            "ema20": 98.2999,
+            "atr14": 0.6185,
+            "rsi14": 54.249,
             "volume": 0.0
           },
           {
@@ -24031,9 +23991,9 @@
             "close": 97.72,
             "sma20": 98.5055,
             "sma60": null,
-            "ema20": 98.2441,
-            "atr14": 0.6709,
-            "rsi14": 44.3823,
+            "ema20": 98.2447,
+            "atr14": 0.665,
+            "rsi14": 44.7941,
             "volume": 0.0
           },
           {
@@ -24044,9 +24004,9 @@
             "close": 98.43,
             "sma20": 98.494,
             "sma60": null,
-            "ema20": 98.2618,
-            "atr14": 0.6823,
-            "rsi14": 51.5623,
+            "ema20": 98.2623,
+            "atr14": 0.6768,
+            "rsi14": 51.9141,
             "volume": 0.0
           },
           {
@@ -24057,9 +24017,9 @@
             "close": 98.23,
             "sma20": 98.46,
             "sma60": null,
-            "ema20": 98.2588,
-            "atr14": 0.6671,
-            "rsi14": 49.6191,
+            "ema20": 98.2593,
+            "atr14": 0.6621,
+            "rsi14": 49.9595,
             "volume": 0.0
           },
           {
@@ -24070,9 +24030,9 @@
             "close": 98.23,
             "sma20": 98.3745,
             "sma60": null,
-            "ema20": 98.256,
-            "atr14": 0.6602,
-            "rsi14": 49.6191,
+            "ema20": 98.2565,
+            "atr14": 0.6555,
+            "rsi14": 49.9595,
             "volume": 0.0
           },
           {
@@ -24082,10 +24042,10 @@
             "low": 97.74,
             "close": 97.81,
             "sma20": 98.2635,
-            "sma60": 98.1767,
-            "ema20": 98.2136,
-            "atr14": 0.648,
-            "rsi14": 45.4476,
+            "sma60": null,
+            "ema20": 98.214,
+            "atr14": 0.6437,
+            "rsi14": 45.7629,
             "volume": 0.0
           },
           {
@@ -24095,10 +24055,10 @@
             "low": 97.69,
             "close": 97.77,
             "sma20": 98.2175,
-            "sma60": 98.1597,
-            "ema20": 98.1713,
-            "atr14": 0.6332,
-            "rsi14": 45.0591,
+            "sma60": null,
+            "ema20": 98.1717,
+            "atr14": 0.6291,
+            "rsi14": 45.372,
             "volume": 0.0
           },
           {
@@ -24108,10 +24068,10 @@
             "low": 97.62,
             "close": 98.4,
             "sma20": 98.1985,
-            "sma60": 98.154,
-            "ema20": 98.1931,
-            "atr14": 0.658,
-            "rsi14": 52.0167,
+            "sma60": null,
+            "ema20": 98.1934,
+            "atr14": 0.6542,
+            "rsi14": 52.285,
             "volume": 0.0
           },
           {
@@ -24122,9 +24082,9 @@
             "close": 98.14,
             "sma20": 98.1665,
             "sma60": 98.1365,
-            "ema20": 98.188,
-            "atr14": 0.656,
-            "rsi14": 49.245,
+            "ema20": 98.1883,
+            "atr14": 0.6524,
+            "rsi14": 49.5009,
             "volume": 0.0
           },
           {
@@ -24135,9 +24095,9 @@
             "close": 98.35,
             "sma20": 98.175,
             "sma60": 98.1267,
-            "ema20": 98.2035,
-            "atr14": 0.6348,
-            "rsi14": 51.4932,
+            "ema20": 98.2037,
+            "atr14": 0.6316,
+            "rsi14": 51.7363,
             "volume": 0.0
           },
           {
@@ -24148,9 +24108,9 @@
             "close": 97.77,
             "sma20": 98.1435,
             "sma60": 98.1053,
-            "ema20": 98.1622,
-            "atr14": 0.6552,
-            "rsi14": 45.4988,
+            "ema20": 98.1624,
+            "atr14": 0.6522,
+            "rsi14": 45.7171,
             "volume": 0.0
           },
           {
@@ -24161,9 +24121,9 @@
             "close": 97.45,
             "sma20": 98.107,
             "sma60": 98.0857,
-            "ema20": 98.0944,
-            "atr14": 0.6455,
-            "rsi14": 42.5553,
+            "ema20": 98.0946,
+            "atr14": 0.6427,
+            "rsi14": 42.7611,
             "volume": 0.0
           },
           {
@@ -24174,9 +24134,9 @@
             "close": 97.79,
             "sma20": 98.0705,
             "sma60": 98.0835,
-            "ema20": 98.0654,
-            "atr14": 0.6401,
-            "rsi14": 46.5146,
+            "ema20": 98.0656,
+            "atr14": 0.6375,
+            "rsi14": 46.7041,
             "volume": 0.0
           },
           {
@@ -24187,9 +24147,9 @@
             "close": 97.78,
             "sma20": 98.0545,
             "sma60": 98.0768,
-            "ema20": 98.0382,
-            "atr14": 0.618,
-            "rsi14": 46.4132,
+            "ema20": 98.0384,
+            "atr14": 0.6156,
+            "rsi14": 46.6024,
             "volume": 0.0
           },
           {
@@ -24200,9 +24160,9 @@
             "close": 97.54,
             "sma20": 98.0395,
             "sma60": 98.0692,
-            "ema20": 97.9907,
-            "atr14": 0.6181,
-            "rsi14": 43.9394,
+            "ema20": 97.9909,
+            "atr14": 0.6159,
+            "rsi14": 44.1198,
             "volume": 0.0
           },
           {
@@ -24213,9 +24173,9 @@
             "close": 97.55,
             "sma20": 98.0045,
             "sma60": 98.048,
-            "ema20": 97.9488,
-            "atr14": 0.6004,
-            "rsi14": 44.0732,
+            "ema20": 97.9489,
+            "atr14": 0.5983,
+            "rsi14": 44.2531,
             "volume": 0.0
           },
           {
@@ -24226,9 +24186,9 @@
             "close": 97.3,
             "sma20": 97.977,
             "sma60": 98.0212,
-            "ema20": 97.887,
-            "atr14": 0.5882,
-            "rsi14": 41.413,
+            "ema20": 97.8871,
+            "atr14": 0.5863,
+            "rsi14": 41.5832,
             "volume": 0.0
           },
           {
@@ -24239,9 +24199,9 @@
             "close": 96.63,
             "sma20": 97.9,
             "sma60": 97.9865,
-            "ema20": 97.7673,
-            "atr14": 0.6055,
-            "rsi14": 35.2688,
+            "ema20": 97.7674,
+            "atr14": 0.6037,
+            "rsi14": 35.4161,
             "volume": 0.0
           },
           {
@@ -24252,9 +24212,9 @@
             "close": 96.87,
             "sma20": 97.83,
             "sma60": 97.9607,
-            "ema20": 97.6818,
-            "atr14": 0.623,
-            "rsi14": 38.7731,
+            "ema20": 97.6819,
+            "atr14": 0.6213,
+            "rsi14": 38.9111,
             "volume": 0.0
           },
           {
@@ -24265,9 +24225,9 @@
             "close": 97.35,
             "sma20": 97.7865,
             "sma60": 97.9522,
-            "ema20": 97.6502,
-            "atr14": 0.6328,
-            "rsi14": 45.1664,
+            "ema20": 97.6503,
+            "atr14": 0.6312,
+            "rsi14": 45.288,
             "volume": 0.0
           },
           {
@@ -24278,9 +24238,9 @@
             "close": 97.64,
             "sma20": 97.7375,
             "sma60": 97.9515,
-            "ema20": 97.6492,
-            "atr14": 0.6261,
-            "rsi14": 48.6549,
+            "ema20": 97.6493,
+            "atr14": 0.6247,
+            "rsi14": 48.7676,
             "volume": 0.0
           },
           {
@@ -24291,9 +24251,9 @@
             "close": 97.33,
             "sma20": 97.718,
             "sma60": 97.9545,
-            "ema20": 97.6188,
-            "atr14": 0.6178,
-            "rsi14": 45.3347,
+            "ema20": 97.6189,
+            "atr14": 0.6165,
+            "rsi14": 45.4407,
             "volume": 0.0
           },
           {
@@ -24305,8 +24265,8 @@
             "sma20": 97.6595,
             "sma60": 97.9522,
             "ema20": 97.5847,
-            "atr14": 0.5923,
-            "rsi14": 44.5947,
+            "atr14": 0.591,
+            "rsi14": 44.6992,
             "volume": 0.0
           },
           {
@@ -24317,9 +24277,9 @@
             "close": 97.87,
             "sma20": 97.6415,
             "sma60": 97.9687,
-            "ema20": 97.6118,
-            "atr14": 0.6,
-            "rsi14": 51.9547,
+            "ema20": 97.6119,
+            "atr14": 0.5988,
+            "rsi14": 52.0435,
             "volume": 0.0
           },
           {
@@ -24331,8 +24291,8 @@
             "sma20": 97.6575,
             "sma60": 97.9975,
             "ema20": 97.7012,
-            "atr14": 0.6193,
-            "rsi14": 58.5629,
+            "atr14": 0.6182,
+            "rsi14": 58.6381,
             "volume": 0.0
           },
           {
@@ -24343,9 +24303,9 @@
             "close": 98.15,
             "sma20": 97.6745,
             "sma60": 98.0203,
-            "ema20": 97.7439,
-            "atr14": 0.605,
-            "rsi14": 53.8692,
+            "ema20": 97.744,
+            "atr14": 0.604,
+            "rsi14": 53.9394,
             "volume": 0.0
           },
           {
@@ -24356,9 +24316,9 @@
             "close": 97.91,
             "sma20": 97.6815,
             "sma60": 98.0325,
-            "ema20": 97.7597,
-            "atr14": 0.5911,
-            "rsi14": 51.2169,
+            "ema20": 97.7598,
+            "atr14": 0.5902,
+            "rsi14": 51.2841,
             "volume": 0.0
           },
           {
@@ -24369,9 +24329,9 @@
             "close": 97.77,
             "sma20": 97.65,
             "sma60": 98.0373,
-            "ema20": 97.7607,
-            "atr14": 0.5789,
-            "rsi14": 49.6802,
+            "ema20": 97.7608,
+            "atr14": 0.578,
+            "rsi14": 49.7456,
             "volume": 0.0
           },
           {
@@ -24383,8 +24343,8 @@
             "sma20": 97.6285,
             "sma60": 98.0407,
             "ema20": 97.7559,
-            "atr14": 0.5675,
-            "rsi14": 49.0016,
+            "atr14": 0.5667,
+            "rsi14": 49.0663,
             "volume": 0.0
           },
           {
@@ -24396,8 +24356,8 @@
             "sma20": 97.6035,
             "sma60": 98.047,
             "ema20": 97.7649,
-            "atr14": 0.5706,
-            "rsi14": 50.6939,
+            "atr14": 0.5698,
+            "rsi14": 50.7561,
             "volume": 0.0
           },
           {
@@ -24409,8 +24369,8 @@
             "sma20": 97.601,
             "sma60": 98.0482,
             "ema20": 97.7606,
-            "atr14": 0.5548,
-            "rsi14": 49.0658,
+            "atr14": 0.5541,
+            "rsi14": 49.1263,
             "volume": 0.0
           },
           {
@@ -24422,8 +24382,8 @@
             "sma20": 97.634,
             "sma60": 98.0525,
             "ema20": 97.7939,
-            "atr14": 0.5709,
-            "rsi14": 53.854,
+            "atr14": 0.5703,
+            "rsi14": 53.908,
             "volume": 0.0
           },
           {
@@ -24434,9 +24394,9 @@
             "close": 98.58,
             "sma20": 97.6735,
             "sma60": 98.0608,
-            "ema20": 97.8687,
-            "atr14": 0.5708,
-            "rsi14": 58.8718,
+            "ema20": 97.8688,
+            "atr14": 0.5702,
+            "rsi14": 58.9193,
             "volume": 0.0
           },
           {
@@ -24448,8 +24408,8 @@
             "sma20": 97.727,
             "sma60": 98.0647,
             "ema20": 97.9622,
-            "atr14": 0.5643,
-            "rsi14": 61.4641,
+            "atr14": 0.5638,
+            "rsi14": 61.5084,
             "volume": 0.0
           },
           {
@@ -24461,8 +24421,8 @@
             "sma20": 97.827,
             "sma60": 98.0838,
             "ema20": 98.1125,
-            "atr14": 0.5855,
-            "rsi14": 67.1608,
+            "atr14": 0.5849,
+            "rsi14": 67.1979,
             "volume": 0.0
           },
           {
@@ -24474,8 +24434,8 @@
             "sma20": 97.8985,
             "sma60": 98.088,
             "ema20": 98.1951,
-            "atr14": 0.5958,
-            "rsi14": 59.4762,
+            "atr14": 0.5953,
+            "rsi14": 59.5098,
             "volume": 0.0
           },
           {
@@ -24487,8 +24447,8 @@
             "sma20": 97.997,
             "sma60": 98.1012,
             "ema20": 98.2975,
-            "atr14": 0.5904,
-            "rsi14": 61.907,
+            "atr14": 0.5899,
+            "rsi14": 61.9383,
             "volume": 0.0
           },
           {
@@ -24500,8 +24460,8 @@
             "sma20": 98.118,
             "sma60": 98.1212,
             "ema20": 98.3691,
-            "atr14": 0.5832,
-            "rsi14": 59.015,
+            "atr14": 0.5828,
+            "rsi14": 59.0451,
             "volume": 0.0
           },
           {
@@ -24513,8 +24473,8 @@
             "sma20": 98.214,
             "sma60": 98.1445,
             "ema20": 98.4092,
-            "atr14": 0.5715,
-            "rsi14": 55.703,
+            "atr14": 0.5712,
+            "rsi14": 55.7317,
             "volume": 0.0
           },
           {
@@ -24526,8 +24486,8 @@
             "sma20": 98.266,
             "sma60": 98.1642,
             "ema20": 98.4074,
-            "atr14": 0.5657,
-            "rsi14": 50.9643,
+            "atr14": 0.5654,
+            "rsi14": 50.9909,
             "volume": 0.0
           },
           {
@@ -24539,8 +24499,8 @@
             "sma20": 98.3055,
             "sma60": 98.1817,
             "ema20": 98.4095,
-            "atr14": 0.5625,
-            "rsi14": 51.4095,
+            "atr14": 0.5621,
+            "rsi14": 51.4358,
             "volume": 0.0
           },
           {
@@ -24552,8 +24512,8 @@
             "sma20": 98.3685,
             "sma60": 98.1973,
             "ema20": 98.4267,
-            "atr14": 0.5423,
-            "rsi14": 53.2381,
+            "atr14": 0.542,
+            "rsi14": 53.2633,
             "volume": 0.0
           },
           {
@@ -24565,8 +24525,8 @@
             "sma20": 98.452,
             "sma60": 98.2018,
             "ema20": 98.4747,
-            "atr14": 0.5371,
-            "rsi14": 56.9462,
+            "atr14": 0.5368,
+            "rsi14": 56.9692,
             "volume": 0.0
           },
           {
@@ -24578,8 +24538,8 @@
             "sma20": 98.5035,
             "sma60": 98.2017,
             "ema20": 98.5152,
-            "atr14": 0.5238,
-            "rsi14": 56.5203,
+            "atr14": 0.5235,
+            "rsi14": 56.5432,
             "volume": 0.0
           },
           {
@@ -24591,8 +24551,8 @@
             "sma20": 98.523,
             "sma60": 98.185,
             "ema20": 98.5556,
-            "atr14": 0.5035,
-            "rsi14": 56.9823,
+            "atr14": 0.5032,
+            "rsi14": 57.0048,
             "volume": 0.0
           },
           {
@@ -24604,8 +24564,8 @@
             "sma20": 98.563,
             "sma60": 98.167,
             "ema20": 98.5932,
-            "atr14": 0.4939,
-            "rsi14": 57.1049,
+            "atr14": 0.4937,
+            "rsi14": 57.1274,
             "volume": 0.0
           },
           {
@@ -24617,8 +24577,8 @@
             "sma20": 98.6065,
             "sma60": 98.1685,
             "ema20": 98.611,
-            "atr14": 0.478,
-            "rsi14": 54.271,
+            "atr14": 0.4777,
+            "rsi14": 54.2925,
             "volume": 0.0
           },
           {
@@ -24630,8 +24590,8 @@
             "sma20": 98.6525,
             "sma60": 98.167,
             "ema20": 98.6185,
-            "atr14": 0.471,
-            "rsi14": 52.7778,
+            "atr14": 0.4708,
+            "rsi14": 52.7988,
             "volume": 0.0
           },
           {
@@ -24643,8 +24603,8 @@
             "sma20": 98.728,
             "sma60": 98.1743,
             "ema20": 98.6758,
-            "atr14": 0.4902,
-            "rsi14": 59.7938,
+            "atr14": 0.49,
+            "rsi14": 59.8113,
             "volume": 0.0
           },
           {
@@ -24656,8 +24616,8 @@
             "sma20": 98.812,
             "sma60": 98.1968,
             "ema20": 98.7571,
-            "atr14": 0.5123,
-            "rsi14": 63.2345,
+            "atr14": 0.5121,
+            "rsi14": 63.2504,
             "volume": 0.0
           },
           {
@@ -24669,8 +24629,8 @@
             "sma20": 98.916,
             "sma60": 98.2202,
             "ema20": 98.8565,
-            "atr14": 0.5057,
-            "rsi14": 65.9664,
+            "atr14": 0.5056,
+            "rsi14": 65.981,
             "volume": 0.0
           },
           {
@@ -24682,8 +24642,8 @@
             "sma20": 99.004,
             "sma60": 98.2483,
             "ema20": 98.953,
-            "atr14": 0.4896,
-            "rsi14": 66.6581,
+            "atr14": 0.4894,
+            "rsi14": 66.6724,
             "volume": 0.0
           },
           {
@@ -24695,8 +24655,8 @@
             "sma20": 99.086,
             "sma60": 98.2767,
             "ema20": 99.0737,
-            "atr14": 0.4918,
-            "rsi14": 69.947,
+            "atr14": 0.4916,
+            "rsi14": 69.9598,
             "volume": 0.0
           },
           {
@@ -24708,8 +24668,8 @@
             "sma20": 99.1535,
             "sma60": 98.3117,
             "ema20": 99.1809,
-            "atr14": 0.4781,
-            "rsi14": 69.5249,
+            "atr14": 0.4779,
+            "rsi14": 69.5376,
             "volume": 0.0
           },
           {
@@ -24721,8 +24681,8 @@
             "sma20": 99.163,
             "sma60": 98.3432,
             "ema20": 99.2332,
-            "atr14": 0.4818,
-            "rsi14": 60.315,
+            "atr14": 0.4817,
+            "rsi14": 60.3262,
             "volume": 0.0
           },
           {
@@ -24734,8 +24694,8 @@
             "sma20": 99.194,
             "sma60": 98.3657,
             "ema20": 99.2682,
-            "atr14": 0.4809,
-            "rsi14": 58.0252,
+            "atr14": 0.4808,
+            "rsi14": 58.0361,
             "volume": 0.0
           },
           {
@@ -24747,8 +24707,8 @@
             "sma20": 99.2115,
             "sma60": 98.3952,
             "ema20": 99.3017,
-            "atr14": 0.4666,
-            "rsi14": 58.2876,
+            "atr14": 0.4665,
+            "rsi14": 58.2985,
             "volume": 0.0
           },
           {
@@ -24760,8 +24720,8 @@
             "sma20": 99.232,
             "sma60": 98.4167,
             "ema20": 99.3167,
-            "atr14": 0.4654,
-            "rsi14": 55.3093,
+            "atr14": 0.4653,
+            "rsi14": 55.3197,
             "volume": 0.0
           },
           {
@@ -24773,8 +24733,8 @@
             "sma20": 99.2665,
             "sma60": 98.4368,
             "ema20": 99.3323,
-            "atr14": 0.4529,
-            "rsi14": 55.6146,
+            "atr14": 0.4528,
+            "rsi14": 55.6249,
             "volume": 0.0
           },
           {
@@ -24786,8 +24746,8 @@
             "sma20": 99.306,
             "sma60": 98.4528,
             "ema20": 99.3178,
-            "atr14": 0.4634,
-            "rsi14": 50.0873,
+            "atr14": 0.4633,
+            "rsi14": 50.0968,
             "volume": 0.0
           },
           {
@@ -24799,8 +24759,8 @@
             "sma20": 99.348,
             "sma60": 98.4637,
             "ema20": 99.3132,
-            "atr14": 0.4596,
-            "rsi14": 51.64,
+            "atr14": 0.4595,
+            "rsi14": 51.6491,
             "volume": 0.0
           },
           {
@@ -24813,7 +24773,7 @@
             "sma60": 98.4948,
             "ema20": 99.3396,
             "atr14": 0.4517,
-            "rsi14": 56.7876,
+            "rsi14": 56.7956,
             "volume": 0.0
           },
           {
@@ -24826,7 +24786,7 @@
             "sma60": 98.5135,
             "ema20": 99.3596,
             "atr14": 0.438,
-            "rsi14": 55.9855,
+            "rsi14": 55.9935,
             "volume": 0.0
           },
           {
@@ -24839,7 +24799,7 @@
             "sma60": 98.5468,
             "ema20": 99.4425,
             "atr14": 0.4603,
-            "rsi14": 65.0297,
+            "rsi14": 65.0358,
             "volume": 0.0
           },
           {
@@ -24852,7 +24812,7 @@
             "sma60": 98.579,
             "ema20": 99.5109,
             "atr14": 0.451,
-            "rsi14": 63.5813,
+            "rsi14": 63.5873,
             "volume": 0.0
           },
           {
@@ -24864,8 +24824,8 @@
             "sma20": 99.618,
             "sma60": 98.6185,
             "ema20": 99.5746,
-            "atr14": 0.4481,
-            "rsi14": 63.8292,
+            "atr14": 0.448,
+            "rsi14": 63.8351,
             "volume": 0.0
           },
           {
@@ -24877,8 +24837,8 @@
             "sma20": 99.686,
             "sma60": 98.658,
             "ema20": 99.6284,
-            "atr14": 0.4368,
-            "rsi14": 62.9069,
+            "atr14": 0.4367,
+            "rsi14": 62.9128,
             "volume": 0.0
           },
           {
@@ -24890,8 +24850,8 @@
             "sma20": 99.7345,
             "sma60": 98.679,
             "ema20": 99.6314,
-            "atr14": 0.4492,
-            "rsi14": 53.0095,
+            "atr14": 0.4491,
+            "rsi14": 53.0146,
             "volume": 0.0
           },
           {
@@ -24903,8 +24863,8 @@
             "sma20": 99.7535,
             "sma60": 98.7033,
             "ema20": 99.6284,
-            "atr14": 0.4457,
-            "rsi14": 51.9099,
+            "atr14": 0.4456,
+            "rsi14": 51.915,
             "volume": 0.0
           },
           {
@@ -24916,8 +24876,8 @@
             "sma20": 99.75,
             "sma60": 98.7218,
             "ema20": 99.6124,
-            "atr14": 0.4453,
-            "rsi14": 49.3386,
+            "atr14": 0.4452,
+            "rsi14": 49.3434,
             "volume": 0.0
           },
           {
@@ -24929,8 +24889,8 @@
             "sma20": 99.7305,
             "sma60": 98.7492,
             "ema20": 99.5931,
-            "atr14": 0.4492,
-            "rsi14": 48.4162,
+            "atr14": 0.4491,
+            "rsi14": 48.4209,
             "volume": 0.0
           },
           {
@@ -24943,7 +24903,7 @@
             "sma60": 98.781,
             "ema20": 99.5709,
             "atr14": 0.4349,
-            "rsi14": 47.4606,
+            "rsi14": 47.4652,
             "volume": 0.0
           },
           {
@@ -24956,7 +24916,7 @@
             "sma60": 98.7987,
             "ema20": 99.5023,
             "atr14": 0.4424,
-            "rsi14": 39.0044,
+            "rsi14": 39.0083,
             "volume": 0.0
           },
           {
@@ -24969,7 +24929,7 @@
             "sma60": 98.8188,
             "ema20": 99.4535,
             "atr14": 0.433,
-            "rsi14": 42.0564,
+            "rsi14": 42.0601,
             "volume": 0.0
           },
           {
@@ -24982,7 +24942,7 @@
             "sma60": 98.843,
             "ema20": 99.4093,
             "atr14": 0.4249,
-            "rsi14": 42.0564,
+            "rsi14": 42.0601,
             "volume": 0.0
           },
           {
@@ -24995,7 +24955,7 @@
             "sma60": 98.8687,
             "ema20": 99.3789,
             "atr14": 0.426,
-            "rsi14": 44.3626,
+            "rsi14": 44.3661,
             "volume": 0.0
           },
           {
@@ -25008,7 +24968,7 @@
             "sma60": 98.9007,
             "ema20": 99.3638,
             "atr14": 0.4213,
-            "rsi14": 47.2992,
+            "rsi14": 47.3025,
             "volume": 0.0
           },
           {
@@ -25021,7 +24981,7 @@
             "sma60": 98.9367,
             "ema20": 99.3091,
             "atr14": 0.439,
-            "rsi14": 39.8138,
+            "rsi14": 39.8167,
             "volume": 0.0
           },
           {
@@ -25034,7 +24994,7 @@
             "sma60": 98.9613,
             "ema20": 99.2178,
             "atr14": 0.4548,
-            "rsi14": 33.9016,
+            "rsi14": 33.904,
             "volume": 0.0
           },
           {
@@ -25046,8 +25006,8 @@
             "sma20": 99.3645,
             "sma60": 98.9788,
             "ema20": 99.1399,
-            "atr14": 0.4388,
-            "rsi14": 35.0814,
+            "atr14": 0.4387,
+            "rsi14": 35.0838,
             "volume": 0.0
           },
           {
@@ -25060,7 +25020,7 @@
             "sma60": 98.9873,
             "ema20": 99.0456,
             "atr14": 0.4317,
-            "rsi14": 32.0055,
+            "rsi14": 32.0077,
             "volume": 0.0
           },
           {
@@ -25073,7 +25033,7 @@
             "sma60": 99.001,
             "ema20": 98.9603,
             "atr14": 0.433,
-            "rsi14": 32.0055,
+            "rsi14": 32.0077,
             "volume": 0.0
           },
           {
@@ -25086,7 +25046,7 @@
             "sma60": 99.0195,
             "ema20": 98.9041,
             "atr14": 0.4371,
-            "rsi14": 37.5902,
+            "rsi14": 37.5922,
             "volume": 0.0
           },
           {
@@ -25099,7 +25059,7 @@
             "sma60": 99.0288,
             "ema20": 98.859,
             "atr14": 0.4337,
-            "rsi14": 39.0603,
+            "rsi14": 39.0622,
             "volume": 0.0
           },
           {
@@ -25112,7 +25072,7 @@
             "sma60": 99.0297,
             "ema20": 98.8343,
             "atr14": 0.4263,
-            "rsi14": 43.1465,
+            "rsi14": 43.1483,
             "volume": 0.0
           },
           {
@@ -25125,7 +25085,7 @@
             "sma60": 99.032,
             "ema20": 98.7825,
             "atr14": 0.4337,
-            "rsi14": 38.126,
+            "rsi14": 38.1276,
             "volume": 0.0
           },
           {
@@ -25138,7 +25098,7 @@
             "sma60": 99.0325,
             "ema20": 98.7022,
             "atr14": 0.4342,
-            "rsi14": 33.4006,
+            "rsi14": 33.402,
             "volume": 0.0
           },
           {
@@ -25151,7 +25111,7 @@
             "sma60": 99.036,
             "ema20": 98.6334,
             "atr14": 0.4217,
-            "rsi14": 34.4013,
+            "rsi14": 34.4027,
             "volume": 0.0
           },
           {
@@ -25164,7 +25124,7 @@
             "sma60": 99.0412,
             "ema20": 98.575,
             "atr14": 0.4109,
-            "rsi14": 35.4457,
+            "rsi14": 35.447,
             "volume": 0.0
           },
           {
@@ -25177,7 +25137,7 @@
             "sma60": 99.0443,
             "ema20": 98.5241,
             "atr14": 0.4001,
-            "rsi14": 35.9946,
+            "rsi14": 35.9959,
             "volume": 0.0
           },
           {
@@ -25190,7 +25150,7 @@
             "sma60": 99.053,
             "ema20": 98.497,
             "atr14": 0.3951,
-            "rsi14": 41.3629,
+            "rsi14": 41.3641,
             "volume": 0.0
           },
           {
@@ -25203,7 +25163,7 @@
             "sma60": 99.0558,
             "ema20": 98.4763,
             "atr14": 0.3897,
-            "rsi14": 42.4034,
+            "rsi14": 42.4046,
             "volume": 0.0
           },
           {
@@ -25216,7 +25176,7 @@
             "sma60": 99.0532,
             "ema20": 98.471,
             "atr14": 0.3862,
-            "rsi14": 46.0142,
+            "rsi14": 46.0153,
             "volume": 0.0
           },
           {
@@ -25229,7 +25189,7 @@
             "sma60": 99.0435,
             "ema20": 98.4518,
             "atr14": 0.4022,
-            "rsi14": 42.9102,
+            "rsi14": 42.9113,
             "volume": 0.0
           },
           {
@@ -25242,7 +25202,7 @@
             "sma60": 99.0275,
             "ema20": 98.464,
             "atr14": 0.407,
-            "rsi14": 50.3625,
+            "rsi14": 50.3634,
             "volume": 0.0
           },
           {
@@ -25255,7 +25215,7 @@
             "sma60": 99.0225,
             "ema20": 98.4846,
             "atr14": 0.3958,
-            "rsi14": 52.5158,
+            "rsi14": 52.5166,
             "volume": 0.0
           },
           {
@@ -25268,7 +25228,7 @@
             "sma60": 99.0168,
             "ema20": 98.527,
             "atr14": 0.389,
-            "rsi14": 57.4816,
+            "rsi14": 57.4823,
             "volume": 0.0
           },
           {
@@ -25281,7 +25241,7 @@
             "sma60": 99.0182,
             "ema20": 98.5845,
             "atr14": 0.3869,
-            "rsi14": 60.9957,
+            "rsi14": 60.9964,
             "volume": 0.0
           },
           {
@@ -25294,7 +25254,7 @@
             "sma60": 99.0193,
             "ema20": 98.6107,
             "atr14": 0.4007,
-            "rsi14": 54.4527,
+            "rsi14": 54.4533,
             "volume": 0.0
           },
           {
@@ -25307,7 +25267,7 @@
             "sma60": 99.0317,
             "ema20": 98.6602,
             "atr14": 0.3992,
-            "rsi14": 59.1695,
+            "rsi14": 59.1701,
             "volume": 0.0
           },
           {
@@ -25319,8 +25279,8 @@
             "sma20": 98.4735,
             "sma60": 99.0433,
             "ema20": 98.7049,
-            "atr14": 0.3936,
-            "rsi14": 59.1695,
+            "atr14": 0.3935,
+            "rsi14": 59.1701,
             "volume": 0.0
           },
           {
@@ -25333,7 +25293,7 @@
             "sma60": 99.0555,
             "ema20": 98.7635,
             "atr14": 0.394,
-            "rsi14": 62.3516,
+            "rsi14": 62.3521,
             "volume": 0.0
           },
           {
@@ -25346,7 +25306,7 @@
             "sma60": 99.0632,
             "ema20": 98.8231,
             "atr14": 0.3887,
-            "rsi14": 63.4807,
+            "rsi14": 63.4812,
             "volume": 0.0
           },
           {
@@ -25359,7 +25319,7 @@
             "sma60": 99.0588,
             "ema20": 98.8057,
             "atr14": 0.4424,
-            "rsi14": 47.1599,
+            "rsi14": 47.1603,
             "volume": 0.0
           },
           {
@@ -25372,7 +25332,7 @@
             "sma60": 99.0558,
             "ema20": 98.8014,
             "atr14": 0.4458,
-            "rsi14": 49.4015,
+            "rsi14": 49.4019,
             "volume": 0.0
           },
           {
@@ -25385,7 +25345,7 @@
             "sma60": 99.046,
             "ema20": 98.7593,
             "atr14": 0.4532,
-            "rsi14": 42.8728,
+            "rsi14": 42.8731,
             "volume": 0.0
           },
           {
@@ -25398,7 +25358,7 @@
             "sma60": 99.0263,
             "ema20": 98.6489,
             "atr14": 0.4959,
-            "rsi14": 33.7472,
+            "rsi14": 33.7475,
             "volume": 0.0
           },
           {
@@ -25411,7 +25371,7 @@
             "sma60": 98.9988,
             "ema20": 98.4957,
             "atr14": 0.5169,
-            "rsi14": 28.8709,
+            "rsi14": 28.8711,
             "volume": 0.0
           },
           {
@@ -25424,7 +25384,7 @@
             "sma60": 98.9488,
             "ema20": 98.2789,
             "atr14": 0.6042,
-            "rsi14": 23.5131,
+            "rsi14": 23.5133,
             "volume": 0.0
           },
           {
@@ -25437,7 +25397,7 @@
             "sma60": 98.8975,
             "ema20": 98.1048,
             "atr14": 0.6275,
-            "rsi14": 27.573,
+            "rsi14": 27.5732,
             "volume": 0.0
           },
           {
@@ -25450,7 +25410,7 @@
             "sma60": 98.8388,
             "ema20": 97.931,
             "atr14": 0.6284,
-            "rsi14": 26.4553,
+            "rsi14": 26.4554,
             "volume": 0.0
           },
           {
@@ -25463,7 +25423,7 @@
             "sma60": 98.7908,
             "ema20": 97.8414,
             "atr14": 0.6457,
-            "rsi14": 37.7968,
+            "rsi14": 37.7969,
             "volume": 0.0
           },
           {
@@ -25476,7 +25436,7 @@
             "sma60": 98.7473,
             "ema20": 97.8193,
             "atr14": 0.6524,
-            "rsi14": 45.6752,
+            "rsi14": 45.6753,
             "volume": 0.0
           },
           {
@@ -25489,7 +25449,7 @@
             "sma60": 98.7013,
             "ema20": 97.7832,
             "atr14": 0.6337,
-            "rsi14": 44.0286,
+            "rsi14": 44.0287,
             "volume": 0.0
           },
           {
@@ -25502,7 +25462,7 @@
             "sma60": 98.6662,
             "ema20": 97.7677,
             "atr14": 0.6184,
-            "rsi14": 46.2386,
+            "rsi14": 46.2387,
             "volume": 0.0
           },
           {
@@ -25515,7 +25475,7 @@
             "sma60": 98.6365,
             "ema20": 97.7726,
             "atr14": 0.6014,
-            "rsi14": 48.6641,
+            "rsi14": 48.6642,
             "volume": 0.0
           },
           {
@@ -25528,7 +25488,7 @@
             "sma60": 98.6033,
             "ema20": 97.7591,
             "atr14": 0.5863,
-            "rsi14": 46.517,
+            "rsi14": 46.5171,
             "volume": 0.0
           },
           {
@@ -25541,7 +25501,7 @@
             "sma60": 98.5593,
             "ema20": 97.6696,
             "atr14": 0.6137,
-            "rsi14": 38.6816,
+            "rsi14": 38.6817,
             "volume": 0.0
           },
           {
@@ -25554,7 +25514,7 @@
             "sma60": 98.5147,
             "ema20": 97.5868,
             "atr14": 0.5984,
-            "rsi14": 38.5092,
+            "rsi14": 38.5093,
             "volume": 0.0
           },
           {
@@ -25567,7 +25527,7 @@
             "sma60": 98.4755,
             "ema20": 97.5147,
             "atr14": 0.6114,
-            "rsi14": 38.9489,
+            "rsi14": 38.949,
             "volume": 0.0
           },
           {
@@ -25580,7 +25540,7 @@
             "sma60": 98.4365,
             "ema20": 97.459,
             "atr14": 0.5913,
-            "rsi14": 40.477,
+            "rsi14": 40.4771,
             "volume": 0.0
           },
           {
@@ -25593,7 +25553,7 @@
             "sma60": 98.3913,
             "ema20": 97.4039,
             "atr14": 0.5748,
-            "rsi14": 39.9387,
+            "rsi14": 39.9388,
             "volume": 0.0
           },
           {
@@ -25606,7 +25566,7 @@
             "sma60": 98.3515,
             "ema20": 97.3807,
             "atr14": 0.5816,
-            "rsi14": 44.3979,
+            "rsi14": 44.398,
             "volume": 0.0
           },
           {
@@ -25658,7 +25618,7 @@
             "sma60": 98.1918,
             "ema20": 97.5126,
             "atr14": 0.5661,
-            "rsi14": 51.3104,
+            "rsi14": 51.3105,
             "volume": 0.0
           },
           {
@@ -25671,7 +25631,7 @@
             "sma60": 98.1622,
             "ema20": 97.5476,
             "atr14": 0.5464,
-            "rsi14": 53.7625,
+            "rsi14": 53.7626,
             "volume": 0.0
           },
           {
@@ -25697,7 +25657,7 @@
             "sma60": 98.1027,
             "ema20": 97.5838,
             "atr14": 0.5313,
-            "rsi14": 52.3176,
+            "rsi14": 52.3177,
             "volume": 0.0
           },
           {
@@ -25710,7 +25670,7 @@
             "sma60": 98.0727,
             "ema20": 97.5863,
             "atr14": 0.5141,
-            "rsi14": 49.4469,
+            "rsi14": 49.447,
             "volume": 0.0
           },
           {
@@ -25749,7 +25709,7 @@
             "sma60": 98.056,
             "ema20": 97.887,
             "atr14": 0.6131,
-            "rsi14": 61.6516,
+            "rsi14": 61.6517,
             "volume": 0.0
           },
           {
@@ -25827,7 +25787,7 @@
             "sma60": 98.0968,
             "ema20": 98.4971,
             "atr14": 0.6375,
-            "rsi14": 66.0544,
+            "rsi14": 66.0545,
             "volume": 0.0
           },
           {
@@ -25840,7 +25800,7 @@
             "sma60": 98.1337,
             "ema20": 98.6745,
             "atr14": 0.6599,
-            "rsi14": 70.3182,
+            "rsi14": 70.3183,
             "volume": 0.0
           },
           {
@@ -26516,7 +26476,7 @@
             "sma60": 98.9972,
             "ema20": 98.875,
             "atr14": 0.4819,
-            "rsi14": 53.1325,
+            "rsi14": 53.1326,
             "volume": 0.0
           },
           {
@@ -28221,6 +28181,19 @@
             "atr14": 0.5238,
             "rsi14": 72.7932,
             "volume": 0.0
+          },
+          {
+            "date": "2026-12-04",
+            "open": 105.12,
+            "high": 105.31,
+            "low": 104.65,
+            "close": 104.9,
+            "sma20": 103.699,
+            "sma60": 102.2187,
+            "ema20": 103.8186,
+            "atr14": 0.5335,
+            "rsi14": 70.0811,
+            "volume": 0.0
           }
         ],
         "series_type": "FULL_OHLC",
@@ -28230,15 +28203,15 @@
           "No bid/ask, spread, actual fill or slippage."
         ],
         "latest_session": {
-          "open": 104.84,
-          "high": 105.1,
-          "low": 104.82,
-          "close": 105.04,
-          "sma20": 103.5315,
-          "sma60": 102.1218,
-          "ema20": 103.7048,
-          "atr14": 0.5238,
-          "rsi14": 72.7932
+          "open": 105.12,
+          "high": 105.31,
+          "low": 104.65,
+          "close": 104.9,
+          "sma20": 103.699,
+          "sma60": 102.2187,
+          "ema20": 103.8186,
+          "atr14": 0.5335,
+          "rsi14": 70.0811
         },
         "retrieval_status": "CURRENT_FETCH"
       },
@@ -30218,7 +30191,7 @@
           }
         ],
         "value": 4.86,
-        "age_days": 1,
+        "age_days": 4,
         "change_1d_bp": 0.0,
         "change_5d_bp": 25.0,
         "largest_gap_days": 4,
@@ -32158,7 +32131,7 @@
           }
         ],
         "value": 5.08,
-        "age_days": 1,
+        "age_days": 4,
         "change_1d_bp": 1.0,
         "change_5d_bp": 23.0,
         "largest_gap_days": 4,
@@ -34098,7 +34071,7 @@
           }
         ],
         "value": 5.42,
-        "age_days": 1,
+        "age_days": 4,
         "change_1d_bp": 0.0,
         "change_5d_bp": 18.0,
         "largest_gap_days": 4,
@@ -36038,7 +36011,7 @@
           }
         ],
         "value": 2.95,
-        "age_days": 1,
+        "age_days": 4,
         "change_1d_bp": 4.0,
         "change_5d_bp": 22.0,
         "largest_gap_days": 4,
@@ -36046,11 +36019,11 @@
       }
     },
     "events": {
-      "checked_at": "2026-12-04T18:15:36.280997+00:00",
+      "checked_at": "2026-12-07T11:54:06.370226+00:00",
       "sources": {
         "BLS": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-04T18:15:36.280997+00:00",
+          "checked_at": "2026-12-07T11:54:06.370226+00:00",
           "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
           "method": "OFFICIAL_MONTHLY_HTML_FALLBACK",
           "attempts": [
@@ -36069,17 +36042,17 @@
         },
         "Fed": {
           "status": "VERIFIED_FETCH",
-          "checked_at": "2026-12-04T18:15:36.280997+00:00",
+          "checked_at": "2026-12-07T11:54:06.370226+00:00",
           "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
         },
         "BoJ": {
           "status": "VERIFIED_FETCH",
-          "checked_at": "2026-12-04T18:15:36.280997+00:00",
+          "checked_at": "2026-12-07T11:54:06.370226+00:00",
           "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
         },
         "NBS": {
           "status": "VERIFIED_FETCH",
-          "checked_at": "2026-12-04T18:15:36.280997+00:00",
+          "checked_at": "2026-12-07T11:54:06.370226+00:00",
           "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
         }
       },
@@ -36143,7 +36116,7 @@
     "markets": {
       "lme_zinc": {
         "market": "LME Zinc Cash primary / 3M technical reference",
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "decision": "WAIT_FOR_TRIGGER",
         "direction": "STRONG_BEAR",
         "evidence_alignment": "PARTIAL_CLOSE_AND_FUNDAMENTAL",
@@ -36155,13 +36128,13 @@
         "daily_plan": {
           "plan_basis": "LME_3M_CLOSE_ONLY_RESEARCH",
           "setup_zone": [
-            3519.0,
-            3606.55
+            3541.5,
+            3600.35
           ],
           "trigger_price": 3391.6,
           "maximum_entry": 3391.6,
           "hard_stop": 3748.4,
-          "close_invalidation": 3684.0,
+          "close_invalidation": 3677.85,
           "t1": 2678.0,
           "t2": 2321.2,
           "planned_rr_t1": 2.0,
@@ -36169,15 +36142,15 @@
           "conditional_order": "DAILY_CLOSE_CONFIRMATION_RESEARCH_ONLY"
         },
         "reference": {
-          "cash": 3525.5,
-          "three_month": 3519.0,
-          "cash_3m": 6.5,
-          "close": 3519.0,
+          "cash": 3538.5,
+          "three_month": 3541.5,
+          "cash_3m": -3.0,
+          "close": 3541.5,
           "price_basis": "Cash headline; 3M close-only technical levels",
-          "sma14": 3557.71,
-          "sma30": 3684.0,
-          "ema20": 3606.55,
-          "rsi14": 39.38
+          "sma14": 3545.32,
+          "sma30": 3677.85,
+          "ema20": 3600.35,
+          "rsi14": 41.83
         },
         "execution_check": {
           "status": "PRIVATE_INPUT_REQUIRED",
@@ -36199,22 +36172,22 @@
           {
             "factor": "Cash headline",
             "status": "AVAILABLE",
-            "value": 3525.5
+            "value": 3538.5
           },
           {
             "factor": "3M technical reference",
             "status": "AVAILABLE",
-            "value": 3519.0
+            "value": 3541.5
           },
           {
             "factor": "Cash−3M curve",
-            "status": "BACKWARDATION",
-            "value": 6.5
+            "status": "CONTANGO_OR_FLAT",
+            "value": -3.0
           },
           {
             "factor": "Inventory",
             "status": "AVAILABLE",
-            "value": 142275.0
+            "value": 142100.0
           },
           {
             "factor": "Cancelled warrants",
@@ -36231,8 +36204,8 @@
           "1_market_direction": "STRONG_BEAR",
           "2_evidence_consistency": "PARTIAL_CLOSE_AND_FUNDAMENTAL",
           "3_risk_location": [
-            3519.0,
-            3606.55
+            3541.5,
+            3600.35
           ],
           "4_entry_permission": {
             "trigger": 3391.6,
@@ -36247,7 +36220,7 @@
           "6_exit_plan": {
             "t1": 2678.0,
             "t2": 2321.2,
-            "close_invalidation": 3684.0
+            "close_invalidation": 3677.85
           },
           "7_planned_rr": {
             "t1": 2.0,
@@ -36262,40 +36235,78 @@
       },
       "shfe_zinc": {
         "market": "SHFE Zinc",
-        "decision": "NO_TRADE",
+        "symbol": "zn2701",
+        "as_of": "2026-12-04",
+        "decision": "WAIT_FOR_TRIGGER",
         "direction": "BEAR",
-        "evidence_alignment": "TREND_ALIGNED_RISK_INEFFICIENT",
+        "evidence_alignment": "PARTIAL_TECHNICAL_ONLY",
         "data_gate": "PASS",
-        "strategy_gate": "BLOCKED_RISK_DISTANCE",
-        "trigger_gate": "BLOCKED",
-        "execution_gate": "BLOCKED",
-        "daily_plan": {},
+        "regime_gate": "BEAR",
+        "strategy_gate": "BREAKDOWN_OR_RALLY_SHORT",
+        "trigger_gate": "NOT_TRIGGERED",
+        "execution_gate": "PENDING_LIVE_QUOTE",
+        "daily_plan": {
+          "setup_zone": [
+            23755.0,
+            24331.91
+          ],
+          "trigger_price": 23037.2565,
+          "maximum_entry": 22946.2825,
+          "hard_stop": 24400.1405,
+          "close_invalidation": 24331.91,
+          "t1": 20311.4885,
+          "t2": 18948.6045,
+          "planned_rr_t1": 2.0,
+          "planned_rr_t2": 3.0,
+          "risk_distance_atr": 3.0,
+          "conditional_order": "STOP_LIMIT_AFTER_DAILY_CONFIRMATION"
+        },
         "execution_check": {
-          "status": "NOT_AVAILABLE"
+          "status": "REQUIRED_AT_ORDER_TIME",
+          "required": [
+            "bid",
+            "ask",
+            "spread",
+            "actual_fill",
+            "slippage",
+            "actual_rr",
+            "contract_quantity"
+          ]
+        },
+        "reference": {
+          "close": 23755.0,
+          "ema20": 24331.91,
+          "sma60": 25543.58,
+          "rsi14": 38.08,
+          "atr14": 454.87,
+          "support20": 23060.0,
+          "resistance20": 25535.0
         },
         "no_trade_reasons": [
-          "Structural stop distance 3.12 ATR exceeds the 3.00 ATR limit."
+          "Trigger has not been confirmed.",
+          "Live bid/ask and acceptable spread are unavailable.",
+          "Asset-specific institutional evidence is incomplete; treat levels as technical research, not execution approval."
         ],
         "evidence": [
           {
             "factor": "Trend structure",
             "status": "SUPPORTS",
-            "value": "Close 24060.0; EMA20 24392.64; SMA60 25591.17"
+            "value": "Close 23755.0; EMA20 24331.91; SMA60 25543.58"
           },
           {
             "factor": "Momentum",
-            "status": "SUPPORTS",
-            "value": "RSI14 41.7"
+            "status": "CAUTION",
+            "value": "RSI14 38.08"
           },
           {
             "factor": "Observed volatility",
             "status": "AVAILABLE",
-            "value": "ATR14 456.4"
+            "value": "ATR14 454.87"
           },
           {
             "factor": "20-session range",
             "status": "AVAILABLE",
-            "value": "Support 23060.0; resistance 25920.0"
+            "value": "Support 23060.0; resistance 25535.0"
           },
           {
             "factor": "cross-market FX-adjusted parity",
@@ -36310,28 +36321,35 @@
         ],
         "decision_audit": {
           "1_market_direction": "BEAR",
-          "2_evidence_consistency": "TREND_ALIGNED_RISK_INEFFICIENT",
-          "3_risk_location": "NO_VALIDATED_SETUP_ZONE",
-          "4_entry_permission": "ENTRY_NOT_PERMITTED",
-          "5_loss_if_wrong": "NOT_COMPUTABLE",
-          "6_exit_plan": "NOT_AVAILABLE",
-          "7_planned_rr": "NOT_AVAILABLE",
+          "2_evidence_consistency": "PARTIAL_TECHNICAL_ONLY",
+          "3_risk_location": [
+            23755.0,
+            24331.91
+          ],
+          "4_entry_permission": {
+            "trigger": 23037.2565,
+            "maximum_entry": 22946.2825,
+            "condition": "STOP_LIMIT_AFTER_DAILY_CONFIRMATION",
+            "execution_check": "PENDING_LIVE_QUOTE"
+          },
+          "5_loss_if_wrong": {
+            "price_units_per_contract_unit": 1453.858,
+            "note": "Account loss requires live fill, multiplier, fees and quantity."
+          },
+          "6_exit_plan": {
+            "t1": 20311.4885,
+            "t2": 18948.6045,
+            "close_invalidation": 24331.91
+          },
+          "7_planned_rr": {
+            "t1": 2.0,
+            "t2": 3.0
+          },
           "8_no_trade_reason": [
-            "Structural stop distance 3.12 ATR exceeds the 3.00 ATR limit."
+            "Trigger has not been confirmed.",
+            "Live bid/ask and acceptable spread are unavailable.",
+            "Asset-specific institutional evidence is incomplete; treat levels as technical research, not execution approval."
           ]
-        },
-        "symbol": "zn2701",
-        "as_of": "2026-12-03",
-        "regime_gate": "BEAR",
-        "reference": {
-          "close": 24060.0,
-          "ema20": 24392.64,
-          "sma60": 25591.17,
-          "rsi14": 41.7,
-          "atr14": 456.4,
-          "support20": 23060.0,
-          "resistance20": 25920.0,
-          "candidate_risk_atr": 3.12
         },
         "evidence_completeness": 66.7
       },
@@ -36355,17 +36373,17 @@
           {
             "factor": "Trend structure",
             "status": "MIXED",
-            "value": "Close 3770.8999; EMA20 3768.887; SMA60 4058.1983"
+            "value": "Close 3783.3; EMA20 3770.2596; SMA60 4047.7983"
           },
           {
             "factor": "Momentum",
             "status": "AVAILABLE",
-            "value": "RSI14 46.9515"
+            "value": "RSI14 47.7335"
           },
           {
             "factor": "Observed volatility",
             "status": "AVAILABLE",
-            "value": "ATR14 113.8731"
+            "value": "ATR14 117.7536"
           },
           {
             "factor": "COMEX contract-specific OI",
@@ -36402,18 +36420,18 @@
         },
         "regime_gate": "RANGE_OR_TRANSITION",
         "reference": {
-          "close": 3770.8999,
-          "ema20": 3768.887,
-          "sma60": 4058.1983,
-          "rsi14": 46.9515,
-          "atr14": 113.8731
+          "close": 3783.3,
+          "ema20": 3770.2596,
+          "sma60": 4047.7983,
+          "rsi14": 47.7335,
+          "atr14": 117.7536
         },
         "evidence_completeness": 42.9
       },
       "usdjpy": {
         "market": "USD/JPY",
         "symbol": "USDJPY",
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "decision": "WAIT_FOR_TRIGGER",
         "direction": "BULL",
         "evidence_alignment": "PARTIAL_TECHNICAL_ONLY",
@@ -36424,18 +36442,18 @@
         "execution_gate": "PENDING_LIVE_QUOTE",
         "daily_plan": {
           "setup_zone": [
-            159.4887,
-            160.87
+            159.604,
+            160.7
           ],
-          "trigger_price": 161.5131,
-          "maximum_entry": 161.6856,
-          "hard_stop": 159.3593,
-          "close_invalidation": 159.4887,
-          "t1": 165.8207,
-          "t2": 167.9745,
+          "trigger_price": 161.5129,
+          "maximum_entry": 161.6843,
+          "hard_stop": 159.4754,
+          "close_invalidation": 159.604,
+          "t1": 165.5877,
+          "t2": 167.6252,
           "planned_rr_t1": 2.0,
           "planned_rr_t2": 3.0,
-          "risk_distance_atr": 2.5,
+          "risk_distance_atr": 2.38,
           "conditional_order": "STOP_LIMIT_AFTER_DAILY_CONFIRMATION"
         },
         "execution_check": {
@@ -36451,12 +36469,12 @@
           ]
         },
         "reference": {
-          "close": 160.87,
-          "ema20": 159.4887,
-          "sma60": 158.1502,
-          "rsi14": 67.2729,
-          "atr14": 0.8624,
-          "support20": 157.21,
+          "close": 160.7,
+          "ema20": 159.604,
+          "sma60": 158.2695,
+          "rsi14": 64.9212,
+          "atr14": 0.8572,
+          "support20": 157.65,
           "resistance20": 161.47
         },
         "no_trade_reasons": [
@@ -36468,22 +36486,22 @@
           {
             "factor": "Trend structure",
             "status": "SUPPORTS",
-            "value": "Close 160.87; EMA20 159.4887; SMA60 158.1502"
+            "value": "Close 160.7; EMA20 159.604; SMA60 158.2695"
           },
           {
             "factor": "Momentum",
             "status": "SUPPORTS",
-            "value": "RSI14 67.2729"
+            "value": "RSI14 64.9212"
           },
           {
             "factor": "Observed volatility",
             "status": "AVAILABLE",
-            "value": "ATR14 0.8624"
+            "value": "ATR14 0.8572"
           },
           {
             "factor": "20-session range",
             "status": "AVAILABLE",
-            "value": "Support 157.21; resistance 161.47"
+            "value": "Support 157.65; resistance 161.47"
           },
           {
             "factor": "US-Japan 2Y yield spread",
@@ -36505,23 +36523,23 @@
           "1_market_direction": "BULL",
           "2_evidence_consistency": "PARTIAL_TECHNICAL_ONLY",
           "3_risk_location": [
-            159.4887,
-            160.87
+            159.604,
+            160.7
           ],
           "4_entry_permission": {
-            "trigger": 161.5131,
-            "maximum_entry": 161.6856,
+            "trigger": 161.5129,
+            "maximum_entry": 161.6843,
             "condition": "STOP_LIMIT_AFTER_DAILY_CONFIRMATION",
             "execution_check": "PENDING_LIVE_QUOTE"
           },
           "5_loss_if_wrong": {
-            "price_units_per_contract_unit": 2.3263,
+            "price_units_per_contract_unit": 2.2089,
             "note": "Account loss requires live fill, multiplier, fees and quantity."
           },
           "6_exit_plan": {
-            "t1": 165.8207,
-            "t2": 167.9745,
-            "close_invalidation": 159.4887
+            "t1": 165.5877,
+            "t2": 167.6252,
+            "close_invalidation": 159.604
           },
           "7_planned_rr": {
             "t1": 2.0,
@@ -36538,7 +36556,7 @@
       "dxy": {
         "market": "US Dollar Index",
         "symbol": "DX-Y.NYB",
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "decision": "WAIT_FOR_TRIGGER",
         "direction": "BULL",
         "evidence_alignment": "PARTIAL_TECHNICAL_ONLY",
@@ -36549,18 +36567,18 @@
         "execution_gate": "PENDING_LIVE_QUOTE",
         "daily_plan": {
           "setup_zone": [
-            103.7048,
-            105.04
+            103.8186,
+            104.9
           ],
-          "trigger_price": 105.1262,
-          "maximum_entry": 105.2309,
-          "hard_stop": 103.6262,
-          "close_invalidation": 103.7048,
-          "t1": 108.1261,
-          "t2": 109.6261,
+          "trigger_price": 105.3367,
+          "maximum_entry": 105.4434,
+          "hard_stop": 103.7386,
+          "close_invalidation": 103.8186,
+          "t1": 108.5329,
+          "t2": 110.131,
           "planned_rr_t1": 2.0,
           "planned_rr_t2": 3.0,
-          "risk_distance_atr": 2.86,
+          "risk_distance_atr": 3.0,
           "conditional_order": "STOP_LIMIT_AFTER_DAILY_CONFIRMATION"
         },
         "execution_check": {
@@ -36576,13 +36594,13 @@
           ]
         },
         "reference": {
-          "close": 105.04,
-          "ema20": 103.7048,
-          "sma60": 102.1218,
-          "rsi14": 72.7932,
-          "atr14": 0.5238,
-          "support20": 101.2,
-          "resistance20": 105.1
+          "close": 104.9,
+          "ema20": 103.8186,
+          "sma60": 102.2187,
+          "rsi14": 70.0811,
+          "atr14": 0.5335,
+          "support20": 101.49,
+          "resistance20": 105.31
         },
         "no_trade_reasons": [
           "Trigger has not been confirmed.",
@@ -36593,22 +36611,22 @@
           {
             "factor": "Trend structure",
             "status": "SUPPORTS",
-            "value": "Close 105.04; EMA20 103.7048; SMA60 102.1218"
+            "value": "Close 104.9; EMA20 103.8186; SMA60 102.2187"
           },
           {
             "factor": "Momentum",
             "status": "CAUTION",
-            "value": "RSI14 72.7932"
+            "value": "RSI14 70.0811"
           },
           {
             "factor": "Observed volatility",
             "status": "AVAILABLE",
-            "value": "ATR14 0.5238"
+            "value": "ATR14 0.5335"
           },
           {
             "factor": "20-session range",
             "status": "AVAILABLE",
-            "value": "Support 101.2; resistance 105.1"
+            "value": "Support 101.49; resistance 105.31"
           },
           {
             "factor": "Fed rate path",
@@ -36630,23 +36648,23 @@
           "1_market_direction": "BULL",
           "2_evidence_consistency": "PARTIAL_TECHNICAL_ONLY",
           "3_risk_location": [
-            103.7048,
-            105.04
+            103.8186,
+            104.9
           ],
           "4_entry_permission": {
-            "trigger": 105.1262,
-            "maximum_entry": 105.2309,
+            "trigger": 105.3367,
+            "maximum_entry": 105.4434,
             "condition": "STOP_LIMIT_AFTER_DAILY_CONFIRMATION",
             "execution_check": "PENDING_LIVE_QUOTE"
           },
           "5_loss_if_wrong": {
-            "price_units_per_contract_unit": 1.6047,
+            "price_units_per_contract_unit": 1.7048,
             "note": "Account loss requires live fill, multiplier, fees and quantity."
           },
           "6_exit_plan": {
-            "t1": 108.1261,
-            "t2": 109.6261,
-            "close_invalidation": 103.7048
+            "t1": 108.5329,
+            "t2": 110.131,
+            "close_invalidation": 103.8186
           },
           "7_planned_rr": {
             "t1": 2.0,
@@ -36724,34 +36742,34 @@
       }
     }
   },
-  "free_close_history_points": 488,
+  "free_close_history_points": 489,
   "indicators": {
-    "Close": 3519.0,
-    "EMA20": 3606.5471878424723,
-    "EMA50": 3682.692435933441,
-    "EMA200": 3575.9609670346117,
-    "RSI14": 39.38391331294752,
+    "Close": 3541.5,
+    "EMA20": 3600.352217571761,
+    "EMA50": 3677.1554776615417,
+    "EMA200": 3575.618071840238,
+    "RSI14": 41.827669929649026,
     "ATR14": null,
-    "ROC20": -8.407079646017701,
-    "ROC60": -11.181221605249869,
-    "BB_UPPER": 3811.2041727965,
-    "BB_LOWER": 3406.1958272034994
+    "ROC20": -5.180722891566269,
+    "ROC60": -8.535640495867769,
+    "BB_UPPER": 3794.8472344372435,
+    "BB_LOWER": 3403.2027655627567
   },
   "components": {
-    "market_structure": 60.66693561082114,
+    "market_structure": 45.01660026875221,
     "supply_demand": null,
     "smelter_economics": 99.99996135587945,
     "physical_market": 98.20137900379085,
-    "macro": 50.324304873290224,
-    "technical": 27.855319786741177
+    "macro": 52.73572993551428,
+    "technical": 31.94037890630385
   },
   "component_coverage": 0.8,
-  "market_score": 67.74699066200057,
+  "market_score": 63.923637585300035,
   "market_regime": "BULL",
   "horizons": {
-    "5D": 39.82282104931899,
-    "20D": 49.795738768133845,
-    "60D": 57.77407294318572
+    "5D": 41.5353565100027,
+    "20D": 49.53117117975175,
+    "60D": 55.92782291555099
   },
   "market_quality": {
     "confidence": 81.0,
@@ -36782,7 +36800,7 @@
   "procurement_quality": {
     "confidence": 35,
     "status": "REVIEW_REQUIRED",
-    "max_age_days": 43.70074831299768
+    "max_age_days": 46.43587409684027
   },
   "procurement": {
     "status": "OK",
