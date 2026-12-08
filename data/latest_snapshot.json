@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-08T13:33:02.748633+00:00",
+  "run_time": "2026-12-08T21:30:33.403998+00:00",
   "run_date": "2026-12-08",
   "model_version": "2.7.0",
   "market": {
@@ -25,7 +25,7 @@
     "tc_smelter_usd_t": -178.41,
     "tc_trader_usd_t": null,
     "tc_annual_benchmark_usd_t": null,
-    "as_of": "2026-12-08T13:33:02.751171+00:00",
+    "as_of": "2026-12-08T21:30:33.409267+00:00",
     "source": "adapter_chain",
     "field_sources": {
       "lme_cash": {
@@ -102,7 +102,7 @@
       },
       "manual_market": {
         "status": "MANUAL_FALLBACK",
-        "as_of": "2026-12-08T13:33:02.751171+00:00",
+        "as_of": "2026-12-08T21:30:33.409267+00:00",
         "error": null
       },
       "lme_public_summary": {
@@ -155,7 +155,7 @@
         "source_grade": "B_PUBLIC_REFERENCE",
         "source_status": "PUBLIC_REFERENCE_DAY_DELAYED",
         "as_of": "2026-12-07",
-        "age_days": 1.56,
+        "age_days": 1.9,
         "expected_update": "T+1 business day",
         "max_age_days": 4,
         "importance": "CORE",
@@ -167,7 +167,7 @@
         "source_grade": "B_PUBLIC_REFERENCE",
         "source_status": "PUBLIC_REFERENCE_DAY_DELAYED",
         "as_of": "2026-12-07",
-        "age_days": 1.56,
+        "age_days": 1.9,
         "expected_update": "T+1 business day",
         "max_age_days": 4,
         "importance": "CORE",
@@ -179,7 +179,7 @@
         "source_grade": "B_PUBLIC_REFERENCE",
         "source_status": "PUBLIC_REFERENCE_DAY_DELAYED",
         "as_of": "2026-12-07",
-        "age_days": 1.56,
+        "age_days": 1.9,
         "expected_update": "T+1/T+2 business day",
         "max_age_days": 5,
         "importance": "CORE",
@@ -215,7 +215,7 @@
         "source_grade": "B_MARKET_SOURCE_RESTRICTED",
         "source_status": "PUBLIC_WEB_DELAYED",
         "as_of": "2026-12-04",
-        "age_days": 4.56,
+        "age_days": 4.9,
         "expected_update": "Weekly or better",
         "max_age_days": 14,
         "importance": "SECONDARY",
@@ -227,7 +227,7 @@
         "source_grade": "B_MARKET_SOURCE_RESTRICTED",
         "source_status": "PUBLIC_WEB_DELAYED",
         "as_of": "2026-12-08",
-        "age_days": 0.56,
+        "age_days": 0.9,
         "expected_update": "Weekly or better",
         "max_age_days": 14,
         "importance": "SECONDARY",
@@ -259,7 +259,7 @@
       "source": "SMM_PUBLIC",
       "source_grade": "B_MARKET_SOURCE",
       "expected_update": "Weekly",
-      "age_days": 4.56,
+      "age_days": 4.9,
       "url": "https://www-old.metal.com/Zinc/202506030011",
       "error": null
     },
@@ -273,7 +273,7 @@
       "source": "SMM_ZINC_TABLE",
       "source_grade": "B_MARKET_SOURCE",
       "expected_update": "Weekly",
-      "age_days": 4.56,
+      "age_days": 4.9,
       "url": "https://www-old.metal.com/Zinc",
       "error": null
     },
@@ -287,7 +287,7 @@
       "source": "SMM_ZINC_TABLE",
       "source_grade": "B_MARKET_SOURCE",
       "expected_update": "Monthly",
-      "age_days": 7.56,
+      "age_days": 7.9,
       "url": "https://www-old.metal.com/Zinc",
       "error": null
     },
@@ -300,7 +300,7 @@
       "source": "Fastmarkets reported Teck / Korea Zinc annual benchmark",
       "source_grade": "B_VERIFIED_BENCHMARK",
       "expected_update": "Annual",
-      "age_days": 277.56,
+      "age_days": 277.9,
       "url": "https://www.fastmarkets.com/insights/teck-korea-zinc-benchmark-zinc-concentrate-tcs-85-per-tonne/",
       "notes": "Annual benchmark reference only. Do not substitute for China import spot TC or China domestic TC."
     },
@@ -317,44 +317,44 @@
   },
   "macro": {
     "Brent Oil": {
-      "value": 90.88999938964844,
-      "change_pct": 1.1124708051952092,
+      "value": 90.80000305175781,
+      "change_pct": 1.0123525067174066,
       "ticker": "BZ=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Natural Gas": {
-      "value": 3.565999984741211,
-      "change_pct": 2.559677500643698,
+      "value": 3.5980000495910645,
+      "change_pct": 3.4800129871955354,
       "ticker": "NG=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "DXY": {
-      "value": 104.86299896240234,
-      "change_pct": 0.21311121373721598,
+      "value": 104.74800109863281,
+      "change_pct": 0.10321264298005506,
       "ticker": "DX-Y.NYB",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Copper": {
-      "value": 5.575500011444092,
-      "change_pct": 1.9473423193903994,
+      "value": 5.584499835968018,
+      "change_pct": 2.1119030206139477,
       "ticker": "HG=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Aluminium Proxy": {
-      "value": 2800.0,
-      "change_pct": -1.650860554970146,
+      "value": 2797.5,
+      "change_pct": -1.738672286617493,
       "ticker": "ALI=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "USD/TWD": {
-      "value": 32.928001403808594,
-      "change_pct": -0.338371712415797,
+      "value": 32.95199966430664,
+      "change_pct": -0.26573730961756414,
       "ticker": "TWD=X",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Silver": {
-      "value": 45.35499954223633,
-      "change_pct": 1.615362032590828,
+      "value": 45.16999816894531,
+      "change_pct": 1.2008767120477826,
       "ticker": "SI=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     }
@@ -36110,11 +36110,11 @@
       }
     },
     "events": {
-      "checked_at": "2026-12-08T13:33:22.207687+00:00",
+      "checked_at": "2026-12-08T21:30:50.047671+00:00",
       "sources": {
         "BLS": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-08T13:33:22.207687+00:00",
+          "checked_at": "2026-12-08T21:30:50.047671+00:00",
           "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
           "method": "OFFICIAL_MONTHLY_HTML_FALLBACK",
           "attempts": [
@@ -36133,17 +36133,17 @@
         },
         "Fed": {
           "status": "VERIFIED_FETCH",
-          "checked_at": "2026-12-08T13:33:22.207687+00:00",
+          "checked_at": "2026-12-08T21:30:50.047671+00:00",
           "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
         },
         "BoJ": {
           "status": "VERIFIED_FETCH",
-          "checked_at": "2026-12-08T13:33:22.207687+00:00",
+          "checked_at": "2026-12-08T21:30:50.047671+00:00",
           "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
         },
         "NBS": {
           "status": "VERIFIED_FETCH",
-          "checked_at": "2026-12-08T13:33:22.207687+00:00",
+          "checked_at": "2026-12-08T21:30:50.047671+00:00",
           "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
         }
       },
@@ -36863,16 +36863,16 @@
     "supply_demand": null,
     "smelter_economics": 99.99996135587945,
     "physical_market": 98.20137900379085,
-    "macro": 55.59501294444556,
+    "macro": 56.30005175175442,
     "technical": 30.051291517481957
   },
   "component_coverage": 0.8,
-  "market_score": 63.41308167341982,
+  "market_score": 63.50121152433342,
   "market_regime": "BULL",
   "horizons": {
-    "5D": 40.05982856426331,
-    "20D": 48.40027610324778,
-    "60D": 55.072634134435354
+    "5D": 40.086267519537394,
+    "20D": 48.44874752125027,
+    "60D": 55.13873152262055
   },
   "market_quality": {
     "confidence": 81.0,
@@ -36903,7 +36903,7 @@
   "procurement_quality": {
     "confidence": 35,
     "status": "REVIEW_REQUIRED",
-    "max_age_days": 47.504757862881945
+    "max_age_days": 47.836296918900466
   },
   "procurement": {
     "status": "OK",
