@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-15T21:58:33.648709+00:00",
-  "run_date": "2026-12-15",
+  "run_time": "2026-12-16T04:30:10.173490+00:00",
+  "run_date": "2026-12-16",
   "model_version": "2.7.0",
   "market": {
-    "lme_cash": 3421.5,
-    "lme_3m": 3413.0,
-    "lme_inventory_t": 147500.0,
+    "lme_cash": 3401.0,
+    "lme_3m": 3395.0,
+    "lme_inventory_t": 146600.0,
     "cancelled_warrants_t": null,
     "tc_usd_t": -178.41,
     "physical_premium_usd_t": 80.0,
@@ -14,10 +14,10 @@
     "global_balance_kt": null,
     "smelter_utilization_pct": null,
     "lme_cash_bid": null,
-    "lme_cash_offer": 3421.5,
+    "lme_cash_offer": 3401.0,
     "lme_3m_bid": null,
-    "lme_3m_offer": 3413.0,
-    "lme_settlement": 3421.5,
+    "lme_3m_offer": 3395.0,
+    "lme_settlement": 3401.0,
     "lme_closing_stock_t": null,
     "live_warrants_t": null,
     "delivered_in_t": null,
@@ -25,38 +25,38 @@
     "tc_smelter_usd_t": -178.41,
     "tc_trader_usd_t": null,
     "tc_annual_benchmark_usd_t": null,
-    "as_of": "2026-12-15T21:58:33.651625+00:00",
+    "as_of": "2026-12-16T04:30:10.175786+00:00",
     "source": "adapter_chain",
     "field_sources": {
       "lme_cash": {
         "provider": "westmetall_lme_zinc",
         "status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-14"
+        "as_of": "2026-12-15"
       },
       "lme_cash_offer": {
         "provider": "westmetall_lme_zinc",
         "status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-14"
+        "as_of": "2026-12-15"
       },
       "lme_settlement": {
         "provider": "westmetall_lme_zinc",
         "status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-14"
+        "as_of": "2026-12-15"
       },
       "lme_3m": {
         "provider": "westmetall_lme_zinc",
         "status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-14"
+        "as_of": "2026-12-15"
       },
       "lme_3m_offer": {
         "provider": "westmetall_lme_zinc",
         "status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-14"
+        "as_of": "2026-12-15"
       },
       "lme_inventory_t": {
         "provider": "westmetall_lme_zinc",
         "status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-14"
+        "as_of": "2026-12-15"
       },
       "tc_usd_t": {
         "provider": "smm_tc_direct",
@@ -71,7 +71,7 @@
       "physical_premium_usd_t": {
         "provider": "smm_premium_direct",
         "status": "PUBLIC_WEB_DELAYED",
-        "as_of": "2026-12-15"
+        "as_of": "2026-12-16"
       }
     },
     "provider_status": {
@@ -102,7 +102,7 @@
       },
       "manual_market": {
         "status": "MANUAL_FALLBACK",
-        "as_of": "2026-12-15T21:58:33.651625+00:00",
+        "as_of": "2026-12-16T04:30:10.175786+00:00",
         "error": null
       },
       "lme_public_summary": {
@@ -123,7 +123,7 @@
       },
       "westmetall_lme_zinc": {
         "status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "error": null
       },
       "smm_tc_direct": {
@@ -134,12 +134,12 @@
       },
       "smm_premium_direct": {
         "status": "PUBLIC_WEB_DELAYED",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "error": null,
         "redistribution_caution": true
       }
     },
-    "cash_3m": 8.5,
+    "cash_3m": 6.0,
     "cancelled_ratio_pct": null,
     "free_data_limitations": [
       "True LME Zinc 3M Daily OHLC is not exposed as a stable unauthenticated free API; free current-year viewing/download may require an LME account.",
@@ -154,8 +154,8 @@
         "source": "westmetall_lme_zinc",
         "source_grade": "B_PUBLIC_REFERENCE",
         "source_status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-14",
-        "age_days": 1.92,
+        "as_of": "2026-12-15",
+        "age_days": 1.19,
         "expected_update": "T+1 business day",
         "max_age_days": 4,
         "importance": "CORE",
@@ -166,8 +166,8 @@
         "source": "westmetall_lme_zinc",
         "source_grade": "B_PUBLIC_REFERENCE",
         "source_status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-14",
-        "age_days": 1.92,
+        "as_of": "2026-12-15",
+        "age_days": 1.19,
         "expected_update": "T+1 business day",
         "max_age_days": 4,
         "importance": "CORE",
@@ -178,8 +178,8 @@
         "source": "westmetall_lme_zinc",
         "source_grade": "B_PUBLIC_REFERENCE",
         "source_status": "PUBLIC_REFERENCE_DAY_DELAYED",
-        "as_of": "2026-12-14",
-        "age_days": 1.92,
+        "as_of": "2026-12-15",
+        "age_days": 1.19,
         "expected_update": "T+1/T+2 business day",
         "max_age_days": 5,
         "importance": "CORE",
@@ -215,7 +215,7 @@
         "source_grade": "B_MARKET_SOURCE_RESTRICTED",
         "source_status": "PUBLIC_WEB_DELAYED",
         "as_of": "2026-12-11",
-        "age_days": 4.92,
+        "age_days": 5.19,
         "expected_update": "Weekly or better",
         "max_age_days": 14,
         "importance": "SECONDARY",
@@ -226,8 +226,8 @@
         "source": "smm_premium_direct",
         "source_grade": "B_MARKET_SOURCE_RESTRICTED",
         "source_status": "PUBLIC_WEB_DELAYED",
-        "as_of": "2026-12-15",
-        "age_days": 0.92,
+        "as_of": "2026-12-16",
+        "age_days": 0.19,
         "expected_update": "Weekly or better",
         "max_age_days": 14,
         "importance": "SECONDARY",
@@ -259,7 +259,7 @@
       "source": "SMM_PUBLIC",
       "source_grade": "B_MARKET_SOURCE",
       "expected_update": "Weekly",
-      "age_days": 4.92,
+      "age_days": 5.19,
       "url": "https://www-old.metal.com/Zinc/202506030011",
       "error": null
     },
@@ -273,7 +273,7 @@
       "source": "SMM_ZINC_TABLE",
       "source_grade": "B_MARKET_SOURCE",
       "expected_update": "Weekly",
-      "age_days": 4.92,
+      "age_days": 5.19,
       "url": "https://www-old.metal.com/Zinc",
       "error": null
     },
@@ -287,7 +287,7 @@
       "source": "SMM_ZINC_TABLE",
       "source_grade": "B_MARKET_SOURCE",
       "expected_update": "Monthly",
-      "age_days": 14.92,
+      "age_days": 15.19,
       "url": "https://www-old.metal.com/Zinc",
       "error": null
     },
@@ -300,7 +300,7 @@
       "source": "Fastmarkets reported Teck / Korea Zinc annual benchmark",
       "source_grade": "B_VERIFIED_BENCHMARK",
       "expected_update": "Annual",
-      "age_days": 284.92,
+      "age_days": 285.19,
       "url": "https://www.fastmarkets.com/insights/teck-korea-zinc-benchmark-zinc-concentrate-tcs-85-per-tonne/",
       "notes": "Annual benchmark reference only. Do not substitute for China import spot TC or China domestic TC."
     },
@@ -317,44 +317,44 @@
   },
   "macro": {
     "Brent Oil": {
-      "value": 81.83000183105469,
-      "change_pct": -3.479590694406298,
+      "value": 82.55000305175781,
+      "change_pct": -2.630332342117969,
       "ticker": "BZ=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Natural Gas": {
-      "value": 3.871000051498413,
-      "change_pct": -1.7263224589884052,
+      "value": 3.884000062942505,
+      "change_pct": -1.3962891560460267,
       "ticker": "NG=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "DXY": {
-      "value": 105.80799865722656,
-      "change_pct": -0.10573972210621285,
+      "value": 105.99099731445312,
+      "change_pct": 0.06703091647959347,
       "ticker": "DX-Y.NYB",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Copper": {
-      "value": 5.313000202178955,
-      "change_pct": 1.48997262034809,
+      "value": 5.3520002365112305,
+      "change_pct": 2.2349589305221462,
       "ticker": "HG=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Aluminium Proxy": {
-      "value": 2734.0,
-      "change_pct": -5.910694313000087,
+      "value": 2780.0,
+      "change_pct": -4.327626258280992,
       "ticker": "ALI=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "USD/TWD": {
-      "value": 33.097999572753906,
-      "change_pct": 0.16220694725048723,
+      "value": 33.10200119018555,
+      "change_pct": 0.14340342513299298,
       "ticker": "TWD=X",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "Silver": {
-      "value": 42.994998931884766,
-      "change_pct": 3.031390854361482,
+      "value": 42.91999816894531,
+      "change_pct": 2.8516622088733623,
       "ticker": "SI=F",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     }
@@ -384,15 +384,15 @@
       "source": "westmetall_lme_3m_reference",
       "source_grade": "B_PUBLIC_REFERENCE",
       "series": "LME zinc 3M reference (Westmetall table)",
-      "as_of": "2026-12-14",
-      "observations": 495,
+      "as_of": "2026-12-15",
+      "observations": 496,
       "returns_20": 20,
-      "latest_close": 3413.0,
-      "sma_14": 3517.46,
-      "sma_30": 3603.77,
-      "ema_20": 3546.03,
-      "rsi_14": 34.66,
-      "close_indicator_sessions": 495,
+      "latest_close": 3395.0,
+      "sma_14": 3517.54,
+      "sma_30": 3589.93,
+      "ema_20": 3531.65,
+      "rsi_14": 33.51,
+      "close_indicator_sessions": 496,
       "material_gap_count": 0,
       "largest_gap_days": 5,
       "open_status": "MISSING_UNVERIFIED_SOURCE",
@@ -4356,6 +4356,14 @@
           "sma30": 3603.77,
           "ema20": 3546.03,
           "rsi14": 34.66
+        },
+        {
+          "date": "2026-12-15",
+          "close": 3395.0,
+          "sma14": 3517.54,
+          "sma30": 3589.93,
+          "ema20": 3531.65,
+          "rsi14": 33.51
         }
       ],
       "weekly_close_ranges": [
@@ -5179,16 +5187,16 @@
           "week": "2026-12-18",
           "first_close": 3413.0,
           "highest_close": 3413.0,
-          "lowest_close": 3413.0,
-          "last_close": 3413.0,
-          "sessions": 1
+          "lowest_close": 3395.0,
+          "last_close": 3395.0,
+          "sessions": 2
         }
       ],
       "coverage_start": "2025-01-02",
-      "coverage_end": "2026-12-14",
+      "coverage_end": "2026-12-15",
       "coverage_by_year": {
         "2025": 253,
-        "2026": 242
+        "2026": 243
       },
       "requested_history_start": "2025-01-01",
       "requested_start_covered": true,
@@ -5199,10 +5207,10 @@
         "reasons": [
           "Close 低於 EMA20",
           "EMA20 低於 SMA30",
-          "EMA20 近 5 個交易日斜率 -1.27%",
-          "SMA30 近 10 個交易日斜率 -2.52%",
-          "RSI14 34.66",
-          "Close 位於近 20 日收盤區間的 7% 位置"
+          "EMA20 近 5 個交易日斜率 -1.38%",
+          "SMA30 近 10 個交易日斜率 -2.81%",
+          "RSI14 33.51",
+          "Close 位於近 20 日收盤區間的 0% 位置"
         ],
         "components": {
           "close_vs_ema20": -20,
@@ -5212,16 +5220,16 @@
           "rsi14": -20,
           "close_position_20d": -10
         },
-        "ema20_slope_5d_pct": -1.27,
-        "sma30_slope_10d_pct": -2.52,
-        "close_position_20d_pct": 7.1,
-        "persistence_days": 23,
+        "ema20_slope_5d_pct": -1.38,
+        "sma30_slope_10d_pct": -2.81,
+        "close_position_20d_pct": 0.5,
+        "persistence_days": 24,
         "data_confidence": "MEDIUM",
         "risk_level": "ELEVATED"
       },
       "returns_60": 60,
-      "volatility_20_pct": 25.19,
-      "volatility_60_pct": 19.88,
+      "volatility_20_pct": 24.89,
+      "volatility_60_pct": 19.87,
       "method": "Sample standard deviation of daily log returns × √252; historical, not a forecast",
       "retrieval_status": "CURRENT_FETCH",
       "retrieval_age_days": null,
@@ -5236,8 +5244,8 @@
       "source_grade": "A_OFFICIAL_EXCHANGE",
       "source_page": "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/",
       "selection_rule": "highest_open_interest_then_volume",
-      "as_of": "2026-12-14",
-      "observations": 472,
+      "as_of": "2026-12-15",
+      "observations": 473,
       "chart_points": [
         {
           "date": "2025-01-02",
@@ -13262,29 +13270,46 @@
           "volume": 167539,
           "open_interest": 86837,
           "roll": false
+        },
+        {
+          "date": "2026-12-15",
+          "contract": "zn2702",
+          "open": 22850.0,
+          "high": 23055.0,
+          "low": 22590.0,
+          "close": 23005.0,
+          "sma20": 23780.0,
+          "sma50": 24848.0,
+          "sma60": 25122.17,
+          "ema20": 23880.11,
+          "atr14": 461.52,
+          "rsi14": 29.56,
+          "volume": 88245,
+          "open_interest": 86163,
+          "roll": true
         }
       ],
-      "roll_count": 23,
+      "roll_count": 24,
       "coverage_start": "2025-01-02",
-      "coverage_end": "2026-12-14",
+      "coverage_end": "2026-12-15",
       "trend": {
         "regime": "BEAR",
         "method": "Close vs SMA20 and SMA20 vs SMA50"
       },
-      "latest_contract": "zn2701",
-      "latest_close": 23080.0,
-      "latest_open_interest": 86837,
+      "latest_contract": "zn2702",
+      "latest_close": 23005.0,
+      "latest_open_interest": 86163,
       "latest_session": {
-        "open": 23550.0,
-        "high": 23765.0,
-        "low": 23050.0,
-        "close": 23080.0,
-        "sma20": 23873.75,
-        "sma50": 24919.4,
-        "sma60": 25177.67,
-        "ema20": 23972.23,
-        "atr14": 459.33,
-        "rsi14": 30.35
+        "open": 22850.0,
+        "high": 23055.0,
+        "low": 22590.0,
+        "close": 23005.0,
+        "sma20": 23780.0,
+        "sma50": 24848.0,
+        "sma60": 25122.17,
+        "ema20": 23880.11,
+        "atr14": 461.52,
+        "rsi14": 29.56
       }
     },
     "cross_assets": {
@@ -13297,10 +13322,10 @@
         "unit": "USD/oz",
         "source": "Yahoo Finance public reference via yfinance",
         "source_grade": "B_PUBLIC_REFERENCE",
-        "as_of": "2026-12-14",
-        "observations": 378,
+        "as_of": "2026-12-15",
+        "observations": 379,
         "coverage_start": "2025-06-16",
-        "coverage_end": "2026-12-14",
+        "coverage_end": "2026-12-15",
         "chart_points": [
           {
             "date": "2025-06-16",
@@ -18214,7 +18239,20 @@
             "ema20": 3763.1595,
             "atr14": 113.3987,
             "rsi14": 41.2676,
-            "volume": 129560.0
+            "volume": 97628.0
+          },
+          {
+            "date": "2026-12-15",
+            "open": 3725.0,
+            "high": 3727.2,
+            "low": 3691.6001,
+            "close": 3712.8999,
+            "sma20": 3699.93,
+            "sma60": 3974.2333,
+            "ema20": 3758.3729,
+            "atr14": 107.9845,
+            "rsi14": 43.4265,
+            "volume": 17311.0
           }
         ],
         "series_type": "FULL_OHLC",
@@ -18224,15 +18262,15 @@
           "No bid/ask, spread, actual fill or slippage."
         ],
         "latest_session": {
-          "open": 3756.3,
-          "high": 3770.5,
-          "low": 3675.8,
-          "close": 3689.6001,
-          "sma20": 3706.935,
-          "sma60": 3985.4167,
-          "ema20": 3763.1595,
-          "atr14": 113.3987,
-          "rsi14": 41.2676
+          "open": 3725.0,
+          "high": 3727.2,
+          "low": 3691.6001,
+          "close": 3712.8999,
+          "sma20": 3699.93,
+          "sma60": 3974.2333,
+          "ema20": 3758.3729,
+          "atr14": 107.9845,
+          "rsi14": 43.4265
         },
         "retrieval_status": "CURRENT_FETCH"
       },
@@ -18245,24 +18283,11 @@
         "unit": "JPY per USD",
         "source": "Alpha Vantage FX_DAILY",
         "source_grade": "B_PUBLIC_API",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "observations": 5000,
-        "coverage_start": "2007-10-15",
-        "coverage_end": "2026-12-14",
+        "coverage_start": "2007-10-16",
+        "coverage_end": "2026-12-15",
         "chart_points": [
-          {
-            "date": "2025-06-03",
-            "open": 142.662,
-            "high": 144.109,
-            "low": 142.372,
-            "close": 143.941,
-            "sma20": 144.7352,
-            "sma60": 145.5926,
-            "ema20": 144.2003,
-            "atr14": 1.6312,
-            "rsi14": 48.1117,
-            "volume": 0.0
-          },
           {
             "date": "2025-06-04",
             "open": 143.943,
@@ -18334,7 +18359,7 @@
             "high": 145.46,
             "low": 144.31,
             "close": 144.54,
-            "sma20": 144.1155,
+            "sma20": 144.1154,
             "sma60": 145.1482,
             "ema20": 144.233,
             "atr14": 1.5162,
@@ -18464,7 +18489,7 @@
             "high": 145.94,
             "low": 144.58,
             "close": 145.25,
-            "sma20": 144.5118,
+            "sma20": 144.5119,
             "sma60": 144.3531,
             "ema20": 144.8347,
             "atr14": 1.4536,
@@ -18647,7 +18672,7 @@
             "low": 147.53,
             "close": 148.86,
             "sma20": 145.5805,
-            "sma60": 144.6983,
+            "sma60": 144.6982,
             "ema20": 145.8724,
             "atr14": 1.3135,
             "rsi14": 68.7337,
@@ -23449,6 +23474,19 @@
             "atr14": 0.8451,
             "rsi14": 69.3006,
             "volume": 0.0
+          },
+          {
+            "date": "2026-12-15",
+            "open": 161.84,
+            "high": 162.13,
+            "low": 161.65,
+            "close": 161.8,
+            "sma20": 160.264,
+            "sma60": 158.861,
+            "ema20": 160.4804,
+            "atr14": 0.819,
+            "rsi14": 68.8597,
+            "volume": 0.0
           }
         ],
         "series_type": "FULL_OHLC",
@@ -23458,18 +23496,18 @@
           "No bid/ask, spread, actual fill or slippage."
         ],
         "latest_session": {
-          "open": 161.36,
-          "high": 161.98,
-          "low": 161.31,
-          "close": 161.83,
-          "sma20": 160.1415,
-          "sma60": 158.7872,
-          "ema20": 160.3415,
-          "atr14": 0.8451,
-          "rsi14": 69.3006
+          "open": 161.84,
+          "high": 162.13,
+          "low": 161.65,
+          "close": 161.8,
+          "sma20": 160.264,
+          "sma60": 158.861,
+          "ema20": 160.4804,
+          "atr14": 0.819,
+          "rsi14": 68.8597
         },
         "fallback_provider": "Yahoo Finance public reference via yfinance",
-        "cross_source_deviation_pct": 0.2602,
+        "cross_source_deviation_pct": 0.0235,
         "retrieval_status": "CURRENT_FETCH"
       },
       "dxy": {
@@ -23481,10 +23519,10 @@
         "unit": "index",
         "source": "Yahoo Finance public reference via yfinance",
         "source_grade": "B_PUBLIC_REFERENCE",
-        "as_of": "2026-12-14",
-        "observations": 377,
+        "as_of": "2026-12-15",
+        "observations": 378,
         "coverage_start": "2025-06-16",
-        "coverage_end": "2026-12-14",
+        "coverage_end": "2026-12-15",
         "chart_points": [
           {
             "date": "2025-06-16",
@@ -28386,6 +28424,19 @@
             "atr14": 0.5917,
             "rsi14": 73.1398,
             "volume": 0.0
+          },
+          {
+            "date": "2026-12-15",
+            "open": 105.815,
+            "high": 106.011,
+            "low": 105.797,
+            "close": 105.991,
+            "sma20": 104.594,
+            "sma60": 102.8472,
+            "ema20": 104.6182,
+            "atr14": 0.5647,
+            "rsi14": 73.6232,
+            "volume": 0.0
           }
         ],
         "series_type": "FULL_OHLC",
@@ -28395,15 +28446,15 @@
           "No bid/ask, spread, actual fill or slippage."
         ],
         "latest_session": {
-          "open": 105.49,
-          "high": 105.96,
-          "low": 105.45,
-          "close": 105.92,
-          "sma20": 104.472,
-          "sma60": 102.7545,
-          "ema20": 104.4737,
-          "atr14": 0.5917,
-          "rsi14": 73.1398
+          "open": 105.815,
+          "high": 106.011,
+          "low": 105.797,
+          "close": 105.991,
+          "sma20": 104.594,
+          "sma60": 102.8472,
+          "ema20": 104.6182,
+          "atr14": 0.5647,
+          "rsi14": 73.6232
         },
         "retrieval_status": "CURRENT_FETCH"
       },
@@ -28458,8 +28509,8 @@
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
         "expected_update": "US business-day daily",
         "retrieval_status": "CURRENT_FETCH",
-        "as_of": "2026-12-14",
-        "observations": 487,
+        "as_of": "2026-12-15",
+        "observations": 488,
         "history": [
           {
             "date": "2025-01-02",
@@ -30408,12 +30459,16 @@
           {
             "date": "2026-12-14",
             "value": 4.72
+          },
+          {
+            "date": "2026-12-15",
+            "value": 4.67
           }
         ],
-        "value": 4.72,
+        "value": 4.67,
         "age_days": 1,
-        "change_1d_bp": -2.0,
-        "change_5d_bp": -7.0,
+        "change_1d_bp": -5.0,
+        "change_5d_bp": -16.0,
         "largest_gap_days": 4,
         "current_provider_error": null
       },
@@ -30426,8 +30481,8 @@
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
         "expected_update": "US business-day daily",
         "retrieval_status": "CURRENT_FETCH",
-        "as_of": "2026-12-14",
-        "observations": 487,
+        "as_of": "2026-12-15",
+        "observations": 488,
         "history": [
           {
             "date": "2025-01-02",
@@ -32376,12 +32431,16 @@
           {
             "date": "2026-12-14",
             "value": 4.86
+          },
+          {
+            "date": "2026-12-15",
+            "value": 4.84
           }
         ],
-        "value": 4.86,
+        "value": 4.84,
         "age_days": 1,
         "change_1d_bp": -2.0,
-        "change_5d_bp": -15.0,
+        "change_5d_bp": -17.0,
         "largest_gap_days": 4,
         "current_provider_error": null
       },
@@ -32394,8 +32453,8 @@
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
         "expected_update": "US business-day daily",
         "retrieval_status": "CURRENT_FETCH",
-        "as_of": "2026-12-14",
-        "observations": 487,
+        "as_of": "2026-12-15",
+        "observations": 488,
         "history": [
           {
             "date": "2025-01-02",
@@ -34344,12 +34403,16 @@
           {
             "date": "2026-12-14",
             "value": 5.24
+          },
+          {
+            "date": "2026-12-15",
+            "value": 5.24
           }
         ],
         "value": 5.24,
         "age_days": 1,
-        "change_1d_bp": -2.0,
-        "change_5d_bp": -13.0,
+        "change_1d_bp": 0.0,
+        "change_5d_bp": -14.0,
         "largest_gap_days": 4,
         "current_provider_error": null
       },
@@ -34362,8 +34425,8 @@
         "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
         "expected_update": "US business-day daily",
         "retrieval_status": "CURRENT_FETCH",
-        "as_of": "2026-12-14",
-        "observations": 487,
+        "as_of": "2026-12-15",
+        "observations": 488,
         "history": [
           {
             "date": "2025-01-02",
@@ -36312,9 +36375,13 @@
           {
             "date": "2026-12-14",
             "value": 2.78
+          },
+          {
+            "date": "2026-12-15",
+            "value": 2.77
           }
         ],
-        "value": 2.78,
+        "value": 2.77,
         "age_days": 1,
         "change_1d_bp": -1.0,
         "change_5d_bp": -11.0,
@@ -36323,11 +36390,11 @@
       }
     },
     "events": {
-      "checked_at": "2026-12-15T21:59:11.891292+00:00",
+      "checked_at": "2026-12-16T04:30:30.136941+00:00",
       "sources": {
         "BLS": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-15T21:59:11.891292+00:00",
+          "checked_at": "2026-12-16T04:30:30.136941+00:00",
           "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
           "method": "OFFICIAL_MONTHLY_HTML_FALLBACK",
           "attempts": [
@@ -36346,17 +36413,17 @@
         },
         "Fed": {
           "status": "VERIFIED_FETCH",
-          "checked_at": "2026-12-15T21:59:11.891292+00:00",
+          "checked_at": "2026-12-16T04:30:30.136941+00:00",
           "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
         },
         "BoJ": {
           "status": "VERIFIED_FETCH",
-          "checked_at": "2026-12-15T21:59:11.891292+00:00",
+          "checked_at": "2026-12-16T04:30:30.136941+00:00",
           "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
         },
         "NBS": {
           "status": "VERIFIED_FETCH",
-          "checked_at": "2026-12-15T21:59:11.891292+00:00",
+          "checked_at": "2026-12-16T04:30:30.136941+00:00",
           "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
         }
       },
@@ -36420,7 +36487,7 @@
     "markets": {
       "lme_zinc": {
         "market": "LME Zinc Cash primary / 3M technical reference",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "decision": "WAIT_FOR_TRIGGER",
         "direction": "STRONG_BEAR",
         "evidence_alignment": "PARTIAL_CLOSE_AND_FUNDAMENTAL",
@@ -36432,29 +36499,29 @@
         "daily_plan": {
           "plan_basis": "LME_3M_CLOSE_ONLY_RESEARCH",
           "setup_zone": [
-            3413.0,
-            3546.03
+            3395.0,
+            3531.65
           ],
-          "trigger_price": 3390.6,
-          "maximum_entry": 3390.6,
-          "hard_stop": 3664.4,
-          "close_invalidation": 3603.77,
-          "t1": 2843.0,
-          "t2": 2569.2,
+          "trigger_price": 3390.8,
+          "maximum_entry": 3390.8,
+          "hard_stop": 3605.2,
+          "close_invalidation": 3589.93,
+          "t1": 2962.0,
+          "t2": 2747.6,
           "planned_rr_t1": 2.0,
           "planned_rr_t2": 3.0,
           "conditional_order": "DAILY_CLOSE_CONFIRMATION_RESEARCH_ONLY"
         },
         "reference": {
-          "cash": 3421.5,
-          "three_month": 3413.0,
-          "cash_3m": 8.5,
-          "close": 3413.0,
+          "cash": 3401.0,
+          "three_month": 3395.0,
+          "cash_3m": 6.0,
+          "close": 3395.0,
           "price_basis": "Cash headline; 3M close-only technical levels",
-          "sma14": 3517.46,
-          "sma30": 3603.77,
-          "ema20": 3546.03,
-          "rsi14": 34.66
+          "sma14": 3517.54,
+          "sma30": 3589.93,
+          "ema20": 3531.65,
+          "rsi14": 33.51
         },
         "execution_check": {
           "status": "PRIVATE_INPUT_REQUIRED",
@@ -36476,22 +36543,22 @@
           {
             "factor": "Cash headline",
             "status": "AVAILABLE",
-            "value": 3421.5
+            "value": 3401.0
           },
           {
             "factor": "3M technical reference",
             "status": "AVAILABLE",
-            "value": 3413.0
+            "value": 3395.0
           },
           {
             "factor": "Cash−3M curve",
             "status": "BACKWARDATION",
-            "value": 8.5
+            "value": 6.0
           },
           {
             "factor": "Inventory",
             "status": "AVAILABLE",
-            "value": 147500.0
+            "value": 146600.0
           },
           {
             "factor": "Cancelled warrants",
@@ -36508,23 +36575,23 @@
           "1_market_direction": "STRONG_BEAR",
           "2_evidence_consistency": "PARTIAL_CLOSE_AND_FUNDAMENTAL",
           "3_risk_location": [
-            3413.0,
-            3546.03
+            3395.0,
+            3531.65
           ],
           "4_entry_permission": {
-            "trigger": 3390.6,
-            "maximum_entry": 3390.6,
+            "trigger": 3390.8,
+            "maximum_entry": 3390.8,
             "condition": "DAILY_CLOSE_CONFIRMATION_RESEARCH_ONLY",
             "execution_check": "PENDING_PRIVATE_EXECUTION_CHECK"
           },
           "5_loss_if_wrong": {
-            "price_units_per_contract_unit": 273.8,
+            "price_units_per_contract_unit": 214.4,
             "note": "Account loss requires live fill, multiplier, fees and quantity."
           },
           "6_exit_plan": {
-            "t1": 2843.0,
-            "t2": 2569.2,
-            "close_invalidation": 3603.77
+            "t1": 2962.0,
+            "t2": 2747.6,
+            "close_invalidation": 3589.93
           },
           "7_planned_rr": {
             "t1": 2.0,
@@ -36539,8 +36606,8 @@
       },
       "shfe_zinc": {
         "market": "SHFE Zinc",
-        "symbol": "zn2701",
-        "as_of": "2026-12-14",
+        "symbol": "zn2702",
+        "as_of": "2026-12-15",
         "decision": "WAIT_FOR_TRIGGER",
         "direction": "BEAR",
         "evidence_alignment": "PARTIAL_TECHNICAL_ONLY",
@@ -36551,18 +36618,18 @@
         "execution_gate": "PENDING_LIVE_QUOTE",
         "daily_plan": {
           "setup_zone": [
-            23080.0,
-            23972.23
+            23005.0,
+            23880.11
           ],
-          "trigger_price": 23027.0335,
-          "maximum_entry": 22935.1675,
-          "hard_stop": 24041.1295,
-          "close_invalidation": 23972.23,
-          "t1": 20998.8415,
-          "t2": 19984.7455,
+          "trigger_price": 22566.924,
+          "maximum_entry": 22474.62,
+          "hard_stop": 23949.338,
+          "close_invalidation": 23880.11,
+          "t1": 19802.096,
+          "t2": 18419.682,
           "planned_rr_t1": 2.0,
           "planned_rr_t2": 3.0,
-          "risk_distance_atr": 2.21,
+          "risk_distance_atr": 3.0,
           "conditional_order": "STOP_LIMIT_AFTER_DAILY_CONFIRMATION"
         },
         "execution_check": {
@@ -36578,13 +36645,13 @@
           ]
         },
         "reference": {
-          "close": 23080.0,
-          "ema20": 23972.23,
-          "sma60": 25177.67,
-          "rsi14": 30.35,
-          "atr14": 459.33,
-          "support20": 23050.0,
-          "resistance20": 25105.0
+          "close": 23005.0,
+          "ema20": 23880.11,
+          "sma60": 25122.17,
+          "rsi14": 29.56,
+          "atr14": 461.52,
+          "support20": 22590.0,
+          "resistance20": 24915.0
         },
         "no_trade_reasons": [
           "Trigger has not been confirmed.",
@@ -36595,22 +36662,22 @@
           {
             "factor": "Trend structure",
             "status": "SUPPORTS",
-            "value": "Close 23080.0; EMA20 23972.23; SMA60 25177.67"
+            "value": "Close 23005.0; EMA20 23880.11; SMA60 25122.17"
           },
           {
             "factor": "Momentum",
             "status": "CAUTION",
-            "value": "RSI14 30.35"
+            "value": "RSI14 29.56"
           },
           {
             "factor": "Observed volatility",
             "status": "AVAILABLE",
-            "value": "ATR14 459.33"
+            "value": "ATR14 461.52"
           },
           {
             "factor": "20-session range",
             "status": "AVAILABLE",
-            "value": "Support 23050.0; resistance 25105.0"
+            "value": "Support 22590.0; resistance 24915.0"
           },
           {
             "factor": "cross-market FX-adjusted parity",
@@ -36627,23 +36694,23 @@
           "1_market_direction": "BEAR",
           "2_evidence_consistency": "PARTIAL_TECHNICAL_ONLY",
           "3_risk_location": [
-            23080.0,
-            23972.23
+            23005.0,
+            23880.11
           ],
           "4_entry_permission": {
-            "trigger": 23027.0335,
-            "maximum_entry": 22935.1675,
+            "trigger": 22566.924,
+            "maximum_entry": 22474.62,
             "condition": "STOP_LIMIT_AFTER_DAILY_CONFIRMATION",
             "execution_check": "PENDING_LIVE_QUOTE"
           },
           "5_loss_if_wrong": {
-            "price_units_per_contract_unit": 1105.962,
+            "price_units_per_contract_unit": 1474.718,
             "note": "Account loss requires live fill, multiplier, fees and quantity."
           },
           "6_exit_plan": {
-            "t1": 20998.8415,
-            "t2": 19984.7455,
-            "close_invalidation": 23972.23
+            "t1": 19802.096,
+            "t2": 18419.682,
+            "close_invalidation": 23880.11
           },
           "7_planned_rr": {
             "t1": 2.0,
@@ -36671,28 +36738,28 @@
           "status": "NOT_AVAILABLE"
         },
         "no_trade_reasons": [
-          "Structural stop distance 3.18 ATR exceeds the 3.00 ATR limit."
+          "Structural stop distance 3.29 ATR exceeds the 3.00 ATR limit."
         ],
         "evidence": [
           {
             "factor": "Trend structure",
             "status": "SUPPORTS",
-            "value": "Close 3689.6001; EMA20 3763.1595; SMA60 3985.4167"
+            "value": "Close 3712.8999; EMA20 3758.3729; SMA60 3974.2333"
           },
           {
             "factor": "Momentum",
             "status": "SUPPORTS",
-            "value": "RSI14 41.2676"
+            "value": "RSI14 43.4265"
           },
           {
             "factor": "Observed volatility",
             "status": "AVAILABLE",
-            "value": "ATR14 113.3987"
+            "value": "ATR14 107.9845"
           },
           {
             "factor": "20-session range",
             "status": "AVAILABLE",
-            "value": "Support 3425.2; resistance 3904.3"
+            "value": "Support 3425.2; resistance 3894.0"
           },
           {
             "factor": "COMEX contract-specific OI",
@@ -36724,28 +36791,28 @@
           "6_exit_plan": "NOT_AVAILABLE",
           "7_planned_rr": "NOT_AVAILABLE",
           "8_no_trade_reason": [
-            "Structural stop distance 3.18 ATR exceeds the 3.00 ATR limit."
+            "Structural stop distance 3.29 ATR exceeds the 3.00 ATR limit."
           ]
         },
         "symbol": "GC=F",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "regime_gate": "BEAR",
         "reference": {
-          "close": 3689.6001,
-          "ema20": 3763.1595,
-          "sma60": 3985.4167,
-          "rsi14": 41.2676,
-          "atr14": 113.3987,
+          "close": 3712.8999,
+          "ema20": 3758.3729,
+          "sma60": 3974.2333,
+          "rsi14": 43.4265,
+          "atr14": 107.9845,
           "support20": 3425.2,
-          "resistance20": 3904.3,
-          "candidate_risk_atr": 3.18
+          "resistance20": 3894.0,
+          "candidate_risk_atr": 3.29
         },
         "evidence_completeness": 50.0
       },
       "usdjpy": {
         "market": "USD/JPY",
         "symbol": "USDJPY",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "decision": "WAIT_FOR_TRIGGER",
         "direction": "BULL",
         "evidence_alignment": "PARTIAL_TECHNICAL_ONLY",
@@ -36756,18 +36823,18 @@
         "execution_gate": "PENDING_LIVE_QUOTE",
         "daily_plan": {
           "setup_zone": [
-            160.3415,
-            161.83
+            160.4804,
+            161.8
           ],
-          "trigger_price": 162.0223,
-          "maximum_entry": 162.1913,
-          "hard_stop": 160.2147,
-          "close_invalidation": 160.3415,
-          "t1": 165.6373,
-          "t2": 167.4448,
+          "trigger_price": 162.171,
+          "maximum_entry": 162.3348,
+          "hard_stop": 160.3576,
+          "close_invalidation": 160.4804,
+          "t1": 165.7978,
+          "t2": 167.6112,
           "planned_rr_t1": 2.0,
           "planned_rr_t2": 3.0,
-          "risk_distance_atr": 2.14,
+          "risk_distance_atr": 2.21,
           "conditional_order": "STOP_LIMIT_AFTER_DAILY_CONFIRMATION"
         },
         "execution_check": {
@@ -36783,13 +36850,13 @@
           ]
         },
         "reference": {
-          "close": 161.83,
-          "ema20": 160.3415,
-          "sma60": 158.7872,
-          "rsi14": 69.3006,
-          "atr14": 0.8451,
+          "close": 161.8,
+          "ema20": 160.4804,
+          "sma60": 158.861,
+          "rsi14": 68.8597,
+          "atr14": 0.819,
           "support20": 158.4,
-          "resistance20": 161.98
+          "resistance20": 162.13
         },
         "no_trade_reasons": [
           "Trigger has not been confirmed.",
@@ -36800,22 +36867,22 @@
           {
             "factor": "Trend structure",
             "status": "SUPPORTS",
-            "value": "Close 161.83; EMA20 160.3415; SMA60 158.7872"
+            "value": "Close 161.8; EMA20 160.4804; SMA60 158.861"
           },
           {
             "factor": "Momentum",
             "status": "SUPPORTS",
-            "value": "RSI14 69.3006"
+            "value": "RSI14 68.8597"
           },
           {
             "factor": "Observed volatility",
             "status": "AVAILABLE",
-            "value": "ATR14 0.8451"
+            "value": "ATR14 0.819"
           },
           {
             "factor": "20-session range",
             "status": "AVAILABLE",
-            "value": "Support 158.4; resistance 161.98"
+            "value": "Support 158.4; resistance 162.13"
           },
           {
             "factor": "US-Japan 2Y yield spread",
@@ -36837,23 +36904,23 @@
           "1_market_direction": "BULL",
           "2_evidence_consistency": "PARTIAL_TECHNICAL_ONLY",
           "3_risk_location": [
-            160.3415,
-            161.83
+            160.4804,
+            161.8
           ],
           "4_entry_permission": {
-            "trigger": 162.0223,
-            "maximum_entry": 162.1913,
+            "trigger": 162.171,
+            "maximum_entry": 162.3348,
             "condition": "STOP_LIMIT_AFTER_DAILY_CONFIRMATION",
             "execution_check": "PENDING_LIVE_QUOTE"
           },
           "5_loss_if_wrong": {
-            "price_units_per_contract_unit": 1.9766,
+            "price_units_per_contract_unit": 1.9772,
             "note": "Account loss requires live fill, multiplier, fees and quantity."
           },
           "6_exit_plan": {
-            "t1": 165.6373,
-            "t2": 167.4448,
-            "close_invalidation": 160.3415
+            "t1": 165.7978,
+            "t2": 167.6112,
+            "close_invalidation": 160.4804
           },
           "7_planned_rr": {
             "t1": 2.0,
@@ -36870,7 +36937,7 @@
       "dxy": {
         "market": "US Dollar Index",
         "symbol": "DX-Y.NYB",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "decision": "WAIT_FOR_TRIGGER",
         "direction": "BULL",
         "evidence_alignment": "PARTIAL_TECHNICAL_ONLY",
@@ -36881,18 +36948,18 @@
         "execution_gate": "PENDING_LIVE_QUOTE",
         "daily_plan": {
           "setup_zone": [
-            104.4737,
-            105.92
+            104.6182,
+            105.991
           ],
-          "trigger_price": 105.9896,
-          "maximum_entry": 106.1079,
-          "hard_stop": 104.3849,
-          "close_invalidation": 104.4737,
-          "t1": 109.1989,
-          "t2": 110.8035,
+          "trigger_price": 106.0392,
+          "maximum_entry": 106.1522,
+          "hard_stop": 104.5335,
+          "close_invalidation": 104.6182,
+          "t1": 109.0507,
+          "t2": 110.5565,
           "planned_rr_t1": 2.0,
           "planned_rr_t2": 3.0,
-          "risk_distance_atr": 2.71,
+          "risk_distance_atr": 2.67,
           "conditional_order": "STOP_LIMIT_AFTER_DAILY_CONFIRMATION"
         },
         "execution_check": {
@@ -36908,13 +36975,13 @@
           ]
         },
         "reference": {
-          "close": 105.92,
-          "ema20": 104.4737,
-          "sma60": 102.7545,
-          "rsi14": 73.1398,
-          "atr14": 0.5917,
-          "support20": 103.33,
-          "resistance20": 105.96
+          "close": 105.991,
+          "ema20": 104.6182,
+          "sma60": 102.8472,
+          "rsi14": 73.6232,
+          "atr14": 0.5647,
+          "support20": 103.36,
+          "resistance20": 106.011
         },
         "no_trade_reasons": [
           "Trigger has not been confirmed.",
@@ -36925,22 +36992,22 @@
           {
             "factor": "Trend structure",
             "status": "SUPPORTS",
-            "value": "Close 105.92; EMA20 104.4737; SMA60 102.7545"
+            "value": "Close 105.991; EMA20 104.6182; SMA60 102.8472"
           },
           {
             "factor": "Momentum",
             "status": "CAUTION",
-            "value": "RSI14 73.1398"
+            "value": "RSI14 73.6232"
           },
           {
             "factor": "Observed volatility",
             "status": "AVAILABLE",
-            "value": "ATR14 0.5917"
+            "value": "ATR14 0.5647"
           },
           {
             "factor": "20-session range",
             "status": "AVAILABLE",
-            "value": "Support 103.33; resistance 105.96"
+            "value": "Support 103.36; resistance 106.011"
           },
           {
             "factor": "Fed rate path",
@@ -36962,23 +37029,23 @@
           "1_market_direction": "BULL",
           "2_evidence_consistency": "PARTIAL_TECHNICAL_ONLY",
           "3_risk_location": [
-            104.4737,
-            105.92
+            104.6182,
+            105.991
           ],
           "4_entry_permission": {
-            "trigger": 105.9896,
-            "maximum_entry": 106.1079,
+            "trigger": 106.0392,
+            "maximum_entry": 106.1522,
             "condition": "STOP_LIMIT_AFTER_DAILY_CONFIRMATION",
             "execution_check": "PENDING_LIVE_QUOTE"
           },
           "5_loss_if_wrong": {
-            "price_units_per_contract_unit": 1.723,
+            "price_units_per_contract_unit": 1.6187,
             "note": "Account loss requires live fill, multiplier, fees and quantity."
           },
           "6_exit_plan": {
-            "t1": 109.1989,
-            "t2": 110.8035,
-            "close_invalidation": 104.4737
+            "t1": 109.0507,
+            "t2": 110.5565,
+            "close_invalidation": 104.6182
           },
           "7_planned_rr": {
             "t1": 2.0,
@@ -37056,34 +37123,34 @@
       }
     }
   },
-  "free_close_history_points": 495,
+  "free_close_history_points": 496,
   "indicators": {
-    "Close": 3413.0,
-    "EMA20": 3546.029483914367,
-    "EMA50": 3635.6416607404603,
-    "EMA200": 3570.2738437433286,
-    "RSI14": 34.65685407865179,
+    "Close": 3395.0,
+    "EMA20": 3531.6457235415705,
+    "EMA50": 3626.204732868285,
+    "EMA200": 3568.529825397624,
+    "RSI14": 33.50828096745461,
     "ATR14": null,
-    "ROC20": -8.129205921938087,
-    "ROC60": -13.177308572882218,
-    "BB_UPPER": 3653.877105893824,
-    "BB_LOWER": 3400.122894106176
+    "ROC20": -7.265774378585088,
+    "ROC60": -13.788725241239208,
+    "BB_UPPER": 3637.3278285823717,
+    "BB_LOWER": 3390.072171417628
   },
   "components": {
-    "market_structure": 63.799367066098384,
+    "market_structure": 59.8687660112452,
     "supply_demand": null,
     "smelter_economics": 99.99996135587945,
     "physical_market": 98.20137900379085,
-    "macro": 50.846135366875984,
-    "technical": 23.248930377972567
+    "macro": 53.10612175100911,
+    "technical": 22.683418189010883
   },
   "component_coverage": 0.8,
-  "market_score": 67.92740628932881,
+  "market_score": 66.87555822227353,
   "market_regime": "BULL",
   "horizons": {
-    "5D": 36.65247315137944,
-    "20D": 47.822092129218504,
-    "60D": 56.75778731148975
+    "5D": 35.941060198989675,
+    "20D": 46.98909520730534,
+    "60D": 55.82752321395787
   },
   "market_quality": {
     "confidence": 81.0,
@@ -37114,7 +37181,7 @@
   "procurement_quality": {
     "confidence": 35,
     "status": "REVIEW_REQUIRED",
-    "max_age_days": 54.85601577559028
+    "max_age_days": 55.127768794548615
   },
   "procurement": {
     "status": "OK",
