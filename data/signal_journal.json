@@ -2930,5 +2930,19 @@
     "data_confidence": 81.0,
     "event_overlay": "NONE",
     "core_data_gate": "DEGRADED"
+  },
+  {
+    "run_time": "2026-12-22T17:05:03.429402+00:00",
+    "run_date": "2026-12-22",
+    "model_version": "2.7.0",
+    "market_score": 72.45647668150049,
+    "market_regime": "BULL",
+    "conservative_action": "NO_SIGNAL",
+    "aggressive_action": "NO_SIGNAL",
+    "conservative_probability": null,
+    "aggressive_probability": null,
+    "data_confidence": 81.0,
+    "event_overlay": "NONE",
+    "core_data_gate": "DEGRADED"
   }
 ]
