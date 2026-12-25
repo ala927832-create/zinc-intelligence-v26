@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-25T09:19:35.653556+00:00",
+  "run_time": "2026-12-25T16:45:48.068638+00:00",
   "run_date": "2026-12-25",
   "model_version": "2.7.0",
   "market": {
@@ -25,7 +25,7 @@
     "tc_smelter_usd_t": -178.88,
     "tc_trader_usd_t": null,
     "tc_annual_benchmark_usd_t": null,
-    "as_of": "2026-12-25T09:19:35.655683+00:00",
+    "as_of": "2026-12-25T16:45:48.070876+00:00",
     "source": "adapter_chain",
     "field_sources": {
       "lme_cash": {
@@ -102,7 +102,7 @@
       },
       "manual_market": {
         "status": "MANUAL_FALLBACK",
-        "as_of": "2026-12-25T09:19:35.655683+00:00",
+        "as_of": "2026-12-25T16:45:48.070876+00:00",
         "error": null
       },
       "lme_public_summary": {
@@ -155,7 +155,7 @@
         "source_grade": "B_PUBLIC_REFERENCE",
         "source_status": "PUBLIC_REFERENCE_DAY_DELAYED",
         "as_of": "2026-12-23",
-        "age_days": 2.39,
+        "age_days": 2.7,
         "expected_update": "T+1 business day",
         "max_age_days": 4,
         "importance": "CORE",
@@ -167,7 +167,7 @@
         "source_grade": "B_PUBLIC_REFERENCE",
         "source_status": "PUBLIC_REFERENCE_DAY_DELAYED",
         "as_of": "2026-12-23",
-        "age_days": 2.39,
+        "age_days": 2.7,
         "expected_update": "T+1 business day",
         "max_age_days": 4,
         "importance": "CORE",
@@ -179,7 +179,7 @@
         "source_grade": "B_PUBLIC_REFERENCE",
         "source_status": "PUBLIC_REFERENCE_DAY_DELAYED",
         "as_of": "2026-12-23",
-        "age_days": 2.39,
+        "age_days": 2.7,
         "expected_update": "T+1/T+2 business day",
         "max_age_days": 5,
         "importance": "CORE",
@@ -215,7 +215,7 @@
         "source_grade": "B_MARKET_SOURCE_RESTRICTED",
         "source_status": "PUBLIC_WEB_DELAYED",
         "as_of": "2026-12-25",
-        "age_days": 0.39,
+        "age_days": 0.7,
         "expected_update": "Weekly or better",
         "max_age_days": 14,
         "importance": "SECONDARY",
@@ -227,7 +227,7 @@
         "source_grade": "B_MARKET_SOURCE_RESTRICTED",
         "source_status": "PUBLIC_WEB_DELAYED",
         "as_of": "2026-12-25",
-        "age_days": 0.39,
+        "age_days": 0.7,
         "expected_update": "Weekly or better",
         "max_age_days": 14,
         "importance": "SECONDARY",
@@ -259,7 +259,7 @@
       "source": "SMM_PUBLIC",
       "source_grade": "B_MARKET_SOURCE",
       "expected_update": "Weekly",
-      "age_days": 0.39,
+      "age_days": 0.7,
       "url": "https://www-old.metal.com/Zinc/202506030011",
       "error": null
     },
@@ -273,7 +273,7 @@
       "source": "SMM_ZINC_TABLE",
       "source_grade": "B_MARKET_SOURCE",
       "expected_update": "Weekly",
-      "age_days": 0.39,
+      "age_days": 0.7,
       "url": "https://www-old.metal.com/Zinc",
       "error": null
     },
@@ -300,7 +300,7 @@
       "source": "Fastmarkets reported Teck / Korea Zinc annual benchmark",
       "source_grade": "B_VERIFIED_BENCHMARK",
       "expected_update": "Annual",
-      "age_days": 294.39,
+      "age_days": 294.7,
       "url": "https://www.fastmarkets.com/insights/teck-korea-zinc-benchmark-zinc-concentrate-tcs-85-per-tonne/",
       "notes": "Annual benchmark reference only. Do not substitute for China import spot TC or China domestic TC."
     },
@@ -329,10 +329,11 @@
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "DXY": {
-      "value": 106.05999755859375,
-      "change_pct": -0.29144042491645594,
+      "value": null,
+      "change_pct": null,
       "ticker": "DX-Y.NYB",
-      "status": "LIVE_OR_DELAYED_PUBLIC"
+      "status": "MISSING",
+      "error": "single positional indexer is out-of-bounds"
     },
     "Copper": {
       "value": 5.454999923706055,
@@ -347,8 +348,8 @@
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
     "USD/TWD": {
-      "value": 33.00600051879883,
-      "change_pct": -0.14430752182184037,
+      "value": 32.98500061035156,
+      "change_pct": -0.20784022396749258,
       "ticker": "TWD=X",
       "status": "LIVE_OR_DELAYED_PUBLIC"
     },
@@ -39915,11 +39916,11 @@
       }
     },
     "events": {
-      "checked_at": "2026-12-25T09:19:52.452926+00:00",
+      "checked_at": "2026-12-25T16:46:02.415308+00:00",
       "sources": {
         "BLS": {
           "status": "UNAVAILABLE",
-          "checked_at": "2026-12-25T09:19:52.452926+00:00",
+          "checked_at": "2026-12-25T16:46:02.415308+00:00",
           "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
           "method": "OFFICIAL_MONTHLY_HTML_FALLBACK",
           "attempts": [
@@ -39943,22 +39944,33 @@
         },
         "Fed": {
           "status": "VERIFIED_FETCH",
-          "checked_at": "2026-12-25T09:19:52.452926+00:00",
+          "checked_at": "2026-12-25T16:46:02.415308+00:00",
           "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
         },
         "BoJ": {
           "status": "VERIFIED_FETCH",
-          "checked_at": "2026-12-25T09:19:52.452926+00:00",
+          "checked_at": "2026-12-25T16:46:02.415308+00:00",
           "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
         },
         "NBS": {
-          "status": "UNAVAILABLE",
-          "error": "ConnectionError",
-          "checked_at": "2026-12-25T09:19:52.452926+00:00",
-          "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+          "status": "VERIFIED_FETCH",
+          "checked_at": "2026-12-25T16:46:02.415308+00:00",
+          "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
         }
       },
       "upcoming": [
+        {
+          "title": "中國官方PMI",
+          "date": "2026-12-31",
+          "sort_time": "2026-12-31T09:30:00+08:00",
+          "taipei_display": "2026-12-31 09:30 台灣時間",
+          "time_precision": "EXACT",
+          "source": "NBS",
+          "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+          "status": "SCHEDULED_NOT_RELEASED",
+          "watch": "核對工業生產、投資或PMI與鋅需求／價格反應；缺市場共識時不判定超出預期。",
+          "markets": "LME Zinc／SHFE Zinc／USD"
+        },
         {
           "title": "BoJ金融政策會議最後一日",
           "date": "2027-01-22",
@@ -40627,16 +40639,16 @@
     "supply_demand": null,
     "smelter_economics": 99.99996237993655,
     "physical_market": 97.34030064231342,
-    "macro": 53.30537112919503,
+    "macro": 53.500854569210254,
     "technical": 52.86060502202499
   },
   "component_coverage": 0.8,
-  "market_score": 82.2295730953318,
+  "market_score": 82.25400852533372,
   "market_regime": "STRONG_BULL",
   "horizons": {
-    "5D": 61.671295444017034,
-    "20D": 69.01353746234375,
-    "60D": 74.8873310770051
+    "5D": 61.678626073017604,
+    "20D": 69.0269769488448,
+    "60D": 74.90565764950654
   },
   "market_quality": {
     "confidence": 81.0,
@@ -40667,7 +40679,7 @@
   "procurement_quality": {
     "confidence": 35,
     "status": "REVIEW_REQUIRED",
-    "max_age_days": 64.32877811770834
+    "max_age_days": 64.63853174204861
   },
   "procurement": {
     "status": "OK",
